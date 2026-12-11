@@ -1,0 +1,34 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    // Hồ sơ người dùng
+    match /users/{uid} {
+      allow read, write: if isOwner(uid);
+
+      // Tiến độ học từng mục (từ vựng, kanji, ngữ pháp, IELTS)
+      match /progress/{itemId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.type in ['vocab', 'kanji', 'grammar', 'ielts']
+          && request.resource.data.status in ['new', 'learning', 'mastered'];
+      }
+
+      // Kết quả quiz: chỉ thêm mới, không sửa
+      match /quizResults/{resultId} {
+        allow read, create: if isOwner(uid);
+        allow update, delete: if false;
+      }
+    }
+
+    // Mọi thứ khác: chặn
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
