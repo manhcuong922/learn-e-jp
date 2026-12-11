@@ -26,6 +26,8 @@ type Tab = 'listen' | 'speak';
 const VOICE: Record<PracticeLang, SpeechLang> = { ja: 'ja-JP', en: 'en-GB' };
 const LANG_LABEL: Record<PracticeLang, string> = { ja: 'Tiếng Nhật', en: 'Tiếng Anh' };
 const LEVELS_OF: Record<PracticeLang, readonly string[]> = { ja: LEVELS, en: [...ENGLISH_LEVELS, 'IELTS'] };
+/** Lọc "Cấp độ" = "Cụm từ": chỉ luyện khối cụm từ */
+const PHRASES = 'phrases';
 const MODE_LABEL: Record<ListenMode, string> = { meaning: 'Nghe – chọn nghĩa', word: 'Nghe – chọn từ', dictation: 'Chép chính tả' };
 
 type Run =
@@ -58,10 +60,10 @@ export default function PracticePage() {
   const pool = useMemo(
     () =>
       (cards.data ?? [])
-        .filter((c) => !level || (c.item as { level?: string }).level === level)
+        .filter((c) => (level === PHRASES ? c.type === 'phrase' : !level || (c.item as { level?: string }).level === level))
         .map((c) => toPracticeItem(c, unit, pair))
-        .filter((x): x is PracticeItem => !!x),
-    [cards.data, level, unit, pair],
+        .filter((x): x is PracticeItem => !!x && x.lang === lang),
+    [cards.data, level, unit, pair, lang],
   );
 
   const start = () => {
@@ -137,6 +139,7 @@ export default function PracticePage() {
                 {l}
               </option>
             ))}
+            <option value={PHRASES}>Khối cụm từ</option>
           </select>
         </label>
         <p className="muted small practice-help">

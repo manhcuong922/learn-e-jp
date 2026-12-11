@@ -54,10 +54,18 @@ export const GOALS: Goal[] = [
   english('en-intermediate', 'Trung cấp', 'Từ vựng chủ đề xã hội, cảm xúc, khoa học'),
   english('en-advanced', 'Nâng cao', 'Từ trừu tượng, kinh tế, chính trị'),
   { id: 'ielts', title: 'IELTS 7.0', desc: '350 từ học thuật theo chủ đề IELTS', decks: [{ type: 'ielts', group: '' }] },
+  { id: 'en-phrasal', title: 'Cụm động từ', desc: 'Phrasal verbs thông dụng (give up, carry out…)', decks: [{ type: 'phrase', group: 'phrasal' }] },
+  {
+    id: 'en-domain',
+    title: 'Cụm từ chuyên ngành',
+    desc: 'Kinh doanh, CNTT, y tế, môi trường, luật, học thuật',
+    decks: ['biz', 'tech', 'med', 'env', 'law', 'research'].map((g) => ({ type: 'phrase' as const, group: g })),
+  },
+  { id: 'jp-particles', title: 'Cụm trợ từ phức', desc: 'について, に関して, にとって… (Chương 21)', decks: [{ type: 'phrase', group: 'jp-particle' }] },
 ];
 
-const JLPT_IDS = ['jlpt-n5', 'jlpt-n4', 'jlpt-n3', 'jlpt-n2'];
-const EN_IDS = ['en-basic', 'en-elementary', 'en-intermediate', 'en-advanced', 'ielts'];
+const JLPT_IDS = ['jlpt-n5', 'jlpt-n4', 'jlpt-n3', 'jlpt-n2', 'jp-particles'];
+const EN_IDS = ['en-basic', 'en-elementary', 'en-intermediate', 'en-advanced', 'ielts', 'en-phrasal', 'en-domain'];
 
 export const GOALS_BY_PAIR: Record<Pair, string[]> = {
   'jp-vi': JLPT_IDS,

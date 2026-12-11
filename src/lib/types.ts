@@ -75,6 +75,59 @@ export interface EnglishWord {
   band: string;
 }
 
+/** Khối cụm từ: cụm động từ, cụm chuyên ngành, động từ bất quy tắc, cấu trúc học thuật, cụm trợ từ JP… */
+export interface Phrase {
+  id: string;
+  lang: 'en' | 'ja';
+  group: string;
+  phrase: string;
+  vi: string;
+  jp: string;
+  en: string;
+  note: string;
+  exEn: string;
+  exVi: string;
+  exJp: string;
+  source: string;
+}
+
+export const PHRASE_GROUP_LABELS: Record<string, string> = {
+  phrasal: 'Cụm động từ (Phrasal verbs)',
+  irregular: 'Động từ bất quy tắc',
+  pattern: 'Động từ + V-ing / to V',
+  academic: 'Cấu trúc học thuật IELTS',
+  biz: 'Cụm từ Kinh doanh – Tài chính',
+  tech: 'Cụm từ Công nghệ thông tin',
+  med: 'Cụm từ Y tế – Sức khỏe',
+  env: 'Cụm từ Môi trường',
+  law: 'Cụm từ Luật – Chính trị',
+  research: 'Cụm từ Học thuật – Nghiên cứu',
+  'jp-particle': 'Cụm trợ từ phức (複合助詞)',
+};
+
+export interface ReadingQuestion {
+  q: string;
+  options: string[];
+  answer: number;
+  explain: string;
+}
+
+export interface Reading {
+  id: string;
+  lang: 'en' | 'ja';
+  level: string;
+  topic: string;
+  domain?: string;
+  title: string;
+  titleVi: string;
+  /** Đoạn văn cách nhau bằng dòng trống; tiếng Nhật có furigana dạng {漢字|かんじ} */
+  text: string;
+  trans: { vi: string; ja?: string; en?: string };
+  questions: ReadingQuestion[];
+  keywords: string[];
+  source: string;
+}
+
 export interface BookHeading {
   id: string;
   level: number;
@@ -95,8 +148,8 @@ export interface BookIndex {
   chapters: BookChapter[];
 }
 
-export type ItemType = 'vocab' | 'kanji' | 'grammar' | 'english' | 'ielts';
-export const ITEM_TYPES: ItemType[] = ['vocab', 'kanji', 'grammar', 'english', 'ielts'];
+export type ItemType = 'vocab' | 'kanji' | 'grammar' | 'english' | 'ielts' | 'phrase';
+export const ITEM_TYPES: ItemType[] = ['vocab', 'kanji', 'grammar', 'english', 'ielts', 'phrase'];
 
 /** Cặp ngôn ngữ: ngôn ngữ đang học – ngôn ngữ hiển thị nghĩa. */
 export type Pair = 'jp-vi' | 'en-vi' | 'en-jp';
@@ -108,6 +161,7 @@ export const TYPE_LABELS: Record<ItemType, string> = {
   grammar: 'Ngữ pháp JP',
   english: 'Từ vựng tiếng Anh',
   ielts: 'Từ vựng IELTS',
+  phrase: 'Khối cụm từ',
 };
 
 export const STATUS_LABELS: Record<Status, string> = {
@@ -130,7 +184,7 @@ export interface Progress {
   lastReviewedAt: number;
 }
 
-export type AnyItem = Vocab | Kanji | GrammarJp | EnglishWord;
+export type AnyItem = Vocab | Kanji | GrammarJp | EnglishWord | Phrase;
 
 export interface Card {
   id: string;

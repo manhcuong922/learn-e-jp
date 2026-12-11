@@ -8,7 +8,7 @@ import {
   toPracticeItem,
   type PracticeItem,
 } from './practice';
-import type { Card, EnglishWord, GrammarJp, Vocab } from './types';
+import type { Card, EnglishWord, GrammarJp, Phrase, Vocab } from './types';
 
 const gakkou: Card = {
   id: 'v-1',
@@ -136,5 +136,31 @@ describe('buildListening', () => {
       expect(new Set(q.options).size).toBe(4);
       expect(q.options[q.answer]).toBe(mode === 'meaning' ? q.item.meaning : q.item.written);
     }
+  });
+});
+
+describe('luyện nghe với khối cụm từ', () => {
+  const ph = (group: string, phrase: string, extra: Partial<Phrase> = {}): Card => ({
+    id: 'p',
+    type: 'phrase',
+    item: { id: 'p', lang: 'en', group, phrase, vi: 'nghĩa', jp: '意味', en: '', note: '', exEn: 'We set off early.', exVi: 'Chúng tôi đi sớm.', exJp: '', ...extra } as Phrase,
+  });
+
+  test('cụm động từ: đọc cụm, bỏ phần ngoặc / lựa chọn', () => {
+    expect(toPracticeItem(ph('phrasal', 'drop out (of)'), 'word', 'en-vi')?.audio).toBe('drop out of');
+    expect(toPracticeItem(ph('phrasal', 'get along/on with'), 'word', 'en-vi')?.audio).toBe('get along with');
+  });
+
+  test('động từ bất quy tắc: đọc cả 3 dạng', () => {
+    expect(toPracticeItem(ph('irregular', 'go', { note: 'go – went – gone' }), 'word', 'en-vi')?.audio).toBe('go, went, gone');
+  });
+
+  test('mẫu cấu trúc không luyện nghe dạng "từ"', () => {
+    expect(toPracticeItem(ph('pattern', 'avoid + V-ing'), 'word', 'en-vi')).toBeNull();
+  });
+
+  test('câu ví dụ của cụm: nghĩa Việt; Anh – Nhật không có câu dịch tiếng Nhật thì bỏ', () => {
+    expect(toPracticeItem(ph('phrasal', 'set off'), 'sentence', 'en-vi')?.meaning).toBe('Chúng tôi đi sớm.');
+    expect(toPracticeItem(ph('phrasal', 'set off'), 'sentence', 'en-jp')).toBeNull();
   });
 });

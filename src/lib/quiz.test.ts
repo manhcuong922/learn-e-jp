@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest';
 import { buildQuestions, describeCard } from './quiz';
-import type { Card, EnglishWord, Kanji, Vocab } from './types';
+import type { Card, EnglishWord, Kanji, Phrase, Vocab } from './types';
 
 const vocab = (id: string, word: string, vi: string, en: string): Card => ({
   id,
@@ -57,5 +57,35 @@ describe('buildQuestions', () => {
       expect(new Set(q.options).size).toBe(4);
       expect(q.options[q.answer]).toBe(describeCard(q.card, q.reverse, 'jp-vi').answerOf(q.card));
     }
+  });
+});
+
+describe('describeCard với khối cụm từ', () => {
+  const ph = (id: string, group: string, phrase: string, extra: Partial<Phrase> = {}): Card => ({
+    id,
+    type: 'phrase',
+    item: { id, lang: 'en', group, phrase, vi: 'bỏ cuộc', jp: 'あきらめる', en: '', note: '', ...extra } as Phrase,
+  });
+
+  test('cụm động từ: hỏi nghĩa theo cặp', () => {
+    const c = ph('p-1', 'phrasal', 'give up');
+    expect(describeCard(c, false, 'en-vi').answerOf(c)).toBe('bỏ cuộc');
+    expect(describeCard(c, false, 'en-jp').answerOf(c)).toBe('あきらめる');
+    expect(describeCard(c, true, 'en-vi').answerOf(c)).toBe('give up');
+  });
+
+  test('mẫu động từ: hỏi động từ, đáp án là cấu trúc', () => {
+    const c = ph('p-2', 'pattern', 'avoid + V-ing', { vi: 'Sau avoid dùng V-ing' });
+    const q = describeCard(c, false, 'en-vi');
+    expect(q.prompt).toBe('avoid');
+    expect(q.answerOf(c)).toBe('+ V-ing');
+  });
+
+  test('cụm trợ từ tiếng Nhật: câu hỏi là chữ Nhật', () => {
+    const c: Card = { id: 'p-3', type: 'phrase', item: { id: 'p-3', lang: 'ja', group: 'jp-particle', phrase: 'N + について', vi: 'Về', en: 'about', jp: '' } as Phrase };
+    const q = describeCard(c, false, 'jp-vi');
+    expect(q.promptJp).toBe(true);
+    expect(q.answerOf(c)).toBe('Về');
+    expect(describeCard(c, false, 'en-jp').answerOf(c)).toBe('about');
   });
 });

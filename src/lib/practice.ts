@@ -1,7 +1,7 @@
 /** Luyện nghe & phát âm: chuẩn hóa chữ, chấm chính tả, chấm phát âm, sinh câu hỏi nghe. */
 import { shuffle } from './data';
-import { englishMeaning, grammarTranslation, vocabMeaning } from './pair';
-import type { Card, EnglishWord, GrammarJp, ItemType, Pair, Vocab } from './types';
+import { englishMeaning, grammarTranslation, phraseMeaning, vocabMeaning } from './pair';
+import type { Card, EnglishWord, GrammarJp, ItemType, Pair, Phrase, Vocab } from './types';
 
 export type PracticeLang = 'ja' | 'en';
 export type PracticeUnit = 'word' | 'sentence';
@@ -33,7 +33,7 @@ export interface ListenQuestion {
 export const practiceLangsFor = (pair: Pair): PracticeLang[] =>
   pair === 'jp-vi' ? ['ja'] : pair === 'en-vi' ? ['en'] : ['ja', 'en'];
 
-export const practiceTypes = (lang: PracticeLang): ItemType[] => (lang === 'ja' ? ['vocab', 'grammar'] : ['english', 'ielts']);
+export const practiceTypes = (lang: PracticeLang): ItemType[] => (lang === 'ja' ? ['vocab', 'grammar', 'phrase'] : ['english', 'ielts', 'phrase']);
 
 /* ---------- Chuẩn hóa & so khớp ---------- */
 
@@ -130,10 +130,41 @@ export function toPracticeItem(card: Card, unit: PracticeUnit, pair: Pair): Prac
       if (text) item = { card, lang: 'en', audio: text, written: text, reading: '', romaji: '', meaning };
       break;
     }
+    case 'phrase':
+      item = phraseItem(card, unit, pair);
+      break;
     default:
       return null;
   }
   return item && item.meaning ? item : null;
+}
+
+/** Cụm để đọc: bỏ ngoặc tuỳ chọn và lấy phương án đầu: "drop out (of)" → "drop out of", "get along/on with" → "get along with". */
+export function speakablePhrase(phrase: string): string {
+  return phrase
+    .replace(/[()]/g, '')
+    .split(/\s+\/\s+/)[0]
+    .replace(/(\S+)\/\S+/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+const NO_LISTEN_GROUPS = new Set(['pattern', 'academic']);
+
+function phraseItem(card: Card, unit: PracticeUnit, pair: Pair): PracticeItem | null {
+  const p = card.item as Phrase;
+  if (p.lang === 'ja') {
+    // Cụm trợ từ: chỉ luyện câu ví dụ (nghĩa tiếng Việt)
+    if (unit !== 'sentence' || !p.exJp || pair === 'en-jp') return null;
+    return ja(card, p.exJp, p.exJp, '', '', p.exVi);
+  }
+  if (unit === 'sentence') {
+    if (!p.exEn || pair === 'en-jp') return null;
+    return { card, lang: 'en', audio: p.exEn, written: p.exEn, reading: '', romaji: '', meaning: p.exVi };
+  }
+  if (NO_LISTEN_GROUPS.has(p.group)) return null;
+  const forms = p.group === 'irregular' && p.note ? p.note.split(/\s*[–-]\s*/).join(', ') : speakablePhrase(p.phrase);
+  return { card, lang: 'en', audio: forms, written: p.group === 'irregular' ? p.note || p.phrase : p.phrase, reading: '', romaji: '', meaning: phraseMeaning(p, pair) };
 }
 
 /* ---------- Chấm điểm ---------- */

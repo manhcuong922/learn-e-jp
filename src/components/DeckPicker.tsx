@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { cardGroup, cardTopic, uniqueInOrder } from '../lib/data';
-import { ENGLISH_LEVELS, LEVELS, TYPE_LABELS, type Card, type ItemType } from '../lib/types';
+import { ENGLISH_LEVELS, LEVELS, PHRASE_GROUP_LABELS, TYPE_LABELS, type Card, type ItemType } from '../lib/types';
 
 interface Props {
   type: ItemType | 'all';
@@ -15,7 +15,7 @@ interface Props {
 
 function groupsOf(type: ItemType | 'all', cards: Card[]): readonly string[] {
   if (type === 'all') return [];
-  if (type === 'ielts') return uniqueInOrder(cards.filter((c) => c.type === 'ielts').map(cardGroup));
+  if (type === 'ielts' || type === 'phrase') return uniqueInOrder(cards.filter((c) => c.type === type).map(cardGroup));
   if (type === 'english') return ENGLISH_LEVELS;
   return LEVELS;
 }
@@ -46,12 +46,12 @@ export default function DeckPicker({ type, group, topic, cards, types, allowAll,
       </label>
       {groups.length > 0 && (
         <label>
-          <span>{type === 'ielts' ? 'Chủ đề' : 'Cấp độ'}</span>
+          <span>{type === 'ielts' ? 'Chủ đề' : type === 'phrase' ? 'Nhóm cụm' : 'Cấp độ'}</span>
           <select value={group} onChange={(e) => onChange({ group: e.target.value, topic: '' })}>
             <option value="">Tất cả</option>
             {groups.map((g) => (
               <option key={g} value={g}>
-                {g}
+                {type === 'phrase' ? (PHRASE_GROUP_LABELS[g] ?? g) : g}
               </option>
             ))}
           </select>

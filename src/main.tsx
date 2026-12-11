@@ -13,6 +13,8 @@ import BookPage from './pages/BookPage';
 import EnglishPage from './pages/EnglishPage';
 import PlanPage from './pages/PlanPage';
 import PracticePage from './pages/PracticePage';
+import GroupsPage from './pages/GroupsPage';
+import ReadingPage from './pages/ReadingPage';
 import StudyPage from './pages/StudyPage';
 import QuizPage from './pages/QuizPage';
 import StatsPage from './pages/StatsPage';
@@ -48,6 +50,8 @@ createRoot(document.getElementById('root')!).render(
               <Route path="study" element={<StudyPage />} />
               <Route path="quiz" element={<QuizPage />} />
               <Route path="practice" element={<PracticePage />} />
+              <Route path="groups/:id?" element={<GroupsPage />} />
+              <Route path="reading/:id?" element={<ReadingPage />} />
               <Route path="stats" element={<StatsPage />} />
               <Route path="*" element={<NotFound />} />
             </Route>

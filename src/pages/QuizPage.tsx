@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { cardGroup, cardTopic, loadCards, useAsync } from '../lib/data';
+import { cardGroup, cardTopic, useAsync } from '../lib/data';
 import { useProgress } from '../lib/progress';
-import { usePair } from '../lib/pair';
+import { loadPairCards, usePair } from '../lib/pair';
 import { buildQuestions, QUESTIONS_PER_QUIZ as QUESTIONS, type Question } from '../lib/quiz';
 import type { ItemType } from '../lib/types';
 import { ErrorBox, Loading, SpeakButton } from '../components/ui';
@@ -16,7 +16,7 @@ export default function QuizPage() {
   const group = params.get('group') ?? '';
   const topic = params.get('topic') ?? '';
   const [questions, setQuestions] = useState<Question[] | null>(null);
-  const pool = useAsync(() => loadCards(type), [type]);
+  const pool = useAsync(() => loadPairCards(pair, [type]), [type, pair]);
 
   const deck = useMemo(
     () => (pool.data ?? []).filter((c) => (!group || cardGroup(c) === group) && (!topic || cardTopic(c) === topic)),

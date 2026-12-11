@@ -136,6 +136,33 @@ Giao diện vẫn bằng tiếng Việt ở cả 3 chế độ. Tiến độ m�
 - Trình duyệt không có giọng đọc / không hỗ trợ nhận giọng nói → hiện hướng dẫn thay vì lỗi.
 - Sửa lỗi màn hình đen: URL dữ liệu gắn mã build (`?v=`) để không dùng `/data` cũ trong bộ nhớ đệm; thêm ErrorBoundary.
 
+### 7.7 Nhóm từ, khối cụm từ, chuyên ngành & đọc hiểu (12/12/2026)
+
+**Khối cụm từ** — loại mục mới `phrase` (`public/data/phrases.json`, mã `p-…`), có nghĩa Việt / Nhật / Anh và ví dụ:
+
+| Nhóm (`group`) | Ngôn ngữ | Nguồn |
+|---|---|---|
+| `phrasal` Cụm động từ | EN | Phụ lục C sách EN (31) + **bổ sung** cụm động từ thông dụng |
+| `irregular` Động từ bất quy tắc | EN | Phụ lục A sách EN |
+| `academic` Cấu trúc học thuật | EN | Phụ lục D sách EN |
+| `pattern` Động từ + V-ing / to V | EN | Phụ lục B sách EN (nghĩa tra từ kho từ tiếng Anh; không có nghĩa thì bỏ) |
+| `biz`, `tech`, `med`, `env`, `law`, `research` Cụm từ chuyên ngành | EN | **bổ sung** (kinh doanh – tài chính, CNTT, y tế, môi trường, luật – chính trị, học thuật – nghiên cứu) |
+| `jp-particle` Cụm trợ từ phức | JA | Chương 21 sách JP |
+
+Nội dung **bổ sung** do AI soạn, đánh dấu `source: "bổ sung"` và hiện nhãn trên giao diện. Nguồn soạn: `content/phrases_extra.tsv`.
+
+**Nhóm từ** (`/groups`): gom mọi mục học thành bộ có tiến độ riêng, học flashcard theo bộ (`/study?collection=<id>`):
+- Theo cấp (đã có), **Khối cụm từ** (các nhóm trên + JP: cụm từ cố định `pos = Cụm`, thành ngữ cơ thể & 気, kính ngữ),
+- **Chuyên ngành** — gom theo chủ đề trong giáo trình + cụm từ chuyên ngành: Kinh tế – kinh doanh, Công nghệ, Y tế – sức khỏe, Môi trường – khoa học, Xã hội – chính trị – pháp luật, Giáo dục, Du lịch – giao thông, Văn hóa – truyền thông.
+- Kế hoạch học thêm mục tiêu: *Cụm động từ*, *Cụm từ chuyên ngành*.
+
+**Đọc hiểu** (`/reading`): bài đọc **bổ sung** theo cấp và chủ đề (`content/readings.json`) — EN: Cơ bản → IELTS (gồm bài chuyên ngành); JA: N5 → N2 (furigana dạng `{漢字|かんじ}`, bật/tắt được).
+- Mỗi bài: văn bản, bản dịch (Việt; hoặc Nhật/Anh ở chế độ Anh – Nhật), 3–4 câu hỏi trắc nghiệm có giải thích, danh sách từ khóa.
+- Bấm vào từ trong bài → xem nghĩa (tra kho từ + cụm từ) → “Thêm vào ôn tập”.
+- **Độ phủ từ vựng** (ước tính): % số từ trong bài bạn đã biết (từ chức năng như the/of/は/を tính là biết; từ nội dung tính là biết khi đã học — Đang học/Đã thuộc). ≥ 70%: nắm được ý chính; ≥ 90%: đọc khá thoải mái. Danh sách “từ chưa biết” để học bù.
+- Tiếng Anh: tách từ theo khoảng trắng, đưa về dạng gốc đơn giản (-s, -es, -ies, -ed, -ied, -ing, gấp đôi phụ âm), nhận cụm từ nhiều chữ (tối đa 4 chữ) trước. Tiếng Nhật: khớp dài nhất theo kho từ (cả gốc động từ/tính từ), chuỗi hiragana coi là từ chức năng.
+- Kết quả câu hỏi lưu vào lịch sử (nhóm “Đọc hiểu”).
+
 ### 7.5 Kịch bản test
 - `romaji.py`: おはようございます→ohayougozaimasu, こんにちは→konnichiwa, がっこう→gakkou, まっちゃ→matcha, しゃしん→shashin, じゅぎょう→jugyou, きんえん→kin'en, こんや→kon'ya, コーヒー→koohii, ファイル→fairu, ディズニー→dizunii, よん/し→yon/shi.
 - `activity.ts`: chuỗi ngày = 3 khi học 9,10,11/12 và hôm nay 11/12; = 2 khi hôm nay 12/12 chưa học (tính tới hôm qua); = 0 khi bỏ 1 ngày; gộp lấy max từng trường.
@@ -144,6 +171,11 @@ Giao diện vẫn bằng tiếng Việt ở cả 3 chế độ. Tiến độ m�
 - `practice.ts`: similarity("abc","abc")=1, ("kitten","sitting")≈0.57; chép chính tả 学校 đúng với "学校", "がっこう", "ガッコウ", "gakkou", "Gakkou"; sai với "gakko"; tiếng Anh "Good morning!" khớp "good morning";
   điểm phát âm: máy nghe "学校" cho 学校/がっこう → 100; "がっこ" → < 100 và ≥ 60; "Hello" cho "good morning" → < 60; lấy điểm cao nhất trong nhiều phương án;
   câu hỏi nghe: chọn nghĩa ở Nhật – Việt là nghĩa Việt, Anh – Nhật là tiếng Anh; nghe tiếng Anh ở Anh – Nhật thì nghĩa là tiếng Nhật; mỗi câu 4 đáp án khác nhau.
+- `convert_extra.py` / `test_extra.py`: mã cụm từ ổn định theo nhóm + nội dung; Phụ lục B tách đúng "avoid + V-ing", "advise + O + to V", bỏ ghi chú ngoặc ("observe (+ V1 hoặc V-ing)" → "observe"); ví dụ cụm trợ từ bỏ cách đọc trong ngoặc; bài đọc thiếu bản dịch / đáp án ngoài phạm vi / không đủ 4 lựa chọn → báo lỗi.
+- `reading.ts`: emissions→emission, stopped→stop, cheaper→cheap, workers→work; "set off", "dropped out of" nhận thành cụm; "went" → go; "The market is big." chưa học gì → 2/4 (the, is); tên riêng giữa câu & số không tính chưa biết; café không bị cắt;
+  tiếng Nhật: 日本語 khớp dài nhất, 食べました → 食べ (gốc) + ました (chức năng), không cắt ngang chữ có furigana, 七時 / 三千円 / 約六割 tính là biết.
+- `collections.ts`: "Công việc & kinh doanh", "Economy" → biz; "Academic verbs" → research; Nhật – Việt chỉ thấy bộ tiếng Nhật; bộ chuyên ngành kinh doanh = từ theo chủ đề + cụm biz.
+- `quiz.ts`: mẫu động từ hỏi động từ, đáp án là cấu trúc; cụm trợ từ JP câu hỏi chữ Nhật, đáp án Việt / Anh theo cặp.
 
 ## 7. Các bước đưa lên Firebase (khi sẵn sàng)
 

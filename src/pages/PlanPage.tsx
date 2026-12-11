@@ -1,8 +1,8 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { loadCardsOf, useAsync } from '../lib/data';
+import { useAsync } from '../lib/data';
 import { useProgress } from '../lib/progress';
-import { usePair } from '../lib/pair';
+import { loadPairCards, usePair } from '../lib/pair';
 import { dateKey, parseKey, streak, todayOf } from '../lib/activity';
 import {
   DAILY_NEW_OPTIONS,
@@ -30,7 +30,7 @@ const pct = (n: number, total: number) => (total ? Math.round((n / total) * 100)
 export default function PlanPage() {
   const { pair, info } = usePair();
   const { map, plans, setPlan, activity } = useProgress();
-  const cards = useAsync(() => loadCardsOf(info.types), [pair]);
+  const cards = useAsync(() => loadPairCards(pair), [pair]);
   const [editing, setEditing] = useState(false);
   const plan = plans[pair] ?? null;
   const goal = plan ? findGoal(plan.goalId) : undefined;

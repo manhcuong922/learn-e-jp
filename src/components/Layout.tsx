@@ -37,6 +37,8 @@ function navFor(pair: Pair): NavItem[] {
     { to: '/', label: 'Trang chủ', end: true },
     { to: '/plan', label: 'Kế hoạch' },
     ...CONTENT_NAV[pair],
+    { to: '/groups', label: 'Nhóm từ' },
+    { to: '/reading', label: 'Đọc hiểu' },
     { to: '/study', label: 'Ôn tập' },
     { to: '/quiz', label: 'Quiz' },
     { to: '/practice', label: 'Nghe & nói' },

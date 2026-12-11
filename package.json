@@ -7,10 +7,10 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "data": "python scripts/convert_xlsx.py && python scripts/convert_docx.py",
+    "data": "python scripts/convert_xlsx.py && python scripts/convert_docx.py && python scripts/convert_extra.py",
     "deploy": "npm run build && firebase deploy",
     "test": "vitest run",
-    "test:data": "python scripts/test_romaji.py && python scripts/test_english.py"
+    "test:data": "python scripts/test_romaji.py && python scripts/test_english.py && python scripts/test_extra.py"
   },
   "dependencies": {
     "firebase": "^11.10.0",

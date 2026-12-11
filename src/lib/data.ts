@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import type { BookIndex, Card, EnglishWord, GrammarJp, ItemType, Kanji, Level, Vocab } from './types';
+import type { BookIndex, Card, EnglishWord, GrammarJp, ItemType, Kanji, Level, Phrase, Reading, Vocab } from './types';
 import { ITEM_TYPES, LEVELS } from './types';
 
 const cache = new Map<string, Promise<unknown>>();
@@ -31,6 +31,8 @@ export const loadKanji = () => loadJson<Kanji[]>('kanji.json');
 export const loadGrammar = () => loadJson<GrammarJp[]>('grammar-jp.json');
 export const loadIelts = () => loadJson<EnglishWord[]>('ielts.json');
 export const loadEnglishCore = () => loadJson<EnglishWord[]>('english.json');
+export const loadPhrases = () => loadJson<Phrase[]>('phrases.json');
+export const loadReadings = () => loadJson<Reading[]>('readings.json');
 export const loadBookIndex = (lang: string) => loadJson<BookIndex>(`books/${lang}/index.json`);
 export const loadChapter = (lang: string, slug: string) => loadText(`books/${lang}/${slug}.html`);
 
@@ -40,6 +42,7 @@ const LOADERS: Record<ItemType, () => Promise<{ id: string }[]>> = {
   grammar: loadGrammar,
   english: loadEnglishCore,
   ielts: loadIelts,
+  phrase: loadPhrases,
 };
 
 /** Tải toàn bộ mục của một loại, dạng thẻ học. */
@@ -52,8 +55,9 @@ export async function loadCardsOf(types: ItemType[] = ITEM_TYPES): Promise<Card[
   return (await Promise.all(types.map(loadCards))).flat();
 }
 
-/** Nhóm của thẻ: cấp (N5…, Cơ bản…) hoặc chủ đề với IELTS. */
+/** Nhóm của thẻ: cấp (N5…, Cơ bản…), chủ đề với IELTS, nhóm cụm với khối cụm từ. */
 export function cardGroup(card: Card): string {
+  if (card.type === 'phrase') return (card.item as Phrase).group;
   return card.type === 'ielts' ? (card.item as EnglishWord).topic : (card.item as Vocab).level;
 }
 

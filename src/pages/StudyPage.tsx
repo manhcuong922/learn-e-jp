@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { cardGroup, cardTopic, loadCards, loadCardsOf, useAsync } from '../lib/data';
+import { cardGroup, cardTopic, useAsync } from '../lib/data';
 import { useProgress } from '../lib/progress';
-import { usePair } from '../lib/pair';
+import { loadPairCards, usePair } from '../lib/pair';
+import { findCollection } from '../lib/collections';
 import { dateKey, todayOf } from '../lib/activity';
 import { findGoal, goalCards, newQuotaToday } from '../lib/plan';
 import { formatInterval, GRADE_LABELS, isDue, type Grade } from '../lib/srs';
@@ -31,7 +32,7 @@ function TodayStudy() {
   const [session, setSession] = useState<Card[] | null>(null);
   const plan = plans[pair];
   const goal = plan ? findGoal(plan.goalId) : undefined;
-  const cards = useAsync(() => loadCardsOf(info.types), [pair]);
+  const cards = useAsync(() => loadPairCards(pair), [pair]);
 
   const { due, fresh } = useMemo(() => {
     const all = cards.data ?? [];
@@ -90,7 +91,8 @@ function TodayStudy() {
 /** Học theo bộ thẻ tự chọn. */
 function DeckStudy() {
   const [params, update] = useParamState();
-  const { info } = usePair();
+  const { pair, info } = usePair();
+  const collection = findCollection(params.get('collection') ?? '');
   const raw = (params.get('type') ?? 'all') as ItemType | 'all';
   const type = raw !== 'all' && info.types.includes(raw) ? raw : 'all';
   const group = params.get('group') ?? '';
@@ -98,11 +100,17 @@ function DeckStudy() {
   const [newCount, setNewCount] = useState(20);
   const [session, setSession] = useState<Card[] | null>(null);
   const { map } = useProgress();
-  const deckState = useAsync(() => (type === 'all' ? loadCardsOf(info.types) : loadCards(type)), [type, info]);
+  const deckState = useAsync(
+    () => (collection ? loadPairCards(pair, collection.types) : type === 'all' ? loadPairCards(pair) : loadPairCards(pair, [type])),
+    [type, pair, collection?.id],
+  );
 
   const deck = useMemo(
-    () => (deckState.data ?? []).filter((c) => (!group || cardGroup(c) === group) && (!topic || cardTopic(c) === topic)),
-    [deckState.data, group, topic],
+    () =>
+      collection
+        ? (deckState.data ?? []).filter(collection.match)
+        : (deckState.data ?? []).filter((c) => (!group || cardGroup(c) === group) && (!topic || cardTopic(c) === topic)),
+    [deckState.data, group, topic, collection],
   );
 
   const { due, fresh } = useMemo(
@@ -125,7 +133,16 @@ function DeckStudy() {
         thẻ, <kbd>1</kbd>–<kbd>4</kbd> chấm điểm.
       </p>
 
-      <DeckPicker type={type} group={group} topic={topic} cards={deckState.data ?? []} types={info.types} allowAll onChange={update} />
+      {collection ? (
+        <div className="notice">
+          Đang học nhóm <b>{collection.title}</b> ({deck.length} mục).{' '}
+          <button className="btn btn-ghost btn-sm" onClick={() => update({ collection: '' })}>
+            Bỏ chọn nhóm
+          </button>
+        </div>
+      ) : (
+        <DeckPicker type={type} group={group} topic={topic} cards={deckState.data ?? []} types={info.types} allowAll onChange={update} />
+      )}
 
       {deckState.error && <ErrorBox message={deckState.error} />}
       {deckState.loading && !deckState.data ? (
@@ -139,7 +156,7 @@ function DeckStudy() {
               Ôn thẻ đến hạn
             </button>
           </div>
-          {type !== 'all' && (
+          {(type !== 'all' || collection) && (
             <div className="study-box">
               <div className="study-num">{fresh.length}</div>
               <div className="muted">thẻ chưa học</div>
@@ -157,7 +174,7 @@ function DeckStudy() {
               </div>
             </div>
           )}
-          {type === 'all' && !due.length && <p className="muted">Chọn một loại nội dung để học thẻ mới.</p>}
+          {type === 'all' && !collection && !due.length && <p className="muted">Chọn một loại nội dung hoặc một nhóm từ để học thẻ mới.</p>}
         </div>
       )}
     </div>

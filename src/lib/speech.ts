@@ -33,6 +33,10 @@ export function speak(text: string, lang: SpeechLang, rate = RATE_NORMAL) {
   }
 }
 
+export function stopSpeaking() {
+  if (speechSupported) window.speechSynthesis.cancel();
+}
+
 /** Máy có giọng đọc cho ngôn ngữ này không (danh sách giọng có thể nạp chậm → dùng onVoicesChanged). */
 export const hasVoice = (lang: SpeechLang) => speechSupported && !!pickVoice(lang);
 

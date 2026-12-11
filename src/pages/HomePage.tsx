@@ -16,6 +16,8 @@ interface Summary {
   grammarJp: number;
   ielts: number;
   english: Record<string, number>;
+  phrases?: Record<string, number>;
+  readings?: Record<string, number>;
 }
 
 const sum = (r?: Record<string, number>) => Object.values(r ?? {}).reduce((a, b) => a + b, 0);
@@ -126,6 +128,8 @@ export default function HomePage() {
           <h2>Nội dung · {info.label}</h2>
           <div className="tiles">
             {tilesFor(pair, data)}
+            <Tile to="/reading" num={`📖 ${pair === 'jp-vi' ? data.readings?.ja ?? '' : pair === 'en-vi' ? data.readings?.en ?? '' : sum(data.readings)}`} title="Đọc hiểu" sub="Bài đọc theo cấp, đo độ phủ từ vựng (mục tiêu ≥ 70%)" />
+            <Tile to="/groups" num={fmt(sum(data.phrases))} title="Nhóm từ & khối cụm từ" sub="Phrasal verbs, chuyên ngành, cấu trúc, thành ngữ" />
             <Tile to="/practice" num="🎧 🎤" title="Luyện nghe & phát âm" sub="Nghe chọn nghĩa, chép chính tả, chấm phát âm" />
             <Tile to="/quiz" num="Quiz" title="Kiểm tra nhanh" sub="10 câu trắc nghiệm mỗi lượt" />
           </div>

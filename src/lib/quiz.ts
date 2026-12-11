@@ -1,6 +1,6 @@
 import { shuffle } from './data';
-import { englishMeaning, grammarTranslation, kanjiMeaning, vocabMeaning } from './pair';
-import type { Card, EnglishWord, GrammarJp, Kanji, Pair, Vocab } from './types';
+import { englishMeaning, grammarTranslation, kanjiMeaning, phraseMeaning, vocabMeaning } from './pair';
+import type { Card, EnglishWord, GrammarJp, Kanji, Pair, Phrase, Vocab } from './types';
 
 export const QUESTIONS_PER_QUIZ = 10;
 const OPTIONS_PER_QUESTION = 4;
@@ -66,10 +66,38 @@ export function describeCard(card: Card, reverse: boolean, pair: Pair): CardQues
         ? { prompt: meaning(card), hint: 'Từ tiếng Anh nào có nghĩa này?', promptJp: toJp, optionsJp: false, answerOf: (c) => (c.item as EnglishWord).word }
         : { prompt: w.word, hint: w.ipa || 'Nghĩa của từ này là gì?', promptJp: false, optionsJp: toJp, answerOf: meaning };
     }
+    case 'phrase':
+      return describePhrase(card, reverse, pair);
   }
 }
 
-const canReverse = (c: Card) => c.type === 'vocab' || c.type === 'english' || c.type === 'ielts';
+/** "avoid + V-ing" → ["avoid", "+ V-ing"] */
+export function splitPattern(phrase: string): [string, string] {
+  const i = phrase.indexOf(' +');
+  return i < 0 ? [phrase, ''] : [phrase.slice(0, i).trim(), phrase.slice(i).trim()];
+}
+
+function describePhrase(card: Card, reverse: boolean, pair: Pair): CardQuestion {
+  const p = card.item as Phrase;
+  const isJa = p.lang === 'ja';
+  if (p.group === 'pattern') {
+    return {
+      prompt: splitPattern(p.phrase)[0],
+      hint: 'Sau động từ này dùng cấu trúc nào?',
+      promptJp: false,
+      optionsJp: false,
+      answerOf: (c) => splitPattern((c.item as Phrase).phrase)[1],
+    };
+  }
+  const meaning = (c: Card) => phraseMeaning(c.item as Phrase, pair);
+  const toJp = pair === 'en-jp' && !isJa;
+  return reverse
+    ? { prompt: meaning(card), hint: 'Cụm nào có nghĩa này?', promptJp: toJp, optionsJp: isJa, answerOf: (c) => (c.item as Phrase).phrase }
+    : { prompt: p.phrase, hint: p.group === 'irregular' ? p.note : 'Nghĩa của cụm này là gì?', promptJp: isJa, optionsJp: toJp, answerOf: meaning };
+}
+
+const canReverse = (c: Card) =>
+  c.type === 'vocab' || c.type === 'english' || c.type === 'ielts' || (c.type === 'phrase' && (c.item as Phrase).group !== 'pattern');
 
 export function buildQuestions(deck: Card[], pool: Card[], pair: Pair): Question[] {
   const usable = deck.filter((c) => c.type !== 'grammar' || (c.item as GrammarJp).exJp);

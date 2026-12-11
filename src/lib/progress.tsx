@@ -11,10 +11,18 @@ import type { ItemType, Pair, Progress, QuizResult, Status } from './types';
 type ProgressMap = Record<string, Progress>;
 type PlanMap = Partial<Record<Pair, Plan | null>>;
 
-/** Dữ liệu phụ của người học: nhật ký theo ngày và kế hoạch theo cặp ngôn ngữ. */
+export interface ReadingResult {
+  best: number;
+  total: number;
+  at: number;
+}
+type ReadingMap = Record<string, ReadingResult>;
+
+/** Dữ liệu phụ của người học: nhật ký theo ngày, kế hoạch theo cặp ngôn ngữ, kết quả đọc hiểu. */
 interface Meta {
   activity: ActivityMap;
   plans: PlanMap;
+  readings: ReadingMap;
 }
 
 interface ProgressValue {
@@ -28,10 +36,12 @@ interface ProgressValue {
   activity: ActivityMap;
   plans: PlanMap;
   setPlan: (pair: Pair, plan: Plan | null) => void;
+  readings: ReadingMap;
+  saveReading: (id: string, score: number, total: number) => void;
 }
 
 const QUIZ_KEY = 'lejp:quiz';
-const EMPTY_META: Meta = { activity: {}, plans: {} };
+const EMPTY_META: Meta = { activity: {}, plans: {}, readings: {} };
 const META_SYNC_DELAY_MS = 1500;
 const BATCH_LIMIT = 400;
 const progressKey = (uid: string | null) => `lejp:progress:${uid ?? 'guest'}`;
@@ -46,6 +56,13 @@ function mergePlans(a: PlanMap, b: PlanMap): PlanMap {
     const cur = out[pair];
     if (cur === undefined || (plan && (!cur || plan.createdAt > cur.createdAt))) out[pair] = plan;
   }
+  return out;
+}
+
+/** Gộp kết quả đọc hiểu: giữ điểm cao nhất. */
+function mergeReadings(a: ReadingMap = {}, b: ReadingMap = {}): ReadingMap {
+  const out: ReadingMap = { ...a };
+  for (const [id, r] of Object.entries(b)) if (!out[id] || r.best > out[id].best) out[id] = r;
   return out;
 }
 
@@ -120,6 +137,7 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
       const mergedMeta: Meta = {
         activity: mergeActivity(mergeActivity(remoteMeta.activity ?? {}, localMeta.activity), guestMeta.activity),
         plans: mergePlans(mergePlans(remoteMeta.plans ?? {}, localMeta.plans), guestMeta.plans),
+        readings: mergeReadings(mergeReadings(remoteMeta.readings, localMeta.readings), guestMeta.readings),
       };
       removeLocal(progressKey(null));
       removeLocal(metaKey(null));
@@ -146,7 +164,7 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     if (!uid || !db || !loaded.current) return;
     const firestore = db;
     const timer = setTimeout(() => {
-      setDoc(doc(firestore, 'users', uid), { activity: meta.activity, plans: meta.plans }, { merge: true }).catch((e) =>
+      setDoc(doc(firestore, 'users', uid), { activity: meta.activity, plans: meta.plans, readings: meta.readings ?? {} }, { merge: true }).catch((e) =>
         console.error('Lưu nhật ký học thất bại', e),
       );
     }, META_SYNC_DELAY_MS);
@@ -198,6 +216,9 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     activity: meta.activity,
     plans: meta.plans,
     setPlan: (pair, plan) => setMeta((m) => ({ ...m, plans: { ...m.plans, [pair]: plan } })),
+    readings: meta.readings ?? {},
+    saveReading: (id, score, total) =>
+      setMeta((m) => ({ ...m, readings: mergeReadings(m.readings, { [id]: { best: score, total, at: Date.now() } }) })),
   };
 
   return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;

@@ -1,10 +1,10 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { cardGroup, loadCardsOf, useAsync } from '../lib/data';
-import { usePair } from '../lib/pair';
+import { cardGroup, useAsync } from '../lib/data';
+import { loadPairCards, usePair } from '../lib/pair';
 import { useProgress } from '../lib/progress';
 import { isDue } from '../lib/srs';
-import { TYPE_LABELS, type ItemType } from '../lib/types';
+import { PHRASE_GROUP_LABELS, TYPE_LABELS, type ItemType } from '../lib/types';
 import { ErrorBox, Loading, ProgressBar } from '../components/ui';
 
 interface Row {
@@ -19,7 +19,7 @@ interface Row {
 export default function StatsPage() {
   const { map, quizHistory } = useProgress();
   const { pair, info } = usePair();
-  const { data, error } = useAsync(() => loadCardsOf(info.types), [pair]);
+  const { data, error } = useAsync(() => loadPairCards(pair), [pair]);
 
   const rows = useMemo(() => {
     const now = Date.now();
@@ -67,7 +67,7 @@ export default function StatsPage() {
               {rows.map((r) => (
                 <tr key={`${r.type}${r.group}`}>
                   <td>{TYPE_LABELS[r.type]}</td>
-                  <td>{r.group}</td>
+                  <td>{r.type === 'phrase' ? (PHRASE_GROUP_LABELS[r.group] ?? r.group) : r.group}</td>
                   <td className="num">{r.total}</td>
                   <td className="num">{r.learning}</td>
                   <td className="num">{r.mastered}</td>

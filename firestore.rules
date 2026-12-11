@@ -15,7 +15,7 @@ service cloud.firestore {
       match /progress/{itemId} {
         allow read, delete: if isOwner(uid);
         allow create, update: if isOwner(uid)
-          && request.resource.data.type in ['vocab', 'kanji', 'grammar', 'english', 'ielts']
+          && request.resource.data.type in ['vocab', 'kanji', 'grammar', 'english', 'ielts', 'phrase']
           && request.resource.data.status in ['new', 'learning', 'mastered'];
       }
 
