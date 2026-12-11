@@ -3,6 +3,7 @@ import type { BookIndex, Card, EnglishWord, GrammarJp, ItemType, Kanji, Level, V
 import { ITEM_TYPES, LEVELS } from './types';
 
 const cache = new Map<string, Promise<unknown>>();
+const BUILD_ID = typeof __BUILD_ID__ === 'undefined' ? 'dev' : __BUILD_ID__;
 
 function cached<T>(key: string, load: () => Promise<T>): Promise<T> {
   let p = cache.get(key) as Promise<T> | undefined;
@@ -15,7 +16,7 @@ function cached<T>(key: string, load: () => Promise<T>): Promise<T> {
 }
 
 async function fetchOk(path: string): Promise<Response> {
-  const res = await fetch(`/data/${path}`);
+  const res = await fetch(`/data/${path}?v=${BUILD_ID}`);
   if (!res.ok) throw new Error(`Không tải được dữ liệu: ${path}`);
   return res;
 }

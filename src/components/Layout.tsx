@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { NavLink, Outlet } from 'react-router-dom';
+import { NavLink, Outlet, useLocation } from 'react-router-dom';
+import ErrorBoundary from './ErrorBoundary';
 import { useAuth } from '../lib/auth';
 import { useProgress } from '../lib/progress';
 import { PAIR_LIST, usePair } from '../lib/pair';
@@ -38,6 +39,7 @@ function navFor(pair: Pair): NavItem[] {
     ...CONTENT_NAV[pair],
     { to: '/study', label: 'Ôn tập' },
     { to: '/quiz', label: 'Quiz' },
+    { to: '/practice', label: 'Nghe & nói' },
     { to: '/stats', label: 'Tiến độ' },
   ];
 }
@@ -102,6 +104,7 @@ function AccountButton() {
 
 export default function Layout() {
   const { pair } = usePair();
+  const { pathname } = useLocation();
   return (
     <div className="app">
       <header className="topbar">
@@ -124,7 +127,9 @@ export default function Layout() {
         </nav>
       </header>
       <main className="container">
-        <Outlet />
+        <ErrorBoundary resetKey={pathname}>
+          <Outlet />
+        </ErrorBoundary>
       </main>
       <footer className="footer">
         Dữ liệu từ bộ giáo trình trong <code>doc/</code> (do AI soạn, có thể còn sai sót — hãy báo lỗi khi gặp).

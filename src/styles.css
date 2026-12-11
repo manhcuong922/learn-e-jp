@@ -1753,3 +1753,200 @@ input[type='search'] {
     padding: 16px;
   }
 }
+
+/* ---------- Luyện nghe & phát âm ---------- */
+.practice-setup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-end;
+}
+
+.practice-setup label {
+  display: grid;
+  gap: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.practice-help {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.listen-box,
+.pronounce-card {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding: 28px 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.play-btn,
+.mic-btn {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  border: 0;
+  font-size: 2.4rem;
+  cursor: pointer;
+  background: var(--accent);
+  color: #fff;
+  box-shadow: var(--shadow);
+  transition: transform 0.1s;
+}
+
+.play-btn:active,
+.mic-btn:active {
+  transform: scale(0.95);
+}
+
+.mic-area {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  margin: 8px 0 16px;
+}
+
+.mic-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.mic-btn.recording {
+  background: var(--red);
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--red) 50%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 14px color-mix(in srgb, var(--red) 0%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mic-btn.recording {
+    animation: none;
+  }
+}
+
+.pron-text {
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.pron-text.long {
+  font-size: 1.4rem;
+}
+
+.center-row {
+  justify-content: center;
+}
+
+.pron-result {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 14px 18px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.pron-score {
+  font-size: 2.2rem;
+  font-weight: 700;
+  min-width: 64px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.pron-result.ok {
+  border-color: var(--green);
+  background: var(--green-soft);
+}
+.pron-result.ok .pron-score {
+  color: var(--green);
+}
+.pron-result.close {
+  border-color: var(--amber);
+  background: var(--amber-soft);
+}
+.pron-result.close .pron-score {
+  color: var(--amber);
+}
+.pron-result.bad {
+  border-color: var(--red);
+  background: var(--red-soft);
+}
+.pron-result.bad .pron-score {
+  color: var(--red);
+}
+
+.dictation {
+  display: flex;
+  gap: 8px;
+}
+
+.dictation-input {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  font-size: 1.3rem;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 2px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.dictation-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.dictation-input.ok {
+  border-color: var(--green);
+  background: var(--green-soft);
+}
+
+.dictation-input.bad {
+  border-color: var(--red);
+  background: var(--red-soft);
+}
+
+.verdict {
+  margin-top: 14px;
+  font-weight: 700;
+}
+
+.verdict.ok {
+  color: var(--green);
+}
+
+.verdict.bad {
+  color: var(--red);
+}
+
+.listen-answer {
+  display: grid;
+  gap: 4px;
+  justify-items: center;
+  text-align: center;
+  margin-top: 14px;
+  padding: 16px;
+  border-radius: var(--radius);
+  background: var(--surface-2);
+}

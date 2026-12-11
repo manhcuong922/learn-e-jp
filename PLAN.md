@@ -123,11 +123,27 @@ Giao diện vẫn bằng tiếng Việt ở cả 3 chế độ. Tiến độ m�
 - Lưu: `users/{uid}` thêm `plans` (theo cặp) và `activity` (`{ "YYYY-MM-DD": { reviews, learned, quizzes } }`); khách lưu localStorage. Gộp khi đăng nhập: lấy giá trị lớn hơn mỗi ngày.
 - Firestore rules: loại tiến độ thêm `english`.
 
+### 7.6 Luyện nghe & phát âm (`/practice`, 12/12/2026)
+- **Ngôn ngữ luyện** theo cặp: Nhật – Việt → tiếng Nhật; Anh – Việt → tiếng Anh; Anh – Nhật → chọn một trong hai.
+- **Nguồn**: tiếng Nhật = từ vựng JP (từ + câu ví dụ) và câu ví dụ ngữ pháp; tiếng Anh = từ vựng tiếng Anh + IELTS (từ + câu ví dụ). Lọc theo cấp.
+- **Luyện nghe** (giọng đọc của trình duyệt, có nút nghe chậm 0.6×), 10 câu/lượt:
+  1. *Nghe – chọn nghĩa*: nghe từ/câu → chọn nghĩa (Việt, hoặc Anh/Nhật ở chế độ Anh – Nhật).
+  2. *Nghe – chọn từ*: nghe → chọn cách viết đúng trong 4 từ.
+  3. *Chép chính tả*: nghe từ → gõ lại. Tiếng Nhật chấp nhận chữ Nhật, kana (hiragana/katakana) hoặc romaji; tiếng Anh không phân biệt hoa/thường, dấu câu.
+- **Luyện phát âm** (nhận giọng nói của trình duyệt — Chrome/Edge; cần cho phép micro): hiện từ/câu + nghe mẫu → bấm mic nói → hiện câu máy nghe được và điểm 0–100
+  (so khớp với chữ viết và cách đọc, lấy điểm cao nhất trong các phương án máy nghe). ≥ 80 đạt, 60–79 gần đúng, < 60 thử lại. Mỗi từ được nói tối đa 3 lần.
+- Kết quả mỗi lượt lưu vào lịch sử (trang Tiến độ) và tính vào lịch hoạt động; không thay đổi lịch ôn SRS.
+- Trình duyệt không có giọng đọc / không hỗ trợ nhận giọng nói → hiện hướng dẫn thay vì lỗi.
+- Sửa lỗi màn hình đen: URL dữ liệu gắn mã build (`?v=`) để không dùng `/data` cũ trong bộ nhớ đệm; thêm ErrorBoundary.
+
 ### 7.5 Kịch bản test
 - `romaji.py`: おはようございます→ohayougozaimasu, こんにちは→konnichiwa, がっこう→gakkou, まっちゃ→matcha, しゃしん→shashin, じゅぎょう→jugyou, きんえん→kin'en, こんや→kon'ya, コーヒー→koohii, ファイル→fairu, ディズニー→dizunii, よん/し→yon/shi.
 - `activity.ts`: chuỗi ngày = 3 khi học 9,10,11/12 và hôm nay 11/12; = 2 khi hôm nay 12/12 chưa học (tính tới hôm qua); = 0 khi bỏ 1 ngày; gộp lấy max từng trường.
 - `plan.ts`: còn 100 thẻ, 20 thẻ/ngày, hôm nay 11/12 → xong 15/12; hạn 20/12 (10 ngày tính cả hôm nay) → cần 10 thẻ/ngày; hạn mức mới hôm nay = 20 − đã học 5 = 15; xen kẽ 2 bộ 4 và 2 thẻ theo tỉ lệ.
 - `srs.ts`: thẻ mới chấm Quên → 10 phút; Nhớ → 2 ngày; Dễ → 4 ngày; khoảng ≥ 21 ngày → Đã thuộc.
+- `practice.ts`: similarity("abc","abc")=1, ("kitten","sitting")≈0.57; chép chính tả 学校 đúng với "学校", "がっこう", "ガッコウ", "gakkou", "Gakkou"; sai với "gakko"; tiếng Anh "Good morning!" khớp "good morning";
+  điểm phát âm: máy nghe "学校" cho 学校/がっこう → 100; "がっこ" → < 100 và ≥ 60; "Hello" cho "good morning" → < 60; lấy điểm cao nhất trong nhiều phương án;
+  câu hỏi nghe: chọn nghĩa ở Nhật – Việt là nghĩa Việt, Anh – Nhật là tiếng Anh; nghe tiếng Anh ở Anh – Nhật thì nghĩa là tiếng Nhật; mỗi câu 4 đáp án khác nhau.
 
 ## 7. Các bước đưa lên Firebase (khi sẵn sàng)
 

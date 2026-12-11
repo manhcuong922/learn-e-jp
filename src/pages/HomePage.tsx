@@ -18,7 +18,7 @@ interface Summary {
   english: Record<string, number>;
 }
 
-const sum = (r: Record<string, number>) => Object.values(r).reduce((a, b) => a + b, 0);
+const sum = (r?: Record<string, number>) => Object.values(r ?? {}).reduce((a, b) => a + b, 0);
 const fmt = (n: number) => n.toLocaleString('vi-VN');
 
 function Tile({ to, num, title, sub }: { to: string; num: ReactNode; title: string; sub: string }) {
@@ -33,7 +33,7 @@ function Tile({ to, num, title, sub }: { to: string; num: ReactNode; title: stri
 
 function tilesFor(pair: Pair, d: Summary) {
   const jp = [
-    <Tile key="v" to="/vocab" num={fmt(sum(d.vocab))} title="Từ vựng tiếng Nhật" sub={Object.entries(d.vocab).map(([k, v]) => `${k} ${v}`).join(' · ')} />,
+    <Tile key="v" to="/vocab" num={fmt(sum(d.vocab))} title="Từ vựng tiếng Nhật" sub={Object.entries(d.vocab ?? {}).map(([k, v]) => `${k} ${v}`).join(' · ')} />,
     <Tile key="k" to="/kanji" num={fmt(d.kanji)} title="Kanji" sub="On/Kun, Hán Việt, romaji, từ ví dụ" />,
     <Tile key="g" to="/grammar" num={d.grammarJp} title="Mẫu ngữ pháp" sub="Có liên hệ với ngữ pháp tiếng Anh" />,
     <Tile key="b" to="/books/jp" num="23" title="Chương sách ngữ pháp JP" sub="Từ gốc đến JLPT N3" />,
@@ -126,6 +126,7 @@ export default function HomePage() {
           <h2>Nội dung · {info.label}</h2>
           <div className="tiles">
             {tilesFor(pair, data)}
+            <Tile to="/practice" num="🎧 🎤" title="Luyện nghe & phát âm" sub="Nghe chọn nghĩa, chép chính tả, chấm phát âm" />
             <Tile to="/quiz" num="Quiz" title="Kiểm tra nhanh" sub="10 câu trắc nghiệm mỗi lượt" />
           </div>
         </section>
