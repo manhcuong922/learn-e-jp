@@ -12,11 +12,55 @@
       "ja": "私の名前はランです。ハノイの学生です。毎日6時に起きます。まず顔を洗って歯をみがきます。それから家族と朝ごはんを食べます。ふだんはパンと牛乳ですが、日曜日には母がフォーを作ります。\n\n朝ごはんのあと、制服を着て自転車で学校へ行きます。15分かかります。学校は7時に始まります。英語と音楽が好きですが、数学はあまり好きではありません。午後は家に帰って宿題をします。とても忙しいですが、幸せです。"
     },
     "questions": [
-      { "q": "What time does Lan get up?", "options": ["At five o'clock", "At six o'clock", "At seven o'clock", "At fifteen past six"], "answer": 1, "explain": "\"Every day, I get up at six o'clock.\" — Lan dậy lúc 6 giờ." },
-      { "q": "How does Lan go to school?", "options": ["By bus", "On foot", "By bike", "By car"], "answer": 2, "explain": "\"go to school by bike\" — đi học bằng xe đạp." },
-      { "q": "Which subject does Lan NOT like very much?", "options": ["English", "Music", "Math", "History"], "answer": 2, "explain": "\"I don't like math very much\" — không thích toán lắm." }
+      {
+        "q": "What time does Lan get up?",
+        "options": [
+          "At five o'clock",
+          "At six o'clock",
+          "At seven o'clock",
+          "At fifteen past six"
+        ],
+        "answer": 1,
+        "explain": "\"Every day, I get up at six o'clock.\" — Lan dậy lúc 6 giờ."
+      },
+      {
+        "q": "How does Lan go to school?",
+        "options": [
+          "By bus",
+          "On foot",
+          "By bike",
+          "By car"
+        ],
+        "answer": 2,
+        "explain": "\"go to school by bike\" — đi học bằng xe đạp."
+      },
+      {
+        "q": "Which subject does Lan NOT like very much?",
+        "options": [
+          "English",
+          "Music",
+          "Math",
+          "History"
+        ],
+        "answer": 2,
+        "explain": "\"I don't like math very much\" — không thích toán lắm."
+      }
     ],
-    "keywords": ["get up", "breakfast", "put on", "uniform", "come back", "homework", "busy"]
+    "keywords": [
+      "get up",
+      "breakfast",
+      "put on",
+      "uniform",
+      "come back",
+      "homework",
+      "busy"
+    ],
+    "grammar": [
+      "Chương 1 | Cấu trúc câu cơ bản S + V + O / S + V + C",
+      "Chương 6 | Hiện tại đơn (get up, eat, go)",
+      "Chương 5 | Trạng từ tần suất (usually, every day)",
+      "Chương 19 | Giới từ thời gian (at six o'clock, on Sundays, in the afternoon)"
+    ]
   },
   {
     "id": "en-02",
@@ -31,11 +75,57 @@
       "ja": "土曜日の朝、ミンはおばあさんと市場へ行きます。市場は家の近くなので、歩いて行きます。混んでいてうるさいですが、ミンは市場が大好きです。\n\nまず、野菜と果物を買います。おばあさんが「このオレンジはいくらですか」と聞きます。売り手は「1キロ3万ドンです」と言います。おばあさんは高すぎると思って、かわりにバナナを買います。それから新しい魚を探します。ミンは重いかばんを持ちます。帰り道、おばあさんはミンにサトウキビジュースを買ってあげます。「手伝ってくれてありがとう」と言います。"
     },
     "questions": [
-      { "q": "Why do they walk to the market?", "options": ["Because they have no bike", "Because the market is near their house", "Because it is Saturday", "Because Minh likes walking"], "answer": 1, "explain": "\"The market is near their house, so they walk there.\"" },
-      { "q": "Why doesn't the grandmother buy oranges?", "options": ["They are not fresh", "Minh doesn't like them", "They are too expensive", "The seller has no oranges"], "answer": 2, "explain": "\"she thinks it is too expensive, so she buys bananas instead\" — bà thấy cam quá đắt." },
-      { "q": "What does Minh do to help?", "options": ["He pays the seller", "He carries the heavy bag", "He cooks the fish", "He chooses the fruit"], "answer": 1, "explain": "\"Minh carries the heavy bag.\"" }
+      {
+        "q": "Why do they walk to the market?",
+        "options": [
+          "Because they have no bike",
+          "Because the market is near their house",
+          "Because it is Saturday",
+          "Because Minh likes walking"
+        ],
+        "answer": 1,
+        "explain": "\"The market is near their house, so they walk there.\""
+      },
+      {
+        "q": "Why doesn't the grandmother buy oranges?",
+        "options": [
+          "They are not fresh",
+          "Minh doesn't like them",
+          "They are too expensive",
+          "The seller has no oranges"
+        ],
+        "answer": 2,
+        "explain": "\"she thinks it is too expensive, so she buys bananas instead\" — bà thấy cam quá đắt."
+      },
+      {
+        "q": "What does Minh do to help?",
+        "options": [
+          "He pays the seller",
+          "He carries the heavy bag",
+          "He cooks the fish",
+          "He chooses the fruit"
+        ],
+        "answer": 1,
+        "explain": "\"Minh carries the heavy bag.\""
+      }
     ],
-    "keywords": ["market", "crowded", "noisy", "how much", "expensive", "instead", "look for", "carry", "heavy"]
+    "keywords": [
+      "market",
+      "crowded",
+      "noisy",
+      "how much",
+      "expensive",
+      "instead",
+      "look for",
+      "carry",
+      "heavy"
+    ],
+    "grammar": [
+      "Chương 6 | Hiện tại đơn ngôi thứ ba (goes, asks, thinks)",
+      "Chương 25 | Câu hỏi How much…?",
+      "Chương 18 | Liên từ so; trạng từ instead",
+      "Chương 2 | Danh từ đếm được / không đếm được (oranges, fruit, fish)"
+    ]
   },
   {
     "id": "en-03",
@@ -51,11 +141,56 @@
       "ja": "2020年から、多くの人が在宅勤務を始めました。一部の労働者にとっては素晴らしい変化です。会社に通わなくてよいので、時間とお金の節約になります。家族と過ごす時間も増えます。\n\nしかし、在宅勤務はだれにとっても簡単なわけではありません。騒音や子どものせいで集中しにくい人もいます。同僚と直接話せないので、さびしく感じる人もいます。一日の終わりに仕事をやめるのが難しいこともあります。\n\n今では、多くの会社が両方を組み合わせています。社員は週に2、3日会社で働き、残りは家で働きます。ほとんどの人が、これが一番よいバランスだと言っています。"
     },
     "questions": [
-      { "q": "What is one advantage of working from home?", "options": ["You can talk to colleagues more", "You save time and money on travel", "It is easier to stop working", "There is less noise at home"], "answer": 1, "explain": "\"They do not have to travel to the office, so they save time and money.\"" },
-      { "q": "Why do some people feel lonely?", "options": ["Their families are busy", "They cannot talk to colleagues face to face", "They work too many hours", "Their children go to school"], "answer": 1, "explain": "\"Others feel lonely because they cannot talk to their colleagues face to face.\"" },
-      { "q": "What do many companies do today?", "options": ["Close their offices", "Ask everyone to work in the office", "Mix office work and home work", "Let employees choose their salary"], "answer": 2, "explain": "\"many companies choose a mix of both\" — kết hợp cả làm ở văn phòng và ở nhà." }
+      {
+        "q": "What is one advantage of working from home?",
+        "options": [
+          "You can talk to colleagues more",
+          "You save time and money on travel",
+          "It is easier to stop working",
+          "There is less noise at home"
+        ],
+        "answer": 1,
+        "explain": "\"They do not have to travel to the office, so they save time and money.\""
+      },
+      {
+        "q": "Why do some people feel lonely?",
+        "options": [
+          "Their families are busy",
+          "They cannot talk to colleagues face to face",
+          "They work too many hours",
+          "Their children go to school"
+        ],
+        "answer": 1,
+        "explain": "\"Others feel lonely because they cannot talk to their colleagues face to face.\""
+      },
+      {
+        "q": "What do many companies do today?",
+        "options": [
+          "Close their offices",
+          "Ask everyone to work in the office",
+          "Mix office work and home work",
+          "Let employees choose their salary"
+        ],
+        "answer": 2,
+        "explain": "\"many companies choose a mix of both\" — kết hợp cả làm ở văn phòng và ở nhà."
+      }
     ],
-    "keywords": ["work from home", "save", "however", "concentrate", "lonely", "colleague", "face to face", "employee", "balance"]
+    "keywords": [
+      "work from home",
+      "save",
+      "however",
+      "concentrate",
+      "lonely",
+      "colleague",
+      "face to face",
+      "employee",
+      "balance"
+    ],
+    "grammar": [
+      "Chương 8 | Hiện tại hoàn thành (have started)",
+      "Chương 11 | don't have to / can",
+      "Chương 24 | Liên kết: however, today"
+    ]
   },
   {
     "id": "en-04",
@@ -71,11 +206,56 @@
       "ja": "先月、友だちとダラットで週末を過ごしました。金曜日の朝早くホーチミン市を出発し、午後に着きました。天気は涼しくてさわやかで、都会の暑さから離れられてよかったです。\n\n土曜日はバイクを借りて、花の庭園、コーヒー農園、美しい滝を訪れました。夜はナイトマーケットを歩き、地元の有名なおやつ、焼きライスペーパーを食べてみました。日曜日の朝は雨だったので、小さなカフェでトランプをしました。\n\n短い旅行でしたが、ゆっくりできました。桜が咲く春にまた行きたいです。"
     },
     "questions": [
-      { "q": "How was the weather in Da Lat?", "options": ["Hot and sunny", "Cool and fresh", "Very cold and snowy", "Rainy all weekend"], "answer": 1, "explain": "\"The weather was cool and fresh\"." },
-      { "q": "What did they do on Sunday morning?", "options": ["Visited a waterfall", "Rented motorbikes", "Stayed in a café and played cards", "Went to the night market"], "answer": 2, "explain": "\"it rained, so we stayed in a small café and played cards\"." },
-      { "q": "When does the writer want to go back?", "options": ["In the summer", "Next weekend", "In the spring", "In the winter"], "answer": 2, "explain": "\"I would like to go back in the spring\"." }
+      {
+        "q": "How was the weather in Da Lat?",
+        "options": [
+          "Hot and sunny",
+          "Cool and fresh",
+          "Very cold and snowy",
+          "Rainy all weekend"
+        ],
+        "answer": 1,
+        "explain": "\"The weather was cool and fresh\"."
+      },
+      {
+        "q": "What did they do on Sunday morning?",
+        "options": [
+          "Visited a waterfall",
+          "Rented motorbikes",
+          "Stayed in a café and played cards",
+          "Went to the night market"
+        ],
+        "answer": 2,
+        "explain": "\"it rained, so we stayed in a small café and played cards\"."
+      },
+      {
+        "q": "When does the writer want to go back?",
+        "options": [
+          "In the summer",
+          "Next weekend",
+          "In the spring",
+          "In the winter"
+        ],
+        "answer": 2,
+        "explain": "\"I would like to go back in the spring\"."
+      }
     ],
-    "keywords": ["set off", "arrive", "weather", "rent", "waterfall", "night market", "local", "relaxing", "in bloom"]
+    "keywords": [
+      "set off",
+      "arrive",
+      "weather",
+      "rent",
+      "waterfall",
+      "night market",
+      "local",
+      "relaxing",
+      "in bloom"
+    ],
+    "grammar": [
+      "Chương 7 | Quá khứ đơn (spent, set off, rented, tried)",
+      "Chương 16 | Mệnh đề quan hệ which thay cả mệnh đề",
+      "Chương 15 | would like to + V"
+    ]
   },
   {
     "id": "en-05",
@@ -91,12 +271,69 @@
       "ja": "大人の多くは一晩に7〜9時間の睡眠が必要ですが、調査によると、多くの人がふだん6時間未満しか寝ていません。忙しい世の中では、睡眠は真っ先に削られがちです。しかし科学者たちは、これは大きな間違いだと警告しています。\n\n眠っている間、脳は日中に集めた情報を整理し、大切な記憶を保存します。試験の前によく眠った学生は、徹夜で勉強した学生より多くのことを覚えているのがふつうです。睡眠は免疫システムも強くするので、睡眠不足の人はかぜをひきやすい傾向があります。\n\n睡眠不足には長期的な影響もあります。体重の増加、高血圧、不安などの心の健康の問題との関係が指摘されています。専門家は、毎日同じ時間に寝ること、寝る1時間前は画面を見ないこと、寝室を暗く静かに保つことをすすめています。"
     },
     "questions": [
-      { "q": "According to the text, what does the brain do during sleep?", "options": ["It stops working completely", "It sorts out information and stores memories", "It creates new information", "It deletes all memories from the day"], "answer": 1, "explain": "\"the brain sorts out the information ... and stores important memories\"." },
-      { "q": "Why do people who sleep badly catch colds more often?", "options": ["Their immune system is weaker", "They go out at night", "They eat too much", "They study too hard"], "answer": 0, "explain": "Giấc ngủ củng cố hệ miễn dịch (\"strengthens the immune system\"), nên ngủ kém → miễn dịch yếu hơn." },
-      { "q": "Which is NOT a piece of advice from experts?", "options": ["Go to bed at the same time every day", "Avoid screens before bed", "Keep the bedroom dark and quiet", "Drink coffee in the evening"], "answer": 3, "explain": "Bài không nhắc đến cà phê; ba lời khuyên còn lại đều có trong đoạn cuối." },
-      { "q": "The word \"linked\" in paragraph 3 is closest in meaning to:", "options": ["connected", "opposed", "prevented", "cured"], "answer": 0, "explain": "\"has been linked to\" = có liên quan đến (connected to)." }
+      {
+        "q": "According to the text, what does the brain do during sleep?",
+        "options": [
+          "It stops working completely",
+          "It sorts out information and stores memories",
+          "It creates new information",
+          "It deletes all memories from the day"
+        ],
+        "answer": 1,
+        "explain": "\"the brain sorts out the information ... and stores important memories\"."
+      },
+      {
+        "q": "Why do people who sleep badly catch colds more often?",
+        "options": [
+          "Their immune system is weaker",
+          "They go out at night",
+          "They eat too much",
+          "They study too hard"
+        ],
+        "answer": 0,
+        "explain": "Giấc ngủ củng cố hệ miễn dịch (\"strengthens the immune system\"), nên ngủ kém → miễn dịch yếu hơn."
+      },
+      {
+        "q": "Which is NOT a piece of advice from experts?",
+        "options": [
+          "Go to bed at the same time every day",
+          "Avoid screens before bed",
+          "Keep the bedroom dark and quiet",
+          "Drink coffee in the evening"
+        ],
+        "answer": 3,
+        "explain": "Bài không nhắc đến cà phê; ba lời khuyên còn lại đều có trong đoạn cuối."
+      },
+      {
+        "q": "The word \"linked\" in paragraph 3 is closest in meaning to:",
+        "options": [
+          "connected",
+          "opposed",
+          "prevented",
+          "cured"
+        ],
+        "answer": 0,
+        "explain": "\"has been linked to\" = có liên quan đến (connected to)."
+      }
     ],
-    "keywords": ["survey", "give up", "warn", "sort out", "memory", "stay up", "immune system", "lack of", "blood pressure", "mental health", "recommend"]
+    "keywords": [
+      "survey",
+      "give up",
+      "warn",
+      "sort out",
+      "memory",
+      "stay up",
+      "immune system",
+      "lack of",
+      "blood pressure",
+      "mental health",
+      "recommend"
+    ],
+    "grammar": [
+      "Chương 16 | Mệnh đề quan hệ who",
+      "Chương 12 | Bị động hoàn thành (has been linked to)",
+      "Chương 13 | recommend + V-ing, avoid + V-ing"
+    ]
   },
   {
     "id": "en-06",
@@ -112,12 +349,70 @@
       "ja": "20年前、ほとんどの人は服や本、電子機器を実店舗で買っていました。今では、買い物のオンライン化が進んでいます。ベトナムでは電子商取引が毎年20％以上成長し、何百万人もの人が食料品から家具まで、あらゆるものをスマートフォンで注文しています。\n\nこの変化にはいくつかの理由があります。オンラインショップは24時間営業で、価格を比べやすく、商品はたいてい1日以内に玄関まで届きます。「11.11」のようなセールにも大勢の買い物客が集まります。\n\nしかし、この流れには悪い面もあります。多くの小さな店が客を失い、閉店した店もあります。偽物の商品や大量のプラスチック包装についての心配もあります。その結果、オンラインで商品を調べながらも、近所の店に行くことを楽しむという、バランスを求める消費者も出てきました。"
     },
     "questions": [
-      { "q": "How fast has e-commerce grown in Vietnam?", "options": ["About 2% a year", "More than 20% a year", "It has not grown", "100% in twenty years"], "answer": 1, "explain": "\"e-commerce has grown by more than twenty percent a year\"." },
-      { "q": "Which is NOT mentioned as a reason for online shopping?", "options": ["Shops are open 24 hours", "Prices are easy to compare", "Fast delivery", "Products are always of higher quality"], "answer": 3, "explain": "Bài không nói hàng online chất lượng cao hơn — ngược lại còn lo ngại về hàng giả." },
-      { "q": "What is one downside of the trend?", "options": ["Delivery is too slow", "Small shops have lost customers", "Phones are too expensive", "Discount events are rare"], "answer": 1, "explain": "\"Many small shops have lost customers and some have closed.\"" },
-      { "q": "\"As a result\" in the last paragraph introduces:", "options": ["a cause", "a consequence", "an example", "a contrast"], "answer": 1, "explain": "\"As a result\" = kết quả là → giới thiệu hệ quả." }
+      {
+        "q": "How fast has e-commerce grown in Vietnam?",
+        "options": [
+          "About 2% a year",
+          "More than 20% a year",
+          "It has not grown",
+          "100% in twenty years"
+        ],
+        "answer": 1,
+        "explain": "\"e-commerce has grown by more than twenty percent a year\"."
+      },
+      {
+        "q": "Which is NOT mentioned as a reason for online shopping?",
+        "options": [
+          "Shops are open 24 hours",
+          "Prices are easy to compare",
+          "Fast delivery",
+          "Products are always of higher quality"
+        ],
+        "answer": 3,
+        "explain": "Bài không nói hàng online chất lượng cao hơn — ngược lại còn lo ngại về hàng giả."
+      },
+      {
+        "q": "What is one downside of the trend?",
+        "options": [
+          "Delivery is too slow",
+          "Small shops have lost customers",
+          "Phones are too expensive",
+          "Discount events are rare"
+        ],
+        "answer": 1,
+        "explain": "\"Many small shops have lost customers and some have closed.\""
+      },
+      {
+        "q": "\"As a result\" in the last paragraph introduces:",
+        "options": [
+          "a cause",
+          "a consequence",
+          "an example",
+          "a contrast"
+        ],
+        "answer": 1,
+        "explain": "\"As a result\" = kết quả là → giới thiệu hệ quả."
+      }
     ],
-    "keywords": ["physical store", "share", "e-commerce", "compare", "deliver", "discount", "attract", "downside", "fake", "packaging", "consumer", "as a result"]
+    "keywords": [
+      "physical store",
+      "share",
+      "e-commerce",
+      "compare",
+      "deliver",
+      "discount",
+      "attract",
+      "downside",
+      "fake",
+      "packaging",
+      "consumer",
+      "as a result"
+    ],
+    "grammar": [
+      "Chương 8 | Hiện tại hoàn thành (has grown)",
+      "Chương 24 | Từ nối: however, as a result",
+      "Chương 13 | to V sau tính từ (easy to compare)"
+    ]
   },
   {
     "id": "en-07",
@@ -133,12 +428,70 @@
       "ja": "インフレ率が上がると、最も大きな打撃を受けるのは小さな企業であることが多いです。原材料費、家賃、賃金は上がりますが、経営者は客を失わずに値上げできるとは限りません。その結果、利益率は下がり、キャッシュフローが常に心配の種になります。\n\n生き残るため、多くの企業はまずコスト削減に取り組みます。仕入れ先と契約を見直したり、より安い代替品に切り替えたりする会社もあれば、エネルギー使用量を減らしたり、小さな事務所に移ったりする会社もあります。もう一つのよくある戦略は、常連客を大切にすることです。常連客をよく知っているカフェなら、サービスを良くすると同時に少し値上げしても、ほとんどの客は受け入れてくれるでしょう。\n\n金利の上昇はさらに圧力を加えます。お金を借りるのが高くつくからです。そのため金融アドバイザーは、緊急資金を準備すること、数か月ごとに事業計画を見直すこと、そして期待される投資利益率が明確でない限り新たな借金をしないことをすすめています。"
     },
     "questions": [
-      { "q": "Why are small businesses \"hit the hardest\" by inflation?", "options": ["They pay no taxes", "Costs rise but they cannot easily raise prices", "They have too many customers", "They never borrow money"], "answer": 1, "explain": "Chi phí tăng (\"costs ... go up\") nhưng khó tăng giá mà không mất khách." },
-      { "q": "What does the café example show?", "options": ["Customers never accept price increases", "Cafés should close during inflation", "Loyal customers may accept a small increase with better service", "Service is not important"], "answer": 2, "explain": "\"can introduce a small price increase together with better service, and most people will accept it\"." },
-      { "q": "Why do higher interest rates add pressure?", "options": ["Borrowing becomes more expensive", "Customers stop shopping", "Rent becomes cheaper", "Wages fall"], "answer": 0, "explain": "\"because borrowing money becomes more expensive\"." },
-      { "q": "Which is NOT advice from financial advisers?", "options": ["Build an emergency fund", "Review the business plan regularly", "Take on new debt as soon as possible", "Avoid debt unless the return is clear"], "answer": 2, "explain": "Ngược lại, họ khuyên tránh vay nợ mới (\"avoid taking on new debt\")." }
+      {
+        "q": "Why are small businesses \"hit the hardest\" by inflation?",
+        "options": [
+          "They pay no taxes",
+          "Costs rise but they cannot easily raise prices",
+          "They have too many customers",
+          "They never borrow money"
+        ],
+        "answer": 1,
+        "explain": "Chi phí tăng (\"costs ... go up\") nhưng khó tăng giá mà không mất khách."
+      },
+      {
+        "q": "What does the café example show?",
+        "options": [
+          "Customers never accept price increases",
+          "Cafés should close during inflation",
+          "Loyal customers may accept a small increase with better service",
+          "Service is not important"
+        ],
+        "answer": 2,
+        "explain": "\"can introduce a small price increase together with better service, and most people will accept it\"."
+      },
+      {
+        "q": "Why do higher interest rates add pressure?",
+        "options": [
+          "Borrowing becomes more expensive",
+          "Customers stop shopping",
+          "Rent becomes cheaper",
+          "Wages fall"
+        ],
+        "answer": 0,
+        "explain": "\"because borrowing money becomes more expensive\"."
+      },
+      {
+        "q": "Which is NOT advice from financial advisers?",
+        "options": [
+          "Build an emergency fund",
+          "Review the business plan regularly",
+          "Take on new debt as soon as possible",
+          "Avoid debt unless the return is clear"
+        ],
+        "answer": 2,
+        "explain": "Ngược lại, họ khuyên tránh vay nợ mới (\"avoid taking on new debt\")."
+      }
     ],
-    "keywords": ["inflation rate", "raw material", "wage", "profit margin", "cash flow", "cut costs", "supplier", "loyal", "interest rate", "emergency fund", "business plan", "return on investment"]
+    "keywords": [
+      "inflation rate",
+      "raw material",
+      "wage",
+      "profit margin",
+      "cash flow",
+      "cut costs",
+      "supplier",
+      "loyal",
+      "interest rate",
+      "emergency fund",
+      "business plan",
+      "return on investment"
+    ],
+    "grammar": [
+      "Chương 18 | Mệnh đề trạng ngữ: when, while, unless",
+      "Chương 13 | recommend that…, avoid + V-ing",
+      "Chương 23 | Danh từ hóa (the cost of raw materials)"
+    ]
   },
   {
     "id": "en-08",
@@ -154,12 +507,70 @@
       "ja": "人工知能はもはやSFではありません。銀行は不正の検出に機械学習を使い、病院はX線画像の分析に利用し、何百万人もの会社員がAIアシスタントにメールの下書きや報告書の要約を頼んでいます。支持者は、こうしたツールが人々を繰り返しの作業から解放し、創造的・戦略的な仕事に集中できるようにすると主張します。\n\nしかし批判的な人々はいくつかのリスクを指摘します。AIはデータから学ぶため、データに偏りがあれば結果も偏ります。大量の個人情報を保存する企業は、データ漏洩のリスクも高くなります。さらに、特にカスタマーサービスやデータ入力などの仕事は、労働者が再教育を受けるより早く消えてしまうかもしれません。\n\n多くの専門家は、問題はAIが仕事を変えるかどうかではなく、どれだけ速く、どれだけ公平に変えるかだという点で一致しています。各国政府は透明性やプライバシーに関するルールを導入し始め、多くの大学がデジタルスキルの授業を加えました。個人にとっては、AIと競争するのではなく、AIと一緒に働く方法を学ぶことが最も安全な戦略かもしれません。"
     },
     "questions": [
-      { "q": "What do supporters say about AI tools?", "options": ["They replace all workers", "They free people from repetitive tasks", "They are too expensive", "They only work in hospitals"], "answer": 1, "explain": "\"these tools free people from repetitive tasks\"." },
-      { "q": "Why can AI results be biased?", "options": ["Because computers are slow", "Because the training data may be biased", "Because governments control them", "Because workers retrain"], "answer": 1, "explain": "\"AI systems learn from data, and if that data is biased, the results will be biased too.\"" },
-      { "q": "According to experts, what is the real question about AI?", "options": ["Whether it will change work", "How quickly and fairly it will change work", "Who invented it", "How to stop it"], "answer": 1, "explain": "\"the question is not whether AI will change work, but how quickly and how fairly\"." },
-      { "q": "What strategy does the writer suggest for individuals?", "options": ["Compete against AI", "Avoid digital skills", "Learn to work with AI", "Move to customer service"], "answer": 2, "explain": "\"learn how to work with AI rather than compete against it\"." }
+      {
+        "q": "What do supporters say about AI tools?",
+        "options": [
+          "They replace all workers",
+          "They free people from repetitive tasks",
+          "They are too expensive",
+          "They only work in hospitals"
+        ],
+        "answer": 1,
+        "explain": "\"these tools free people from repetitive tasks\"."
+      },
+      {
+        "q": "Why can AI results be biased?",
+        "options": [
+          "Because computers are slow",
+          "Because the training data may be biased",
+          "Because governments control them",
+          "Because workers retrain"
+        ],
+        "answer": 1,
+        "explain": "\"AI systems learn from data, and if that data is biased, the results will be biased too.\""
+      },
+      {
+        "q": "According to experts, what is the real question about AI?",
+        "options": [
+          "Whether it will change work",
+          "How quickly and fairly it will change work",
+          "Who invented it",
+          "How to stop it"
+        ],
+        "answer": 1,
+        "explain": "\"the question is not whether AI will change work, but how quickly and how fairly\"."
+      },
+      {
+        "q": "What strategy does the writer suggest for individuals?",
+        "options": [
+          "Compete against AI",
+          "Avoid digital skills",
+          "Learn to work with AI",
+          "Move to customer service"
+        ],
+        "answer": 2,
+        "explain": "\"learn how to work with AI rather than compete against it\"."
+      }
     ],
-    "keywords": ["artificial intelligence", "machine learning", "detect", "fraud", "summarise", "repetitive", "point out", "biased", "data breach", "retrain", "transparency", "privacy"]
+    "keywords": [
+      "artificial intelligence",
+      "machine learning",
+      "detect",
+      "fraud",
+      "summarise",
+      "repetitive",
+      "point out",
+      "biased",
+      "data breach",
+      "retrain",
+      "transparency",
+      "privacy"
+    ],
+    "grammar": [
+      "Chương 18 | Mệnh đề danh ngữ (whether AI will change work)",
+      "Chương 13 | rather than + V",
+      "Chương 24 | Liên kết: however, in addition"
+    ]
   },
   {
     "id": "en-09",
@@ -175,12 +586,70 @@
       "ja": "都市は地球の陸地の3％未満しか占めていませんが、世界の二酸化炭素排出量の約70％を占めています。建物、交通、産業はいずれも化石燃料に大きく依存しており、都市人口が増え続けるにつれて、カーボンフットプリントも大きくなります。同時に、ホーチミン市、ジャカルタ、バンコクなどの沿岸都市は、海面上昇と洪水の脅威を最も受けている場所の一つです。\n\nそのため、都市は気候変動対策で中心的な役割を果たすべきだと広く主張されています。すでに大胆な取り組みを始めた都市もあります。コペンハーゲンは自転車インフラと地域暖房への投資によってカーボンニュートラルを目指し、シンガポールは車の所有に厳しい規則を設け、公共交通網を拡大しました。熱や雨水を吸収する屋上緑化や都市公園もますます一般的になっています。\n\nしかし批判的な人々は、こうした対策は費用が高く、貧しい都市には実施する資金が足りないかもしれないと指摘します。発展途上国の都市が温暖化する世界に適応するためには、豊かな国からの資金援助を含む国際協力が不可欠になるでしょう。"
     },
     "questions": [
-      { "q": "What percentage of global CO2 emissions do cities account for?", "options": ["Less than 3%", "About 30%", "Around 70%", "Almost 100%"], "answer": 2, "explain": "\"they account for around seventy percent of global carbon dioxide emissions\" (3% là diện tích đất)." },
-      { "q": "Why are Ho Chi Minh City, Jakarta and Bangkok mentioned?", "options": ["They have the cleanest air", "They are threatened by sea level rise and flooding", "They are carbon neutral", "They have strict car rules"], "answer": 1, "explain": "\"among the places most threatened by sea level rise and flooding\"." },
-      { "q": "Which measure is associated with Singapore?", "options": ["District heating", "Strict rules on vehicle ownership", "Banning public transport", "Building more coal plants"], "answer": 1, "explain": "\"Singapore has introduced strict rules on vehicle ownership\" — district heating là của Copenhagen." },
-      { "q": "What is the main concern raised by critics?", "options": ["Green roofs are ugly", "The measures are expensive for poorer cities", "Cycling is dangerous", "Cities are too small"], "answer": 1, "explain": "\"such measures are expensive and ... poorer cities may lack the funding\"." }
+      {
+        "q": "What percentage of global CO2 emissions do cities account for?",
+        "options": [
+          "Less than 3%",
+          "About 30%",
+          "Around 70%",
+          "Almost 100%"
+        ],
+        "answer": 2,
+        "explain": "\"they account for around seventy percent of global carbon dioxide emissions\" (3% là diện tích đất)."
+      },
+      {
+        "q": "Why are Ho Chi Minh City, Jakarta and Bangkok mentioned?",
+        "options": [
+          "They have the cleanest air",
+          "They are threatened by sea level rise and flooding",
+          "They are carbon neutral",
+          "They have strict car rules"
+        ],
+        "answer": 1,
+        "explain": "\"among the places most threatened by sea level rise and flooding\"."
+      },
+      {
+        "q": "Which measure is associated with Singapore?",
+        "options": [
+          "District heating",
+          "Strict rules on vehicle ownership",
+          "Banning public transport",
+          "Building more coal plants"
+        ],
+        "answer": 1,
+        "explain": "\"Singapore has introduced strict rules on vehicle ownership\" — district heating là của Copenhagen."
+      },
+      {
+        "q": "What is the main concern raised by critics?",
+        "options": [
+          "Green roofs are ugly",
+          "The measures are expensive for poorer cities",
+          "Cycling is dangerous",
+          "Cities are too small"
+        ],
+        "answer": 1,
+        "explain": "\"such measures are expensive and ... poorer cities may lack the funding\"."
+      }
     ],
-    "keywords": ["account for", "emissions", "fossil fuels", "carbon footprint", "sea level rise", "it is widely argued", "tackle", "carbon neutral", "infrastructure", "absorb", "implement", "adapt"]
+    "keywords": [
+      "account for",
+      "emissions",
+      "fossil fuels",
+      "carbon footprint",
+      "sea level rise",
+      "it is widely argued",
+      "tackle",
+      "carbon neutral",
+      "infrastructure",
+      "absorb",
+      "implement",
+      "adapt"
+    ],
+    "grammar": [
+      "Chương 26 | It is widely argued that…",
+      "Chương 16 | Mệnh đề quan hệ which (green roofs, which absorb…)",
+      "Chương 14 | if … are to + V"
+    ]
   },
   {
     "id": "en-10",
@@ -196,12 +665,71 @@
       "ja": "宿題ほど意見がはっきり分かれる教育の話題は少ないでしょう。賛成派は、宿題は授業で学んだことを定着させ、自立心と時間管理能力を育てると主張します。反対派は、宿題が多すぎるとストレスになり、睡眠や家族との時間が減り、家で手助けを受けられる生徒とそうでない生徒の差が広がると論じます。\n\n研究結果はもっと複雑な姿を示しています。いくつかの大規模な研究によると、中高生の場合、適度な量の宿題は高いテストの点数と関連していますが、その効果は一晩に1〜2時間ほどで頭打ちになります。小学生については根拠がずっと弱く、短い読書課題は役に立つものの、長い作文課題にはほとんど測定できる効果がないと結論づける研究者もいます。\n\nまた、宿題の量より質のほうが重要なようです。授業の目標とはっきり結びつき、生徒にタイムリーなフィードバックを与える課題は、繰り返しの練習問題より効果的な傾向があります。そのため現在、多くの教育者は宿題を完全になくすのではなく、数を減らしてよく工夫された課題を出すことをすすめています。"
     },
     "questions": [
-      { "q": "Which is an argument made by opponents of homework?", "options": ["It develops independence", "It reinforces classroom learning", "It widens the gap between students", "It improves time management"], "answer": 2, "explain": "Người phản đối nói bài tập \"widens the gap between students who receive help at home and those who do not\"." },
-      { "q": "For secondary students, what happens after about one to two hours a night?", "options": ["Scores fall sharply", "The benefit levels off", "Students stop learning", "The benefit doubles"], "answer": 1, "explain": "\"the benefit levels off after around one to two hours a night\" — lợi ích chững lại." },
-      { "q": "What does the text say about primary school children?", "options": ["Long written assignments are very effective", "The evidence for homework is much weaker", "They need two hours of homework", "Reading tasks are harmful"], "answer": 1, "explain": "\"For primary school children, the evidence is much weaker\"." },
-      { "q": "What do many educators now recommend?", "options": ["Abolishing homework altogether", "Giving more repetitive exercises", "Fewer but better-designed assignments", "Homework only at weekends"], "answer": 2, "explain": "\"recommend fewer but better-designed assignments rather than abolishing homework altogether\"." }
+      {
+        "q": "Which is an argument made by opponents of homework?",
+        "options": [
+          "It develops independence",
+          "It reinforces classroom learning",
+          "It widens the gap between students",
+          "It improves time management"
+        ],
+        "answer": 2,
+        "explain": "Người phản đối nói bài tập \"widens the gap between students who receive help at home and those who do not\"."
+      },
+      {
+        "q": "For secondary students, what happens after about one to two hours a night?",
+        "options": [
+          "Scores fall sharply",
+          "The benefit levels off",
+          "Students stop learning",
+          "The benefit doubles"
+        ],
+        "answer": 1,
+        "explain": "\"the benefit levels off after around one to two hours a night\" — lợi ích chững lại."
+      },
+      {
+        "q": "What does the text say about primary school children?",
+        "options": [
+          "Long written assignments are very effective",
+          "The evidence for homework is much weaker",
+          "They need two hours of homework",
+          "Reading tasks are harmful"
+        ],
+        "answer": 1,
+        "explain": "\"For primary school children, the evidence is much weaker\"."
+      },
+      {
+        "q": "What do many educators now recommend?",
+        "options": [
+          "Abolishing homework altogether",
+          "Giving more repetitive exercises",
+          "Fewer but better-designed assignments",
+          "Homework only at weekends"
+        ],
+        "answer": 2,
+        "explain": "\"recommend fewer but better-designed assignments rather than abolishing homework altogether\"."
+      }
     ],
-    "keywords": ["divide opinion", "reinforce", "independence", "excessive", "widen the gap", "research findings", "nuanced", "moderate", "level off", "evidence", "feedback", "consequently", "abolish"]
+    "keywords": [
+      "divide opinion",
+      "reinforce",
+      "independence",
+      "excessive",
+      "widen the gap",
+      "research findings",
+      "nuanced",
+      "moderate",
+      "level off",
+      "evidence",
+      "feedback",
+      "consequently",
+      "abolish"
+    ],
+    "grammar": [
+      "Chương 23 | Danh từ hóa (research findings, the benefit)",
+      "Chương 26 | Hedging: suggest, appear to, tend to",
+      "Chương 24 | consequently, whereas"
+    ]
   },
   {
     "id": "ja-01",
@@ -216,11 +744,58 @@
       "en": "I am Nguyen. I am Vietnamese. I am now studying at a Japanese language school in Tokyo.\n\nI get up at seven every morning. Breakfast is bread and coffee. At eight I go to school by train. School is from nine to twelve. I eat lunch with friends in the cafeteria.\n\nIn the afternoon I work part-time at a supermarket. In the evening I do my Japanese homework at home. I go to bed around eleven. I am busy every day, but it is a lot of fun."
     },
     "questions": [
-      { "q": "グエンさんは なんで がっこうへ いきますか。", "options": ["バスで", "でんしゃで", "じてんしゃで", "あるいて"], "answer": 1, "explain": "「電車で学校へ行きます」— đi tàu điện đến trường." },
-      { "q": "ひるごはんは どこで たべますか。", "options": ["いえで", "スーパーで", "しょくどうで", "がっこうの まえで"], "answer": 2, "explain": "「昼ごはんは友だちと食堂で食べます」— ăn ở nhà ăn." },
-      { "q": "ごごは なにを しますか。", "options": ["べんきょうします", "アルバイトを します", "ねます", "かいものを します"], "answer": 1, "explain": "「午後はスーパーでアルバイトをします」— làm thêm ở siêu thị." }
+      {
+        "q": "グエンさんは なんで がっこうへ いきますか。",
+        "options": [
+          "バスで",
+          "でんしゃで",
+          "じてんしゃで",
+          "あるいて"
+        ],
+        "answer": 1,
+        "explain": "「電車で学校へ行きます」— đi tàu điện đến trường."
+      },
+      {
+        "q": "ひるごはんは どこで たべますか。",
+        "options": [
+          "いえで",
+          "スーパーで",
+          "しょくどうで",
+          "がっこうの まえで"
+        ],
+        "answer": 2,
+        "explain": "「昼ごはんは友だちと食堂で食べます」— ăn ở nhà ăn."
+      },
+      {
+        "q": "ごごは なにを しますか。",
+        "options": [
+          "べんきょうします",
+          "アルバイトを します",
+          "ねます",
+          "かいものを します"
+        ],
+        "answer": 1,
+        "explain": "「午後はスーパーでアルバイトをします」— làm thêm ở siêu thị."
+      }
     ],
-    "keywords": ["勉強", "毎朝", "起きる", "電車", "学校", "食堂", "午後", "宿題", "寝る", "忙しい", "楽しい"]
+    "keywords": [
+      "勉強",
+      "毎朝",
+      "起きる",
+      "電車",
+      "学校",
+      "食堂",
+      "午後",
+      "宿題",
+      "寝る",
+      "忙しい",
+      "楽しい"
+    ],
+    "grammar": [
+      "Chương 3 | Thể ます (起きます、行きます)",
+      "Chương 2 | Trợ từ に・で・へ・と",
+      "Chương 5 | ～ています (đang làm)"
+    ]
   },
   {
     "id": "ja-02",
@@ -235,11 +810,59 @@
       "en": "On Saturday, I went to a department store near the station with my younger sister. My sister wanted new shoes.\n\nThe shoe section was on the third floor. There were white shoes and black shoes. The white shoes were 3,000 yen and the black shoes were 5,000 yen. My sister bought the white shoes. They were cheap and cute.\n\nAfter that, we bought two cakes at a shop in the basement. We went home and ate them with our mother. They were very delicious."
     },
     "questions": [
-      { "q": "くつうりばは なんがいに ありましたか。", "options": ["いっかい", "にかい", "さんがい", "ちか"], "answer": 2, "explain": "「くつ売り場は三階にありました」— tầng 3." },
-      { "q": "いもうとさんは なにを かいましたか。", "options": ["くろい くつ", "しろい くつ", "ケーキ だけ", "かばん"], "answer": 1, "explain": "「妹は白いくつを買いました」." },
-      { "q": "しろい くつは いくらでしたか。", "options": ["さんぜんえん", "ごせんえん", "さんびゃくえん", "はっせんえん"], "answer": 0, "explain": "「白いくつは三千円」." }
+      {
+        "q": "くつうりばは なんがいに ありましたか。",
+        "options": [
+          "いっかい",
+          "にかい",
+          "さんがい",
+          "ちか"
+        ],
+        "answer": 2,
+        "explain": "「くつ売り場は三階にありました」— tầng 3."
+      },
+      {
+        "q": "いもうとさんは なにを かいましたか。",
+        "options": [
+          "くろい くつ",
+          "しろい くつ",
+          "ケーキ だけ",
+          "かばん"
+        ],
+        "answer": 1,
+        "explain": "「妹は白いくつを買いました」."
+      },
+      {
+        "q": "しろい くつは いくらでしたか。",
+        "options": [
+          "さんぜんえん",
+          "ごせんえん",
+          "さんびゃくえん",
+          "はっせんえん"
+        ],
+        "answer": 0,
+        "explain": "「白いくつは三千円」."
+      }
     ],
-    "keywords": ["土曜日", "妹", "駅", "近く", "新しい", "三階", "白い", "黒い", "買う", "安い", "地下", "帰る"]
+    "keywords": [
+      "土曜日",
+      "妹",
+      "駅",
+      "近く",
+      "新しい",
+      "三階",
+      "白い",
+      "黒い",
+      "買う",
+      "安い",
+      "地下",
+      "帰る"
+    ],
+    "grammar": [
+      "Chương 4 | Tính từ quá khứ (安かった、おいしかった)",
+      "Chương 2 | ～にあります (vị trí)",
+      "Chương 5 | Thể て nối câu (帰って、食べました)"
+    ]
   },
   {
     "id": "ja-03",
@@ -254,11 +877,63 @@
       "en": "There are a lot of convenience stores in Japan. When you walk around town, you find one every five minutes. Most stores are open 24 hours, so you can shop even late at night.\n\nAt convenience stores you can use many services, not only buy food and drinks. For example, you can pay electricity and water bills, send parcels, or buy concert tickets. There are also ATMs, so you can withdraw money even when the banks are closed.\n\nWhen I had just come to Japan, I ate convenience-store bento every day, because it was cheap, tasty and convenient. But recently, I have been trying to cook for myself for my health."
     },
     "questions": [
-      { "q": "コンビニで できないことは どれですか。", "options": ["でんきの りょうきんを はらう", "にもつを おくる", "びょういんで しんさつを うける", "コンサートの チケットを かう"], "answer": 2, "explain": "Bài không nói đến khám bệnh; ba việc còn lại đều có." },
-      { "q": "ぎんこうが しまっていても おかねを おろせるのは どうしてですか。", "options": ["コンビニに ATMが あるから", "ぎんこうが 24じかん あいているから", "ともだちに かりるから", "カードが いらないから"], "answer": 0, "explain": "「ATMもあるので、銀行が閉まっていてもお金を下ろせます」." },
-      { "q": "さいきん わたしは どうしていますか。", "options": ["まいにち おべんとうを かっている", "じぶんで りょうりするように している", "コンビニで はたらいている", "あまり たべない"], "answer": 1, "explain": "「最近は、健康のために自分で料理するようにしています」— 〜ようにしている: cố gắng (thói quen)." }
+      {
+        "q": "コンビニで できないことは どれですか。",
+        "options": [
+          "でんきの りょうきんを はらう",
+          "にもつを おくる",
+          "びょういんで しんさつを うける",
+          "コンサートの チケットを かう"
+        ],
+        "answer": 2,
+        "explain": "Bài không nói đến khám bệnh; ba việc còn lại đều có."
+      },
+      {
+        "q": "ぎんこうが しまっていても おかねを おろせるのは どうしてですか。",
+        "options": [
+          "コンビニに ATMが あるから",
+          "ぎんこうが 24じかん あいているから",
+          "ともだちに かりるから",
+          "カードが いらないから"
+        ],
+        "answer": 0,
+        "explain": "「ATMもあるので、銀行が閉まっていてもお金を下ろせます」."
+      },
+      {
+        "q": "さいきん わたしは どうしていますか。",
+        "options": [
+          "まいにち おべんとうを かっている",
+          "じぶんで りょうりするように している",
+          "コンビニで はたらいている",
+          "あまり たべない"
+        ],
+        "answer": 1,
+        "explain": "「最近は、健康のために自分で料理するようにしています」— 〜ようにしている: cố gắng (thói quen)."
+      }
     ],
-    "keywords": ["多い", "歩く", "開く", "遅い", "料金", "払う", "荷物", "送る", "閉まる", "下ろす", "弁当", "便利", "最近", "健康", "料理"]
+    "keywords": [
+      "多い",
+      "歩く",
+      "開く",
+      "遅い",
+      "料金",
+      "払う",
+      "荷物",
+      "送る",
+      "閉まる",
+      "下ろす",
+      "弁当",
+      "便利",
+      "最近",
+      "健康",
+      "料理"
+    ],
+    "grammar": [
+      "Chương 9 | ～と (歩くと)",
+      "Chương 6 | ～たり～たりする",
+      "Chương 14 | ～ようにしている",
+      "Chương 7 | ～ので (lý do)"
+    ]
   },
   {
     "id": "ja-04",
@@ -273,11 +948,61 @@
       "en": "Last month I moved to an apartment near my company. My old apartment was far from the station, and it took as long as an hour to get to work. Now I can walk there in fifteen minutes, so I can sleep in a little in the morning.\n\nMoving was very hard work. I had a lot of things, so I asked a friend to help me. The two of us carried the heavy bookshelf together. When we finished, I treated my friend to dinner to thank them for helping.\n\nThe new room is a little smaller than the old one, but it faces south and is bright. The neighbours are kind too — they taught me how to put out the rubbish."
     },
     "questions": [
-      { "q": "まえの アパートから かいしゃまで どのぐらい かかりましたか。", "options": ["15ふん", "30ぷん", "1じかん", "2じかん"], "answer": 2, "explain": "「会社まで一時間もかかりました」— も nhấn mạnh \"tận\" 1 tiếng." },
-      { "q": "ひっこしの あとで わたしは なにを しましたか。", "options": ["ともだちに ばんごはんを ごちそうした", "ほんだなを かった", "ともだちに おかねを はらった", "ねた"], "answer": 0, "explain": "「お礼に、晩ごはんをごちそうしました」." },
-      { "q": "あたらしい へやは どうですか。", "options": ["まえより ひろくて くらい", "まえより すこし せまいが あかるい", "えきから とおい", "きんじょの ひとが こわい"], "answer": 1, "explain": "「前より少し狭いですが、南向きで明るいです」." }
+      {
+        "q": "まえの アパートから かいしゃまで どのぐらい かかりましたか。",
+        "options": [
+          "15ふん",
+          "30ぷん",
+          "1じかん",
+          "2じかん"
+        ],
+        "answer": 2,
+        "explain": "「会社まで一時間もかかりました」— も nhấn mạnh \"tận\" 1 tiếng."
+      },
+      {
+        "q": "ひっこしの あとで わたしは なにを しましたか。",
+        "options": [
+          "ともだちに ばんごはんを ごちそうした",
+          "ほんだなを かった",
+          "ともだちに おかねを はらった",
+          "ねた"
+        ],
+        "answer": 0,
+        "explain": "「お礼に、晩ごはんをごちそうしました」."
+      },
+      {
+        "q": "あたらしい へやは どうですか。",
+        "options": [
+          "まえより ひろくて くらい",
+          "まえより すこし せまいが あかるい",
+          "えきから とおい",
+          "きんじょの ひとが こわい"
+        ],
+        "answer": 1,
+        "explain": "「前より少し狭いですが、南向きで明るいです」."
+      }
     ],
-    "keywords": ["引っ越す", "遠い", "大変", "荷物", "手伝う", "重い", "運ぶ", "お礼", "狭い", "明るい", "近所", "親切", "教える"]
+    "keywords": [
+      "引っ越す",
+      "遠い",
+      "大変",
+      "荷物",
+      "手伝う",
+      "重い",
+      "運ぶ",
+      "お礼",
+      "狭い",
+      "明るい",
+      "近所",
+      "親切",
+      "教える"
+    ],
+    "grammar": [
+      "Chương 12 | ～てもらう／～てくれる",
+      "Chương 8 | Thể khả năng (寝られる、行ける)",
+      "Chương 14 | ～ようになる",
+      "Chương 4 | So sánh より"
+    ]
   },
   {
     "id": "ja-05",
@@ -292,11 +1017,63 @@
       "en": "Recently, more and more young people are paying attention to their health. According to one survey, about 60% of people in their twenties answered that they \"want to make exercise a habit\".\n\nHowever, many people are busy with work or study and have no time to go to the gym. That is why \"exercise on the side\" — exercise you can do as part of daily life — is attracting attention. For example, just taking the stairs instead of the lift, or getting off the train one station early and walking, can considerably increase the amount of exercise you get in a day.\n\nExperts also say that not only exercise but also sleep and diet are important. Avoiding your smartphone before bed and eating more vegetables reportedly make your body feel better. The key is not to overdo it and to start with things you can keep up."
     },
     "questions": [
-      { "q": "「ついで運動」の れいとして ただしいのは どれか。", "options": ["まいにち ジムに かよう", "エレベーターの かわりに かいだんを つかう", "ねる まえに スマホを みる", "やさいを たべない"], "answer": 1, "explain": "「エレベーターの代わりに階段を使ったり」— 代わりに: thay vì." },
-      { "q": "わかものの やく 6わりは なんと こたえたか。", "options": ["ジムに かよっている", "うんどうの しゅうかんを つけたい", "うんどうは きらいだ", "まいにち あるいている"], "answer": 1, "explain": "「約六割が『運動の習慣をつけたい』と答えた」." },
-      { "q": "この ぶんしょうで いちばん いいたい ことは なにか。", "options": ["ジムは たかい", "わかものは けんこうに きょうみが ない", "むりを せず つづけられる ことから はじめよう", "やさいだけ たべれば いい"], "answer": 2, "explain": "Câu kết: 「無理をせず、続けられることから始めるのが大切である」." }
+      {
+        "q": "「ついで運動」の れいとして ただしいのは どれか。",
+        "options": [
+          "まいにち ジムに かよう",
+          "エレベーターの かわりに かいだんを つかう",
+          "ねる まえに スマホを みる",
+          "やさいを たべない"
+        ],
+        "answer": 1,
+        "explain": "「エレベーターの代わりに階段を使ったり」— 代わりに: thay vì."
+      },
+      {
+        "q": "わかものの やく 6わりは なんと こたえたか。",
+        "options": [
+          "ジムに かよっている",
+          "うんどうの しゅうかんを つけたい",
+          "うんどうは きらいだ",
+          "まいにち あるいている"
+        ],
+        "answer": 1,
+        "explain": "「約六割が『運動の習慣をつけたい』と答えた」."
+      },
+      {
+        "q": "この ぶんしょうで いちばん いいたい ことは なにか。",
+        "options": [
+          "ジムは たかい",
+          "わかものは けんこうに きょうみが ない",
+          "むりを せず つづけられる ことから はじめよう",
+          "やさいだけ たべれば いい"
+        ],
+        "answer": 2,
+        "explain": "Câu kết: 「無理をせず、続けられることから始めるのが大切である」."
+      }
     ],
-    "keywords": ["健康", "気をつける", "若者", "増える", "調査", "習慣", "通う", "注目", "代わりに", "階段", "専門家", "睡眠", "調子", "無理", "続ける"]
+    "keywords": [
+      "健康",
+      "気をつける",
+      "若者",
+      "増える",
+      "調査",
+      "習慣",
+      "通う",
+      "注目",
+      "代わりに",
+      "階段",
+      "専門家",
+      "睡眠",
+      "調子",
+      "無理",
+      "続ける"
+    ],
+    "grammar": [
+      "Chương 10 | ～そうだ (truyền đạt)",
+      "Chương 14 | ～ようにする",
+      "Chương 11 | Bị động: 注目されている",
+      "Chương 21 | ～によると"
+    ]
   },
   {
     "id": "ja-06",
@@ -311,11 +1088,64 @@
       "en": "When people think of Japanese companies, they strongly picture long working hours and lifetime employment. Over the past ten years or so, however, the way people work has changed greatly.\n\nFirst, a law to reduce overtime was introduced, and fewer people now stay at the office until late at night. More companies are also adopting remote work and flexible working hours. This has been a big help for people who work while raising children.\n\nOn the other hand, changing jobs is no longer unusual. This is because many young people would rather choose a place where they can make use of their abilities than work for one company until retirement. However, in some industries the new systems have not spread enough yet, so challenges remain."
     },
     "questions": [
-      { "q": "ざんぎょうが へった りゆうは なにか。", "options": ["かいしゃが つぶれたから", "ざんぎょうを へらす ための ほうりつが できたから", "わかものが はたらかないから", "ざいたくきんむが きんしされたから"], "answer": 1, "explain": "「残業を減らすための法律ができ」." },
-      { "q": "てんしょくする ひとが ふえた りゆうは なにか。", "options": ["きゅうりょうが さがったから", "じぶんの のうりょくを いかせる ばしょを えらびたいから", "ていねんが はやく なったから", "かいしゃが すくないから"], "answer": 1, "explain": "「自分の能力を生かせる場所を選びたいと考える若者が多いから」." },
-      { "q": "ひっしゃは あたらしい はたらきかたに ついて どう かんがえているか。", "options": ["もう もんだいは ない", "かだいは まだ のこっている", "まえの ほうが よかった", "すべての ぎょうかいで ひろまった"], "answer": 1, "explain": "Câu cuối: 「課題は残っている」— vẫn còn thách thức." }
+      {
+        "q": "ざんぎょうが へった りゆうは なにか。",
+        "options": [
+          "かいしゃが つぶれたから",
+          "ざんぎょうを へらす ための ほうりつが できたから",
+          "わかものが はたらかないから",
+          "ざいたくきんむが きんしされたから"
+        ],
+        "answer": 1,
+        "explain": "「残業を減らすための法律ができ」."
+      },
+      {
+        "q": "てんしょくする ひとが ふえた りゆうは なにか。",
+        "options": [
+          "きゅうりょうが さがったから",
+          "じぶんの のうりょくを いかせる ばしょを えらびたいから",
+          "ていねんが はやく なったから",
+          "かいしゃが すくないから"
+        ],
+        "answer": 1,
+        "explain": "「自分の能力を生かせる場所を選びたいと考える若者が多いから」."
+      },
+      {
+        "q": "ひっしゃは あたらしい はたらきかたに ついて どう かんがえているか。",
+        "options": [
+          "もう もんだいは ない",
+          "かだいは まだ のこっている",
+          "まえの ほうが よかった",
+          "すべての ぎょうかいで ひろまった"
+        ],
+        "answer": 1,
+        "explain": "Câu cuối: 「課題は残っている」— vẫn còn thách thức."
+      }
     ],
-    "keywords": ["労働", "残業", "減らす", "法律", "在宅", "勤務", "取り入れる", "子育て", "一方で", "転職", "珍しい", "定年", "能力", "制度", "業界", "課題"]
+    "keywords": [
+      "労働",
+      "残業",
+      "減らす",
+      "法律",
+      "在宅",
+      "勤務",
+      "取り入れる",
+      "子育て",
+      "一方で",
+      "転職",
+      "珍しい",
+      "定年",
+      "能力",
+      "制度",
+      "業界",
+      "課題"
+    ],
+    "grammar": [
+      "Chương 21 | ～にとって",
+      "Chương 17 | ～から (nguyên nhân)",
+      "Chương 18 | 一方で、ただし",
+      "Chương 8 | Thể khả năng: 生かせる"
+    ]
   },
   {
     "id": "ja-07",
@@ -330,11 +1160,65 @@
       "en": "In Japan, the declining birth rate and ageing population are advancing rapidly. People aged 65 and over make up about 30% of the population, while the number of children born continues to fall year after year. The impact is especially serious in rural areas, because young people leave for the cities to go to university or find work.\n\nWhen the population shrinks, it becomes difficult to maintain schools, hospitals, bus routes and so on. In fact, shops have closed, and quite a few elderly people struggle to do their shopping.\n\nIn response to this situation, new initiatives have begun in many places. Some towns renovate empty houses and rent them cheaply to newcomers, and some villages are testing drones to deliver goods to mountain areas. Although problems are piling up, creative ideas that make use of each region's characteristics will surely be the key to opening up the future."
     },
     "questions": [
-      { "q": "ちほうで えいきょうが しんこくな りゆうは なにか。", "options": ["こうれいしゃが とかいへ いくから", "わかものが しんがくや しゅうしょくで とかいへ でていくから", "がっこうが おおすぎるから", "ドローンが ないから"], "answer": 1, "explain": "「若者が進学や就職のために都市へ出ていくため、影響が深刻だ」." },
-      { "q": "あきやに ついて どんな とりくみが しょうかいされているか。", "options": ["こわして こうえんに する", "かいそうして いじゅうしゃに やすく かす", "こうれいしゃに うる", "がっこうに する"], "answer": 1, "explain": "「空き家を改装して移住者に安く貸し出す町」." },
-      { "q": "ひっしゃの いけんに もっとも ちかいのは どれか。", "options": ["ちほうの みらいは くらい", "くにが すべて かいけつ すべきだ", "ちいきの とくしょくを いかした くふうが かぎに なる", "とかいに すむ べきだ"], "answer": 2, "explain": "「地域の特色を生かした工夫こそが、未来を切り開く鍵になるに違いない」— こそ nhấn mạnh, に違いない: chắc chắn." }
+      {
+        "q": "ちほうで えいきょうが しんこくな りゆうは なにか。",
+        "options": [
+          "こうれいしゃが とかいへ いくから",
+          "わかものが しんがくや しゅうしょくで とかいへ でていくから",
+          "がっこうが おおすぎるから",
+          "ドローンが ないから"
+        ],
+        "answer": 1,
+        "explain": "「若者が進学や就職のために都市へ出ていくため、影響が深刻だ」."
+      },
+      {
+        "q": "あきやに ついて どんな とりくみが しょうかいされているか。",
+        "options": [
+          "こわして こうえんに する",
+          "かいそうして いじゅうしゃに やすく かす",
+          "こうれいしゃに うる",
+          "がっこうに する"
+        ],
+        "answer": 1,
+        "explain": "「空き家を改装して移住者に安く貸し出す町」."
+      },
+      {
+        "q": "ひっしゃの いけんに もっとも ちかいのは どれか。",
+        "options": [
+          "ちほうの みらいは くらい",
+          "くにが すべて かいけつ すべきだ",
+          "ちいきの とくしょくを いかした くふうが かぎに なる",
+          "とかいに すむ べきだ"
+        ],
+        "answer": 2,
+        "explain": "「地域の特色を生かした工夫こそが、未来を切り開く鍵になるに違いない」— こそ nhấn mạnh, に違いない: chắc chắn."
+      }
     ],
-    "keywords": ["少子高齢化", "急速", "人口", "占める", "減り続ける", "地方", "進学", "就職", "深刻", "維持", "状況", "取り組み", "空き家", "移住者", "課題", "特色", "工夫"]
+    "keywords": [
+      "少子高齢化",
+      "急速",
+      "人口",
+      "占める",
+      "減り続ける",
+      "地方",
+      "進学",
+      "就職",
+      "深刻",
+      "維持",
+      "状況",
+      "取り組み",
+      "空き家",
+      "移住者",
+      "課題",
+      "特色",
+      "工夫"
+    ],
+    "grammar": [
+      "N2 | ～に違いない",
+      "N2 | ～ものの",
+      "Chương 20 | ～こそ",
+      "Chương 21 | ～に対して"
+    ]
   },
   {
     "id": "ja-08",
@@ -349,10 +1233,63 @@
       "en": "In recent years, the classroom has been changing dramatically. Many elementary and junior high schools now give each pupil their own tablet, and children have started learning not only from paper textbooks but also with digital materials.\n\nThis change has many advantages. Videos and audio make difficult content easier to understand, and teachers can set questions that match each child's level of understanding. For teachers, tasks such as marking have decreased, so they can spend more time preparing lessons.\n\nOn the other hand, some people worry about poorer eyesight from looking at screens for long periods and about children having fewer chances to write by hand. Technology is, after all, nothing more than a tool. What matters is thinking about how to use it to draw out children's motivation to learn."
     },
     "questions": [
-      { "q": "タブレットを つかう りてんとして あげられて いないのは どれか。", "options": ["むずかしい ないようが りかいしやすく なる", "りかいどに おうじた もんだいが だせる", "しりょくが よく なる", "きょうしの さいてんの さぎょうが へる"], "answer": 2, "explain": "Ngược lại, bài lo ngại 「視力の低下」(thị lực giảm)." },
-      { "q": "「その反面」の あとに かかれて いるのは なにか。", "options": ["ほかの りてん", "しんぱいな てん", "れきし", "けつろん だけ"], "answer": 1, "explain": "その反面 = mặt khác → giới thiệu mặt tiêu cực (điều đáng lo)." },
-      { "q": "ひっしゃが もっとも いいたい ことは なにか。", "options": ["テクノロジーを きんし すべきだ", "かみの きょうかしょは いらない", "テクノロジーは どうぐで あり、つかいかたが たいせつだ", "きょうしは ひつようない"], "answer": 2, "explain": "「テクノロジーはあくまでも道具にすぎない。大切なのは、それをどう使えば…」." }
+      {
+        "q": "タブレットを つかう りてんとして あげられて いないのは どれか。",
+        "options": [
+          "むずかしい ないようが りかいしやすく なる",
+          "りかいどに おうじた もんだいが だせる",
+          "しりょくが よく なる",
+          "きょうしの さいてんの さぎょうが へる"
+        ],
+        "answer": 2,
+        "explain": "Ngược lại, bài lo ngại 「視力の低下」(thị lực giảm)."
+      },
+      {
+        "q": "「その反面」の あとに かかれて いるのは なにか。",
+        "options": [
+          "ほかの りてん",
+          "しんぱいな てん",
+          "れきし",
+          "けつろん だけ"
+        ],
+        "answer": 1,
+        "explain": "その反面 = mặt khác → giới thiệu mặt tiêu cực (điều đáng lo)."
+      },
+      {
+        "q": "ひっしゃが もっとも いいたい ことは なにか。",
+        "options": [
+          "テクノロジーを きんし すべきだ",
+          "かみの きょうかしょは いらない",
+          "テクノロジーは どうぐで あり、つかいかたが たいせつだ",
+          "きょうしは ひつようない"
+        ],
+        "answer": 2,
+        "explain": "「テクノロジーはあくまでも道具にすぎない。大切なのは、それをどう使えば…」."
+      }
     ],
-    "keywords": ["近年", "風景", "配る", "教材", "利点", "理解", "応じる", "採点", "準備", "反面", "視力", "低下", "機会", "道具", "意欲", "引き出す"]
+    "keywords": [
+      "近年",
+      "風景",
+      "配る",
+      "教材",
+      "利点",
+      "理解",
+      "応じる",
+      "採点",
+      "準備",
+      "反面",
+      "視力",
+      "低下",
+      "機会",
+      "道具",
+      "意欲",
+      "引き出す"
+    ],
+    "grammar": [
+      "N2 | ～つつある",
+      "Chương 21 | ～に応じて",
+      "Chương 18 | その反面",
+      "Chương 19 | ～だろう (phán đoán)"
+    ]
   }
 ]

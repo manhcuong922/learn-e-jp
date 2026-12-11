@@ -1,0 +1,1030 @@
+[
+  {
+    "id": "ja-09",
+    "lang": "ja",
+    "level": "N5",
+    "topic": "Gia đình",
+    "title": "わたしの{家族|かぞく}",
+    "titleVi": "Gia đình tôi",
+    "grammar": [
+      "Chương 1 | N1 は N2 です",
+      "Chương 2 | Câu tồn tại: います／あります",
+      "Chương 4 | Nối tính từ: 白くて小さい",
+      "Chương 7 | V(bỏ ます) + に行きます (đi để làm gì)"
+    ],
+    "text": "{私|わたし}の{家族|かぞく}は{四人|よにん}です。{父|ちち}と{母|はは}と{兄|あに}と{私|わたし}です。\n\n{父|ちち}は{会社員|かいしゃいん}です。{毎日|まいにち}{電車|でんしゃ}で{会社|かいしゃ}へ{行|い}きます。{母|はは}は{料理|りょうり}がとても{上手|じょうず}です。{兄|あに}は{大学生|だいがくせい}で、{東京|とうきょう}に{住|す}んでいます。\n\n{私|わたし}の{家|いえ}には{犬|いぬ}が{一匹|いっぴき}います。{名前|なまえ}はポチです。{白|しろ}くて{小|ちい}さい{犬|いぬ}です。{日曜日|にちようび}は{家族|かぞく}みんなで{公園|こうえん}へ{散歩|さんぽ}に{行|い}きます。",
+    "trans": {
+      "vi": "Gia đình tôi có bốn người: bố, mẹ, anh trai và tôi.\n\nBố tôi là nhân viên công ty. Ngày nào bố cũng đi tàu điện đến công ty. Mẹ tôi nấu ăn rất giỏi. Anh tôi là sinh viên đại học, đang sống ở Tokyo.\n\nNhà tôi có một con chó. Tên nó là Pochi. Đó là một con chó trắng và nhỏ. Chủ nhật, cả nhà cùng đi dạo ở công viên.",
+      "en": "There are four people in my family: my father, my mother, my older brother and me.\n\nMy father is an office worker. He goes to work by train every day. My mother is very good at cooking. My brother is a university student and lives in Tokyo.\n\nWe have a dog at home. Its name is Pochi. It is a small white dog. On Sundays the whole family goes for a walk in the park."
+    },
+    "questions": [
+      {
+        "q": "かぞくは なんにんですか。",
+        "options": [
+          "さんにん",
+          "よにん",
+          "ごにん",
+          "ろくにん"
+        ],
+        "answer": 1,
+        "explain": "「私の家族は四人です」."
+      },
+      {
+        "q": "おにいさんは どこに すんでいますか。",
+        "options": [
+          "いえ",
+          "かいしゃの ちかく",
+          "とうきょう",
+          "こうえんの そば"
+        ],
+        "answer": 2,
+        "explain": "「兄は大学生で、東京に住んでいます」."
+      },
+      {
+        "q": "ポチは どんな いぬですか。",
+        "options": [
+          "くろくて おおきい",
+          "しろくて ちいさい",
+          "しろくて おおきい",
+          "ちゃいろくて ちいさい"
+        ],
+        "answer": 1,
+        "explain": "「白くて小さい犬です」— 〜くて nối hai tính từ."
+      }
+    ],
+    "keywords": [
+      "家族",
+      "会社員",
+      "電車",
+      "料理",
+      "上手",
+      "大学生",
+      "住む",
+      "犬",
+      "名前",
+      "白い",
+      "公園",
+      "散歩"
+    ]
+  },
+  {
+    "id": "ja-10",
+    "lang": "ja",
+    "level": "N5",
+    "topic": "Thời tiết",
+    "title": "{日本|にほん}の{季節|きせつ}",
+    "titleVi": "Bốn mùa ở Nhật",
+    "grammar": [
+      "Chương 4 | So sánh: 夏より涼しい／いちばん好き",
+      "Chương 7 | Lý do: ～から",
+      "Chương 2 | Trợ từ から・まで, で (nơi chốn hành động)"
+    ],
+    "text": "{日本|にほん}には{四|よっ}つの{季節|きせつ}があります。\n\n{春|はる}は{暖|あたた}かいです。{三月|さんがつ}から{四月|しがつ}まで、さくらの{花|はな}がきれいです。{夏|なつ}はとても{暑|あつ}いです。{海|うみ}で{泳|およ}ぐ{人|ひと}が{多|おお}いです。{秋|あき}は{涼|すず}しくて、{食|た}べ{物|もの}がおいしいです。{冬|ふゆ}は{寒|さむ}いです。{北|きた}のほうでは{雪|ゆき}がたくさん{降|ふ}ります。\n\n{私|わたし}は{秋|あき}がいちばん{好|す}きです。{夏|なつ}より{涼|すず}しいですから。あなたはどの{季節|きせつ}が{好|す}きですか。",
+    "trans": {
+      "vi": "Nhật Bản có bốn mùa.\n\nMùa xuân ấm áp. Từ tháng ba đến tháng tư, hoa anh đào rất đẹp. Mùa hè rất nóng. Có nhiều người bơi ở biển. Mùa thu mát mẻ và đồ ăn ngon. Mùa đông lạnh. Ở phía bắc, tuyết rơi rất nhiều.\n\nTôi thích mùa thu nhất. Vì mát hơn mùa hè. Bạn thích mùa nào?",
+      "en": "Japan has four seasons.\n\nSpring is warm. From March to April, the cherry blossoms are beautiful. Summer is very hot. Many people swim in the sea. Autumn is cool and the food is delicious. Winter is cold. In the north it snows a lot.\n\nI like autumn best, because it is cooler than summer. Which season do you like?"
+    },
+    "questions": [
+      {
+        "q": "さくらは いつ きれいですか。",
+        "options": [
+          "いちがつ から にがつ",
+          "さんがつ から しがつ",
+          "ろくがつ から しちがつ",
+          "じゅうがつ"
+        ],
+        "answer": 1,
+        "explain": "「三月から四月まで、さくらの花がきれいです」."
+      },
+      {
+        "q": "ふゆ、きたの ほうは どうですか。",
+        "options": [
+          "あたたかい",
+          "ゆきが たくさん ふる",
+          "うみで およぐ",
+          "さくらが さく"
+        ],
+        "answer": 1,
+        "explain": "「北のほうでは雪がたくさん降ります」."
+      },
+      {
+        "q": "わたしは どうして あきが すきですか。",
+        "options": [
+          "さくらが きれいだから",
+          "なつより すずしいから",
+          "ゆきが ふるから",
+          "うみで およげるから"
+        ],
+        "answer": 1,
+        "explain": "「夏より涼しいですから」— ～から: vì."
+      }
+    ],
+    "keywords": [
+      "季節",
+      "春",
+      "暖かい",
+      "花",
+      "夏",
+      "暑い",
+      "海",
+      "泳ぐ",
+      "秋",
+      "涼しい",
+      "冬",
+      "寒い",
+      "雪",
+      "降る",
+      "好き"
+    ]
+  },
+  {
+    "id": "ja-11",
+    "lang": "ja",
+    "level": "N5",
+    "topic": "Ăn uống",
+    "title": "レストランで",
+    "titleVi": "Ở nhà hàng",
+    "grammar": [
+      "Chương 3 | Thể ます: ～ませんか／～ましょう (rủ rê)",
+      "Chương 5 | Thể て: 見て、～てください",
+      "Chương 6 | Thể た: 食べたあとで",
+      "Chương 22 | Trích dẫn: 「…」と言いました"
+    ],
+    "text": "{金曜日|きんようび}の{夜|よる}、{友|とも}だちのリンさんとレストランへ{行|い}きました。\n\n{店員|てんいん}:いらっしゃいませ。{何名様|なんめいさま}ですか。\n{私|わたし}:{二人|ふたり}です。\n\nメニューを{見|み}て、{私|わたし}はラーメンを、リンさんはすしを{頼|たの}みました。「{飲|の}み{物|もの}は{何|なに}がいいですか」「お{茶|ちゃ}をください」\n\nラーメンは{熱|あつ}くて、とてもおいしかったです。{食|た}べたあとで、リンさんが「{来週|らいしゅう}、いっしょに{映画|えいが}を{見|み}ませんか」と{言|い}いました。{私|わたし}は「いいですね。{見|み}ましょう」と{答|こた}えました。",
+    "trans": {
+      "vi": "Tối thứ Sáu, tôi đi nhà hàng với bạn tôi là Linh.\n\nNhân viên: Xin mời vào. Quý khách đi mấy người ạ?\nTôi: Hai người.\n\nXem thực đơn xong, tôi gọi mì ramen, còn Linh gọi sushi. \"Đồ uống thì dùng gì ạ?\" \"Cho tôi trà.\"\n\nMì ramen nóng hổi và rất ngon. Ăn xong, Linh nói: \"Tuần sau cùng đi xem phim không?\" Tôi trả lời: \"Hay đấy. Đi xem đi.\"",
+      "en": "On Friday evening, I went to a restaurant with my friend Linh.\n\nStaff: Welcome. How many people?\nMe: Two.\n\nAfter looking at the menu, I ordered ramen and Linh ordered sushi. 'What would you like to drink?' 'Tea, please.'\n\nThe ramen was hot and very delicious. After we ate, Linh said, 'Would you like to see a film together next week?' I answered, 'Sounds good. Let's see one.'"
+    },
+    "questions": [
+      {
+        "q": "なんにんで レストランへ いきましたか。",
+        "options": [
+          "ひとり",
+          "ふたり",
+          "さんにん",
+          "よにん"
+        ],
+        "answer": 1,
+        "explain": "「二人です」."
+      },
+      {
+        "q": "リンさんは なにを たのみましたか。",
+        "options": [
+          "ラーメン",
+          "すし",
+          "おちゃ だけ",
+          "カレー"
+        ],
+        "answer": 1,
+        "explain": "「リンさんはすしを頼みました」."
+      },
+      {
+        "q": "らいしゅう ふたりは なにを しますか。",
+        "options": [
+          "レストランへ いく",
+          "えいがを みる",
+          "すしを つくる",
+          "べんきょうする"
+        ],
+        "answer": 1,
+        "explain": "「いっしょに映画を見ませんか」「見ましょう」— rủ đi xem phim."
+      }
+    ],
+    "keywords": [
+      "金曜日",
+      "夜",
+      "店員",
+      "二人",
+      "見る",
+      "頼む",
+      "飲み物",
+      "お茶",
+      "熱い",
+      "来週",
+      "映画",
+      "答える"
+    ]
+  },
+  {
+    "id": "ja-12",
+    "lang": "ja",
+    "level": "N4",
+    "topic": "Sức khỏe",
+    "title": "かぜをひいたとき",
+    "titleVi": "Khi bị cảm",
+    "grammar": [
+      "Chương 13 | ～てしまう (lỡ, ngoài ý muốn)",
+      "Chương 9 | Điều kiện ～たら・～と (起きたら、行くと)",
+      "Chương 6 | ～たほうがいい／～ないでください／～なければならない",
+      "Chương 12 | ～てくれる (làm giúp mình)",
+      "Chương 8 | ～ことができる"
+    ],
+    "text": "{先週|せんしゅう}、かぜをひいてしまいました。{朝|あさ}{起|お}きたら、のどが{痛|いた}くて、{熱|ねつ}もありました。\n\n{病院|びょういん}へ{行|い}くと、{医者|いしゃ}は「{二|に}、{三日|さんにち}{学校|がっこう}を{休|やす}んだほうがいいですよ。{薬|くすり}を{飲|の}んで、{早|はや}く{寝|ね}てください。お{風呂|ふろ}には{入|はい}らないでください」と{言|い}いました。\n\n{私|わたし}は{一人|ひとり}で{住|す}んでいるので、{料理|りょうり}を{作|つく}ることができませんでした。すると、となりの{部屋|へや}の{友|とも}だちがおかゆを{作|つく}ってくれました。とてもうれしかったです。{今|いま}はもう{元気|げんき}になりました。{来週|らいしゅう}からまたアルバイトをしなければなりません。",
+    "trans": {
+      "vi": "Tuần trước tôi lỡ bị cảm. Sáng thức dậy thì thấy đau họng và còn bị sốt.\n\nĐến bệnh viện, bác sĩ nói: \"Em nên nghỉ học hai, ba ngày. Uống thuốc rồi đi ngủ sớm nhé. Đừng tắm bồn.\"\n\nVì sống một mình nên tôi không nấu ăn được. Thế là người bạn phòng bên cạnh đã nấu cháo cho tôi. Tôi rất vui. Giờ tôi đã khỏe lại. Từ tuần sau tôi lại phải đi làm thêm.",
+      "en": "Last week I caught a cold. When I woke up in the morning, my throat hurt and I also had a fever.\n\nWhen I went to the hospital, the doctor said, 'You should stay home from school for two or three days. Take the medicine and go to bed early. Please don't take a bath.'\n\nBecause I live alone, I couldn't cook. Then my friend in the next room made rice porridge for me. I was very happy. Now I'm well again. From next week, I have to go back to my part-time job."
+    },
+    "questions": [
+      {
+        "q": "いしゃは なんと いいましたか。",
+        "options": [
+          "すぐ がっこうへ いきなさい",
+          "に、さんにち がっこうを やすんだほうが いい",
+          "おふろに はいったほうが いい",
+          "くすりは のまないで"
+        ],
+        "answer": 1,
+        "explain": "「二、三日学校を休んだほうがいいですよ」— ～たほうがいい: nên."
+      },
+      {
+        "q": "おかゆを つくって くれたのは だれですか。",
+        "options": [
+          "いしゃ",
+          "はは",
+          "となりの へやの ともだち",
+          "わたし"
+        ],
+        "answer": 2,
+        "explain": "「となりの部屋の友だちがおかゆを作ってくれました」— ～てくれる: ai đó làm cho mình."
+      },
+      {
+        "q": "らいしゅうから なにを しなければ なりませんか。",
+        "options": [
+          "びょういんへ いく",
+          "アルバイト",
+          "りょうりの べんきょう",
+          "ひっこし"
+        ],
+        "answer": 1,
+        "explain": "「来週からまたアルバイトをしなければなりません」."
+      }
+    ],
+    "keywords": [
+      "先週",
+      "痛い",
+      "熱",
+      "病院",
+      "医者",
+      "休む",
+      "薬",
+      "早く",
+      "一人",
+      "料理",
+      "作る",
+      "部屋",
+      "元気"
+    ]
+  },
+  {
+    "id": "ja-13",
+    "lang": "ja",
+    "level": "N4",
+    "topic": "Học tập",
+    "title": "{日本語|にほんご}の{勉強|べんきょう}",
+    "titleVi": "Học tiếng Nhật",
+    "grammar": [
+      "Chương 8 | Thể khả năng (話せる、聞き取れる、言える)",
+      "Chương 14 | ～ことにする／～ようになる／～ために",
+      "Chương 8 | ～つもりです (dự định)",
+      "Chương 9 | ～と (続けると)"
+    ],
+    "text": "{日本|にほん}に{来|き}たとき、{私|わたし}は{日本語|にほんご}がほとんど{話|はな}せませんでした。{店|みせ}で{買|か}い{物|もの}をするときも、{言葉|ことば}がわからなくて{困|こま}りました。\n\nそこで、{毎日|まいにち}{三十分|さんじゅっぷん}、{日本|にほん}のドラマを{見|み}ることにしました。{最初|さいしょ}は{全然|ぜんぜん}わかりませんでしたが、{半年|はんとし}ぐらい{続|つづ}けると、{少|すこ}しずつ{聞|き}き{取|と}れるようになりました。\n\n{今|いま}では{友|とも}だちと{日本語|にほんご}で{冗談|じょうだん}が{言|い}えるようになりました。{来年|らいねん}はN3に{合格|ごうかく}するために、{漢字|かんじ}の{勉強|べんきょう}もがんばるつもりです。",
+    "trans": {
+      "vi": "Khi mới đến Nhật, tôi gần như không nói được tiếng Nhật. Ngay cả khi mua đồ ở cửa hàng, tôi cũng bối rối vì không hiểu từ ngữ.\n\nVì vậy, tôi quyết định mỗi ngày xem phim truyền hình Nhật 30 phút. Lúc đầu tôi chẳng hiểu gì, nhưng tiếp tục khoảng nửa năm thì dần dần đã nghe ra được.\n\nGiờ tôi đã có thể nói đùa với bạn bè bằng tiếng Nhật. Năm sau, để đỗ N3, tôi định cố gắng học cả chữ kanji.",
+      "en": "When I came to Japan, I could hardly speak Japanese. Even when shopping, I had trouble because I didn't understand the words.\n\nSo I decided to watch Japanese dramas for thirty minutes every day. At first I didn't understand anything, but after continuing for about half a year, I gradually became able to catch what was said.\n\nNow I can make jokes with my friends in Japanese. Next year, I plan to work hard on kanji too, so that I can pass N3."
+    },
+    "questions": [
+      {
+        "q": "にほんに きたとき、わたしは どうでしたか。",
+        "options": [
+          "にほんごが じょうずだった",
+          "にほんごが ほとんど はなせなかった",
+          "かんじが よめた",
+          "ドラマが よく わかった"
+        ],
+        "answer": 1,
+        "explain": "「日本語がほとんど話せませんでした」— thể khả năng phủ định quá khứ."
+      },
+      {
+        "q": "わたしは なにを することに しましたか。",
+        "options": [
+          "まいにち ドラマを みる",
+          "がっこうを やめる",
+          "みせで はたらく",
+          "まいにち かんじを 100こ おぼえる"
+        ],
+        "answer": 0,
+        "explain": "「毎日三十分、日本のドラマを見ることにしました」— ～ことにする: quyết định."
+      },
+      {
+        "q": "らいねんの もくひょうは なんですか。",
+        "options": [
+          "N5に ごうかくする",
+          "N3に ごうかくする",
+          "ドラマを つくる",
+          "にほんへ いく"
+        ],
+        "answer": 1,
+        "explain": "「来年はN3に合格するために…」."
+      }
+    ],
+    "keywords": [
+      "話す",
+      "言葉",
+      "困る",
+      "見る",
+      "最初",
+      "全然",
+      "続ける",
+      "聞き取る",
+      "冗談",
+      "来年",
+      "合格",
+      "漢字",
+      "勉強"
+    ]
+  },
+  {
+    "id": "ja-14",
+    "lang": "ja",
+    "level": "N4",
+    "topic": "Bạn bè",
+    "title": "{友|とも}だちからのプレゼント",
+    "titleVi": "Món quà từ bạn",
+    "grammar": [
+      "Chương 12 | あげる・くれる・もらう; ～てあげる／～てもらう",
+      "Chương 13 | ～てある (書いてありました)",
+      "Chương 6 | ～たり～たりする",
+      "Chương 15 | Danh từ hóa: いれ方 (cách pha)"
+    ],
+    "text": "{先月|せんげつ}は{私|わたし}の{誕生日|たんじょうび}でした。{日本人|にほんじん}の{友|とも}だちの{山田|やまだ}さんが{手作|てづく}りのケーキをくれました。{上|うえ}に「おめでとう」と{書|か}いてありました。\n\n{私|わたし}はお{礼|れい}に、ベトナムのコーヒーを{山田|やまだ}さんにあげました。{山田|やまだ}さんはとても{喜|よろこ}んで、「{今度|こんど}、いれ{方|かた}を{教|おし}えてもらえませんか」と{言|い}いました。\n\nそれで、{週末|しゅうまつ}に{私|わたし}の{部屋|へや}でベトナムコーヒーのいれ{方|かた}を{教|おし}えてあげました。{山田|やまだ}さんは{妹|いもうと}さんにも{教|おし}えてあげたいと{言|い}っていました。プレゼントをあげたりもらったりすると、{友情|ゆうじょう}が{深|ふか}くなる{気|き}がします。",
+    "trans": {
+      "vi": "Tháng trước là sinh nhật tôi. Bạn người Nhật của tôi là Yamada đã tặng tôi một chiếc bánh tự làm. Trên bánh có viết chữ \"Chúc mừng\".\n\nĐể cảm ơn, tôi tặng Yamada cà phê Việt Nam. Yamada rất vui và nói: \"Lần tới chỉ cho mình cách pha được không?\"\n\nThế là cuối tuần, tôi chỉ cho Yamada cách pha cà phê Việt Nam ở phòng tôi. Yamada nói muốn chỉ lại cho em gái nữa. Tôi cảm thấy khi tặng và nhận quà, tình bạn trở nên sâu sắc hơn.",
+      "en": "Last month was my birthday. My Japanese friend Yamada gave me a homemade cake. 'Congratulations' was written on top.\n\nTo thank her, I gave Yamada some Vietnamese coffee. She was delighted and said, 'Could you teach me how to make it next time?'\n\nSo at the weekend, I taught her how to make Vietnamese coffee in my room. She said she wanted to teach her younger sister too. I feel that giving and receiving presents makes a friendship deeper."
+    },
+    "questions": [
+      {
+        "q": "やまださんは わたしに なにを くれましたか。",
+        "options": [
+          "ベトナムの コーヒー",
+          "てづくりの ケーキ",
+          "ほん",
+          "はな"
+        ],
+        "answer": 1,
+        "explain": "「山田さんが手作りのケーキをくれました」— くれる: người khác cho mình."
+      },
+      {
+        "q": "わたしは やまださんに なにを あげましたか。",
+        "options": [
+          "ケーキ",
+          "ベトナムの コーヒー",
+          "おかね",
+          "てがみ"
+        ],
+        "answer": 1,
+        "explain": "「ベトナムのコーヒーを山田さんにあげました」— あげる: mình cho người khác."
+      },
+      {
+        "q": "しゅうまつに わたしは なにを しましたか。",
+        "options": [
+          "やまださんに コーヒーの いれかたを おしえてあげた",
+          "ケーキを つくった",
+          "いもうとさんに あった",
+          "パーティーを した"
+        ],
+        "answer": 0,
+        "explain": "「いれ方を教えてあげました」— ～てあげる: làm gì cho người khác."
+      }
+    ],
+    "keywords": [
+      "誕生日",
+      "手作り",
+      "書く",
+      "お礼",
+      "喜ぶ",
+      "今度",
+      "教える",
+      "週末",
+      "妹",
+      "友情",
+      "深い"
+    ]
+  },
+  {
+    "id": "ja-15",
+    "lang": "ja",
+    "level": "N4",
+    "topic": "Du lịch",
+    "title": "{旅行|りょこう}の{計画|けいかく}",
+    "titleVi": "Kế hoạch du lịch",
+    "grammar": [
+      "Chương 8 | Thể ý chí: ～ようと思う; ～つもり",
+      "Chương 10 | ～そうです (truyền đạt: nghe nói)",
+      "Chương 13 | ～ておく (làm sẵn)",
+      "Chương 9 | もし～たら",
+      "Chương 14 | ～ことにする／～ようにしている"
+    ],
+    "text": "{夏休|なつやす}みに、{友|とも}だちと{北海道|ほっかいどう}へ{旅行|りょこう}しようと{思|おも}っています。{北海道|ほっかいどう}は{夏|なつ}でも{涼|すず}しいそうです。\n\n{飛行機|ひこうき}のチケットはもう{予約|よやく}しておきました。{一日目|いちにちめ}は{札幌|さっぽろ}で{有名|ゆうめい}なラーメンを{食|た}べるつもりです。{二日目|ふつかめ}は{車|くるま}を{借|か}りて、ラベンダー{畑|ばたけ}を{見|み}に{行|い}きます。{天気|てんき}がよかったら、{湖|みずうみ}でボートにも{乗|の}りたいです。\n\nもし{雨|あめ}が{降|ふ}ったら、{博物館|はくぶつかん}に{行|い}くことにしました。{旅行|りょこう}のためにお{金|かね}をためているので、{今|いま}はあまり{外食|がいしょく}をしないようにしています。",
+    "trans": {
+      "vi": "Kỳ nghỉ hè, tôi định đi du lịch Hokkaido với bạn. Nghe nói Hokkaido mùa hè cũng mát.\n\nTôi đã đặt sẵn vé máy bay. Ngày thứ nhất, tôi định ăn mì ramen nổi tiếng ở Sapporo. Ngày thứ hai, chúng tôi sẽ thuê xe đi ngắm cánh đồng oải hương. Nếu trời đẹp, tôi còn muốn đi thuyền trên hồ.\n\nChúng tôi đã quyết định nếu trời mưa thì sẽ đi bảo tàng. Vì đang để dành tiền cho chuyến đi nên dạo này tôi cố gắng ít ăn ngoài.",
+      "en": "I'm thinking of travelling to Hokkaido with a friend in the summer holidays. I hear Hokkaido is cool even in summer.\n\nI've already booked the plane tickets. On the first day, I plan to eat the famous ramen in Sapporo. On the second day, we'll rent a car and go to see the lavender fields. If the weather is good, I'd also like to ride a boat on the lake.\n\nWe've decided that if it rains, we'll go to a museum. Because I'm saving money for the trip, I'm trying not to eat out much these days."
+    },
+    "questions": [
+      {
+        "q": "ほっかいどうの なつは どうだと いっていますか。",
+        "options": [
+          "とても あつい",
+          "なつでも すずしい",
+          "ゆきが ふる",
+          "あめが おおい"
+        ],
+        "answer": 1,
+        "explain": "「北海道は夏でも涼しいそうです」— ～そうです: nghe nói."
+      },
+      {
+        "q": "あめが ふったら どうしますか。",
+        "options": [
+          "ボートに のる",
+          "はくぶつかんへ いく",
+          "ラーメンを たべる",
+          "いえに かえる"
+        ],
+        "answer": 1,
+        "explain": "「もし雨が降ったら、博物館に行くことにしました」."
+      },
+      {
+        "q": "いま どうして あまり がいしょくを しないのですか。",
+        "options": [
+          "りょうりが すきだから",
+          "りょこうの ために おかねを ためているから",
+          "びょうきだから",
+          "みせが ないから"
+        ],
+        "answer": 1,
+        "explain": "「旅行のためにお金をためているので…」."
+      }
+    ],
+    "keywords": [
+      "夏休み",
+      "旅行",
+      "思う",
+      "飛行機",
+      "予約",
+      "有名",
+      "借りる",
+      "天気",
+      "湖",
+      "乗る",
+      "雨",
+      "博物館",
+      "外食"
+    ]
+  },
+  {
+    "id": "ja-16",
+    "lang": "ja",
+    "level": "N3",
+    "topic": "Thiên tai",
+    "domain": "env",
+    "title": "{地震|じしん}に{備|そな}える",
+    "titleVi": "Phòng bị động đất",
+    "grammar": [
+      "Chương 14 | ～ように (để mà)",
+      "Chương 13 | ～ておく",
+      "Chương 11 | Bị động: ～と言われている",
+      "Chương 19 | ～べきだ (nên)",
+      "Chương 20 | ～ほど (càng… càng)"
+    ],
+    "text": "{日本|にほん}は{地震|じしん}が{多|おお}い{国|くに}だ。いつ{大|おお}きな{地震|じしん}が{起|お}きてもあわてないように、{普段|ふだん}から{準備|じゅんび}しておくことが{大切|たいせつ}だと{言|い}われている。\n\nまず、{家具|かぐ}が{倒|たお}れないように、{壁|かべ}に{固定|こてい}しておこう。また、{水|みず}や{食料|しょくりょう}は{最低|さいてい}{三日分|みっかぶん}を{用意|ようい}しておくべきだ。{停電|ていでん}に{備|そな}えて、{懐中電灯|かいちゅうでんとう}や{電池|でんち}も{必要|ひつよう}である。\n\nさらに、{家族|かぞく}で{避難|ひなん}{場所|ばしょ}や{連絡|れんらく}{方法|ほうほう}を{決|き}めておくと{安心|あんしん}だ。{地震|じしん}のときは{電話|でんわ}がつながりにくくなることが{多|おお}いからだ。{実際|じっさい}、{前回|ぜんかい}の{地震|じしん}では、{準備|じゅんび}をしていた{人|ひと}ほど{落|お}ち{着|つ}いて{行動|こうどう}できたそうだ。",
+    "trans": {
+      "vi": "Nhật Bản là đất nước có nhiều động đất. Người ta nói rằng điều quan trọng là chuẩn bị sẵn từ thường ngày để dù động đất lớn xảy ra lúc nào cũng không hoảng loạn.\n\nTrước hết, hãy cố định đồ đạc vào tường để chúng không đổ. Ngoài ra, nên chuẩn bị sẵn nước và thực phẩm cho ít nhất ba ngày. Để phòng mất điện, cũng cần đèn pin và pin.\n\nHơn nữa, cả nhà thống nhất trước nơi sơ tán và cách liên lạc thì sẽ yên tâm. Vì khi động đất, điện thoại thường khó gọi được. Thực tế, nghe nói trong trận động đất lần trước, người càng chuẩn bị kỹ càng có thể hành động bình tĩnh.",
+      "en": "Japan is a country with many earthquakes. It is said that it is important to prepare in everyday life so that you won't panic whenever a big earthquake strikes.\n\nFirst, fix your furniture to the walls so that it won't fall over. You should also store water and food for at least three days. To prepare for power cuts, you also need a torch and batteries.\n\nFurthermore, you will feel safer if your family decides on an evacuation site and a way to contact each other in advance, because phone lines are often hard to get through during an earthquake. In fact, it is reported that in the last earthquake, the better prepared people were, the more calmly they could act."
+    },
+    "questions": [
+      {
+        "q": "かぐに ついて どう するべきだと いっているか。",
+        "options": [
+          "あたらしく かいかえる",
+          "たおれないように かべに こていする",
+          "そとに だす",
+          "すくなく する"
+        ],
+        "answer": 1,
+        "explain": "「家具が倒れないように、壁に固定しておこう」— ～ように: để (không) …."
+      },
+      {
+        "q": "みずや しょくりょうは どのぐらい よういするべきか。",
+        "options": [
+          "いちにちぶん",
+          "さいてい みっかぶん",
+          "いっしゅうかんぶん",
+          "いっかげつぶん"
+        ],
+        "answer": 1,
+        "explain": "「最低三日分を用意しておくべきだ」."
+      },
+      {
+        "q": "ひなんばしょや れんらくほうほうを きめておく りゆうは なにか。",
+        "options": [
+          "でんわが つながりにくく なるから",
+          "でんきが たかいから",
+          "かぞくが おおいから",
+          "ほうりつで きまっているから"
+        ],
+        "answer": 0,
+        "explain": "「地震のときは電話がつながりにくくなることが多いからだ」."
+      }
+    ],
+    "keywords": [
+      "地震",
+      "起きる",
+      "準備",
+      "大切",
+      "家具",
+      "倒れる",
+      "壁",
+      "食料",
+      "用意",
+      "停電",
+      "必要",
+      "避難",
+      "連絡",
+      "安心",
+      "実際",
+      "行動"
+    ]
+  },
+  {
+    "id": "ja-17",
+    "lang": "ja",
+    "level": "N3",
+    "topic": "Mua sắm",
+    "domain": "biz",
+    "title": "ネットショッピングのトラブル",
+    "titleVi": "Rắc rối khi mua sắm trên mạng",
+    "grammar": [
+      "Chương 10 | ～らしい／～ようだ／～によると～そうだ",
+      "Chương 16 | ～につれて",
+      "Chương 11 | Bị động: 送られてきた、書かれていなかった",
+      "Chương 22 | ～という (nội dung trích dẫn)"
+    ],
+    "text": "{最近|さいきん}、インターネットで{買|か}い{物|もの}をする{人|ひと}が{増|ふ}えるにつれて、トラブルも{増|ふ}えているらしい。{消費者|しょうひしゃ}センターによると、{特|とく}に{多|おお}いのは「{注文|ちゅうもん}した{商品|しょうひん}が{届|とど}かない」「{写真|しゃしん}と{全然|ぜんぜん}{違|ちが}う{物|もの}が{送|おく}られてきた」という{相談|そうだん}だそうだ。\n\n{私|わたし}も{先月|せんげつ}、{有名|ゆうめい}なブランドのかばんを{半額|はんがく}で{売|う}っているサイトを{見|み}つけた。{安|やす}すぎるので、{偽物|にせもの}ではないかと{思|おも}って{調|しら}べてみると、{会社|かいしゃ}の{住所|じゅうしょ}も{電話番号|でんわばんごう}も{書|か}かれていなかった。どうやら{詐欺|さぎ}のサイトだったようだ。\n\n{安|やす}さだけで{選|えら}ばずに、{口|くち}コミや{会社|かいしゃ}の{情報|じょうほう}を{確認|かくにん}してから{買|か}うようにしたい。",
+    "trans": {
+      "vi": "Gần đây, nghe nói số người mua sắm trên mạng càng tăng thì rắc rối cũng càng tăng. Theo trung tâm bảo vệ người tiêu dùng, các khiếu nại nhiều nhất là \"hàng đặt mua không đến\" và \"nhận được hàng khác hẳn ảnh\".\n\nTháng trước, tôi cũng thấy một trang web bán túi hàng hiệu nổi tiếng với giá chỉ một nửa. Vì rẻ quá nên tôi nghi là hàng giả, thử tìm hiểu thì thấy trang không ghi cả địa chỉ lẫn số điện thoại của công ty. Có vẻ đó là trang lừa đảo.\n\nTôi muốn tập thói quen không chọn chỉ vì rẻ, mà kiểm tra đánh giá và thông tin công ty rồi mới mua.",
+      "en": "Recently, it seems that as more people shop online, problems are increasing too. According to the consumer centre, the most common complaints are that 'the item I ordered never arrived' and 'I was sent something completely different from the photo'.\n\nLast month, I too found a website selling a famous brand of bag at half price. Because it was too cheap, I wondered if it was fake, and when I checked, neither the company's address nor its phone number was given. It seems it was a scam site.\n\nI want to make a habit of not choosing on price alone, but checking reviews and company information before buying."
+    },
+    "questions": [
+      {
+        "q": "しょうひしゃセンターに とくに おおい そうだんは なにか。",
+        "options": [
+          "しょうひんが たかすぎる",
+          "しょうひんが とどかない、しゃしんと ちがう ものが とどく",
+          "サイトが おそい",
+          "ポイントが つかえない"
+        ],
+        "answer": 1,
+        "explain": "「注文した商品が届かない」「写真と全然違う物が送られてきた」という相談."
+      },
+      {
+        "q": "わたしが にせものでは ないかと おもった りゆうは なにか。",
+        "options": [
+          "やすすぎたから",
+          "しゃしんが なかったから",
+          "ともだちが いったから",
+          "ブランドが ゆうめいだから"
+        ],
+        "answer": 0,
+        "explain": "「安すぎるので、偽物ではないかと思って」."
+      },
+      {
+        "q": "ひっしゃは これから どう したいと いっているか。",
+        "options": [
+          "もう ネットで かわない",
+          "やすい ものだけ かう",
+          "くちコミや じょうほうを かくにんしてから かう",
+          "ブランドの ものは かわない"
+        ],
+        "answer": 2,
+        "explain": "「口コミや会社の情報を確認してから買うようにしたい」."
+      }
+    ],
+    "keywords": [
+      "最近",
+      "増える",
+      "消費者",
+      "注文",
+      "商品",
+      "届く",
+      "相談",
+      "半額",
+      "偽物",
+      "調べる",
+      "住所",
+      "詐欺",
+      "選ぶ",
+      "情報",
+      "確認"
+    ]
+  },
+  {
+    "id": "ja-18",
+    "lang": "ja",
+    "level": "N3",
+    "topic": "Văn hóa",
+    "domain": "culture",
+    "title": "{日本|にほん}の{祭|まつ}り",
+    "titleVi": "Lễ hội Nhật Bản",
+    "grammar": [
+      "Chương 21 | Cụm trợ từ: ～によって／～として／～を通じて／～にわたって",
+      "Chương 17 | Nguyên nhân: ～ため",
+      "Chương 11 | Bị động: 行われる、言われている、守られていく",
+      "Chương 6 | ～たり～たりする"
+    ],
+    "text": "{日本|にほん}では{一年|いちねん}を{通|つう}じて、{各地|かくち}でさまざまな{祭|まつ}りが{行|おこな}われている。{祭|まつ}りは{地域|ちいき}によって{形|かたち}が{異|こと}なるが、{多|おお}くは{豊作|ほうさく}を{祈|いの}ったり、{神様|かみさま}に{感謝|かんしゃ}したりするために{始|はじ}まったと{言|い}われている。\n\n{例|たと}えば、{京都|きょうと}の{祇園祭|ぎおんまつり}は{千年|せんねん}{以上|いじょう}の{歴史|れきし}を{持|も}ち、{七月|しちがつ}の{一|いっ}か{月|げつ}にわたって{行|おこな}われる。{青森|あおもり}のねぶた{祭|まつり}では、{大|おお}きな{灯籠|とうろう}が{町|まち}を{練|ね}り{歩|ある}き、{毎年|まいとし}{多|おお}くの{観光客|かんこうきゃく}が{訪|おとず}れる。\n\n{最近|さいきん}は{若者|わかもの}が{減|へ}ったため、{祭|まつ}りを{続|つづ}けるのが{難|むずか}しくなっている{地域|ちいき}もある。そこで、{外国人|がいこくじん}の{住民|じゅうみん}にも{参加|さんか}してもらうなど、{新|あたら}しい{取|と}り{組|く}みが{始|はじ}まっている。{祭|まつ}りは{地域|ちいき}の{文化|ぶんか}として、これからも{大切|たいせつ}に{守|まも}られていくだろう。",
+    "trans": {
+      "vi": "Ở Nhật, suốt cả năm có rất nhiều lễ hội được tổ chức ở các địa phương. Hình thức lễ hội khác nhau tùy vùng, nhưng người ta nói rằng phần lớn bắt đầu từ việc cầu mùa màng bội thu hay tạ ơn thần linh.\n\nVí dụ, lễ hội Gion ở Kyoto có lịch sử hơn một nghìn năm và kéo dài suốt cả tháng bảy. Ở lễ hội Nebuta tại Aomori, những chiếc đèn lồng khổng lồ diễu hành khắp phố, mỗi năm thu hút rất đông du khách.\n\nGần đây, do người trẻ giảm, có những vùng khó duy trì lễ hội. Vì thế, các sáng kiến mới đã bắt đầu, như mời cả cư dân nước ngoài cùng tham gia. Lễ hội có lẽ sẽ tiếp tục được gìn giữ trân trọng như một nét văn hóa của địa phương.",
+      "en": "In Japan, many different festivals are held in various places throughout the year. Their form differs from region to region, but it is said that most began as prayers for a good harvest or as thanks to the gods.\n\nFor example, Kyoto's Gion Festival has a history of more than a thousand years and is held over the whole month of July. At the Nebuta Festival in Aomori, huge lanterns parade through the town, attracting many tourists every year.\n\nRecently, because the number of young people has fallen, some areas are finding it hard to keep their festivals going. As a result, new initiatives have begun, such as inviting foreign residents to take part. Festivals will probably continue to be carefully preserved as part of local culture."
+    },
+    "questions": [
+      {
+        "q": "まつりの おおくは なんの ために はじまったと いわれているか。",
+        "options": [
+          "かんこうきゃくを よぶ ため",
+          "ほうさくを いのったり かみさまに かんしゃしたり する ため",
+          "がいこくじんと こうりゅうする ため",
+          "おかねを あつめる ため"
+        ],
+        "answer": 1,
+        "explain": "「豊作を祈ったり、神様に感謝したりするために始まった」."
+      },
+      {
+        "q": "ぎおんまつりは いつ おこなわれるか。",
+        "options": [
+          "しがつの いっしゅうかん",
+          "しちがつの いっかげつ",
+          "ふゆの あいだ",
+          "まいにち"
+        ],
+        "answer": 1,
+        "explain": "「七月の一か月にわたって行われる」— ～にわたって: suốt (khoảng thời gian)."
+      },
+      {
+        "q": "あたらしい とりくみと して あげられているのは どれか。",
+        "options": [
+          "まつりを やめる",
+          "がいこくじんの じゅうみんにも さんかしてもらう",
+          "とうろうを ちいさく する",
+          "わかものだけで おこなう"
+        ],
+        "answer": 1,
+        "explain": "「外国人の住民にも参加してもらうなど、新しい取り組みが始まっている」."
+      }
+    ],
+    "keywords": [
+      "通じる",
+      "各地",
+      "祭り",
+      "行う",
+      "地域",
+      "異なる",
+      "祈る",
+      "感謝",
+      "歴史",
+      "観光客",
+      "訪れる",
+      "若者",
+      "参加",
+      "取り組み",
+      "文化",
+      "守る"
+    ]
+  },
+  {
+    "id": "ja-19",
+    "lang": "ja",
+    "level": "N2",
+    "topic": "Môi trường – xã hội",
+    "domain": "env",
+    "title": "{食品|しょくひん}ロスを{減|へ}らすには",
+    "titleVi": "Làm sao giảm lãng phí thực phẩm",
+    "grammar": [
+      "N2 | ～にもかかわらず",
+      "N2 | ～わけではない",
+      "N2 | ～をめぐって",
+      "N2 | ～に違いない",
+      "Chương 20 | ～こそ (nhấn mạnh)",
+      "Chương 11 | Bị động: 捨てられる"
+    ],
+    "text": "{日本|にほん}では、まだ{食|た}べられるにもかかわらず{捨|す}てられる{食品|しょくひん}、いわゆる「{食品|しょくひん}ロス」が{年間|ねんかん}{約|やく}{五百万|ごひゃくまん}トンに{上|のぼ}る。これは{国民|こくみん}{一人|ひとり}あたり{毎日|まいにち}おにぎり{一個分|いっこぶん}を{捨|す}てている{計算|けいさん}になる。\n\n{原因|げんいん}はさまざまだが、{家庭|かてい}から{出|で}る{量|りょう}が{全体|ぜんたい}の{約|やく}{半分|はんぶん}を{占|し}めている。{買|か}いすぎや{作|つく}りすぎに{加|くわ}えて、{賞味期限|しょうみきげん}を{過|す}ぎると{安全|あんぜん}な{食品|しょくひん}まで{捨|す}ててしまう{人|ひと}が{少|すく}なくない。しかし、{賞味期限|しょうみきげん}は「おいしく{食|た}べられる{期限|きげん}」であり、{過|す}ぎたからといってすぐに{食|た}べられなくなるわけではない。\n\nこうした{問題|もんだい}をめぐって、{企業|きぎょう}や{自治体|じちたい}も{対策|たいさく}に{乗|の}り{出|だ}している。{売|う}れ{残|のこ}りを{安|やす}く{販売|はんばい}するアプリや、{余|あま}った{食品|しょくひん}を{必要|ひつよう}な{人|ひと}に{届|とど}けるフードバンクがその{例|れい}だ。{一人|ひとり}ひとりが{必要|ひつよう}な{分|ぶん}だけ{買|か}うことこそ、{最|もっと}も{効果的|こうかてき}な{対策|たいさく}に{違|ちが}いない。",
+    "trans": {
+      "vi": "Ở Nhật, lượng thực phẩm bị vứt bỏ dù vẫn còn ăn được — gọi là \"lãng phí thực phẩm\" — lên tới khoảng 5 triệu tấn mỗi năm. Tính ra mỗi người dân mỗi ngày vứt đi khoảng một nắm cơm.\n\nNguyên nhân có nhiều, nhưng lượng thải từ hộ gia đình chiếm khoảng một nửa tổng số. Ngoài việc mua quá nhiều hay nấu quá nhiều, không ít người vứt cả thực phẩm còn an toàn chỉ vì đã quá hạn \"ngon nhất\". Tuy nhiên, hạn đó là \"thời hạn ăn ngon\", không có nghĩa là quá hạn thì lập tức không ăn được.\n\nXoay quanh vấn đề này, doanh nghiệp và chính quyền địa phương cũng đã bắt tay vào các biện pháp. Ví dụ như ứng dụng bán rẻ hàng tồn, hay ngân hàng thực phẩm mang đồ ăn dư thừa đến người cần. Chắc chắn chính việc mỗi người chỉ mua đủ lượng cần thiết mới là biện pháp hiệu quả nhất.",
+      "en": "In Japan, food that is thrown away even though it is still edible, so-called 'food loss', amounts to about five million tonnes a year. That is the equivalent of every person in the country throwing away one rice ball every day.\n\nThere are various causes, but households account for about half of the total. In addition to buying and cooking too much, quite a few people throw away perfectly safe food once its 'best before' date has passed. However, a best-before date shows how long food stays at its best; it does not mean the food becomes inedible as soon as the date passes.\n\nCompanies and local governments have begun taking action on this issue. Examples include apps that sell unsold food cheaply and food banks that deliver surplus food to people in need. Surely, the most effective measure is for each of us to buy only what we need."
+    },
+    "questions": [
+      {
+        "q": "「しょくひんロス」とは なにか。",
+        "options": [
+          "くさった しょくひん",
+          "まだ たべられるのに すてられる しょくひん",
+          "ゆにゅうした しょくひん",
+          "うれのこった やさい だけ"
+        ],
+        "answer": 1,
+        "explain": "「まだ食べられるにもかかわらず捨てられる食品」— ～にもかかわらず: mặc dù."
+      },
+      {
+        "q": "かていから でる しょくひんロスは ぜんたいの どのぐらいか。",
+        "options": [
+          "いちわり",
+          "やく はんぶん",
+          "ほとんど ぜんぶ",
+          "さんぶんの いち"
+        ],
+        "answer": 1,
+        "explain": "「家庭から出る量が全体の約半分を占めている」."
+      },
+      {
+        "q": "しょうみきげんに ついて ただしい ものは どれか。",
+        "options": [
+          "すぎたら すぐ たべられなくなる",
+          "すぎても すぐに たべられなくなる わけではない",
+          "あんぜんに たべられる さいごの ひだ",
+          "かんけいない"
+        ],
+        "answer": 1,
+        "explain": "「過ぎたからといってすぐに食べられなくなるわけではない」— ～わけではない: không có nghĩa là."
+      },
+      {
+        "q": "ひっしゃが もっとも こうかてきだと かんがえる たいさくは なにか。",
+        "options": [
+          "フードバンクを ふやす",
+          "アプリを つかう",
+          "ひとりひとりが ひつような ぶんだけ かう",
+          "きげんを ながく する"
+        ],
+        "answer": 2,
+        "explain": "「必要な分だけ買うことこそ、最も効果的な対策に違いない」."
+      }
+    ],
+    "keywords": [
+      "食品",
+      "捨てる",
+      "年間",
+      "原因",
+      "家庭",
+      "占める",
+      "賞味期限",
+      "過ぎる",
+      "安全",
+      "企業",
+      "自治体",
+      "対策",
+      "販売",
+      "余る",
+      "必要",
+      "効果的"
+    ]
+  },
+  {
+    "id": "ja-20",
+    "lang": "ja",
+    "level": "N2",
+    "topic": "Xã hội",
+    "domain": "law",
+    "title": "{外国人|がいこくじん}と{共|とも}に{暮|く}らす{社会|しゃかい}",
+    "titleVi": "Xã hội cùng sống với người nước ngoài",
+    "grammar": [
+      "N2 | ～際に／～に際して",
+      "N2 | ～を問わず",
+      "N2 | ～にとって",
+      "Chương 17 | Nguyên nhân: ～から (言葉の壁から)",
+      "Chương 6 | ～たり～たりする"
+    ],
+    "text": "{近年|きんねん}、{日本|にほん}で{働|はたら}く{外国人|がいこくじん}は{増|ふ}え{続|つづ}けており、その{数|かず}は{二百万人|にひゃくまんにん}を{超|こ}えた。{少子高齢化|しょうしこうれいか}による{人手不足|ひとでぶそく}を{背景|はいけい}に、{介護|かいご}や{建設|けんせつ}、{農業|のうぎょう}など{幅広|はばひろ}い{分野|ぶんや}で{外国人|がいこくじん}の{力|ちから}が{欠|か}かせなくなっている。\n\n{一方|いっぽう}で、{言葉|ことば}の{壁|かべ}や{文化|ぶんか}の{違|ちが}いから、{職場|しょくば}や{地域|ちいき}で{孤立|こりつ}してしまう{人|ひと}も{少|すく}なくない。{住|す}まいを{探|さが}す{際|さい}に、{外国人|がいこくじん}であることを{理由|りゆう}に{断|ことわ}られるケースも{報告|ほうこく}されている。\n\nこうした{状況|じょうきょう}を{受|う}けて、{日本語|にほんご}{教室|きょうしつ}を{無料|むりょう}で{開|ひら}いたり、{多言語|たげんご}で{生活|せいかつ}{情報|じょうほう}を{発信|はっしん}したりする{自治体|じちたい}が{増|ふ}えている。{国籍|こくせき}を{問|と}わず、だれもが{安心|あんしん}して{暮|く}らせる{社会|しゃかい}をつくれるかどうかが、これからの{日本|にほん}にとって{大|おお}きな{課題|かだい}となるだろう。",
+    "trans": {
+      "vi": "Những năm gần đây, số người nước ngoài làm việc tại Nhật liên tục tăng, đã vượt quá 2 triệu người. Trong bối cảnh thiếu nhân lực do ít con và già hóa, sức lao động của người nước ngoài đã trở nên không thể thiếu trong nhiều lĩnh vực như chăm sóc người già, xây dựng, nông nghiệp.\n\nMặt khác, vì rào cản ngôn ngữ và khác biệt văn hóa, không ít người bị cô lập ở nơi làm việc hay khu dân cư. Cũng có báo cáo về trường hợp bị từ chối khi tìm nhà chỉ vì là người nước ngoài.\n\nTrước tình hình đó, ngày càng nhiều chính quyền địa phương mở lớp tiếng Nhật miễn phí hay cung cấp thông tin sinh hoạt bằng nhiều thứ tiếng. Việc có xây dựng được một xã hội mà ai cũng sống yên tâm, bất kể quốc tịch, hay không sẽ là thách thức lớn đối với nước Nhật từ nay về sau.",
+      "en": "In recent years, the number of foreign workers in Japan has kept rising and has passed two million. Against a background of labour shortages caused by the falling birth rate and ageing population, foreign workers have become indispensable in a wide range of fields such as elderly care, construction and agriculture.\n\nOn the other hand, quite a few become isolated at work or in their communities because of language barriers and cultural differences. There have also been reports of people being turned down when looking for housing simply because they are foreign.\n\nIn response, a growing number of local governments are running free Japanese classes and providing everyday information in several languages. Whether Japan can build a society in which everyone, regardless of nationality, can live with peace of mind will be a major challenge for the country in the years ahead."
+    },
+    "questions": [
+      {
+        "q": "がいこくじんの ちからが かかせなく なった はいけいは なにか。",
+        "options": [
+          "ぶっかの じょうしょう",
+          "しょうしこうれいかに よる ひとでぶそく",
+          "かんこうきゃくの ぞうか",
+          "ほうりつの へんこう"
+        ],
+        "answer": 1,
+        "explain": "「少子高齢化による人手不足を背景に」."
+      },
+      {
+        "q": "もんだいと して あげられて いない ものは どれか。",
+        "options": [
+          "ことばの かべ",
+          "すまいを ことわられる",
+          "きゅうりょうが たかすぎる",
+          "しょくばや ちいきで こりつする"
+        ],
+        "answer": 2,
+        "explain": "Bài không nói lương quá cao; ba vấn đề còn lại đều có."
+      },
+      {
+        "q": "じちたいの とりくみと して ただしい ものは どれか。",
+        "options": [
+          "むりょうの にほんごきょうしつ",
+          "がいこくじんの にゅうこくを せいげんする",
+          "えいごだけで じょうほうを だす",
+          "すまいを ていきょうしない"
+        ],
+        "answer": 0,
+        "explain": "「日本語教室を無料で開いたり、多言語で生活情報を発信したりする」."
+      }
+    ],
+    "keywords": [
+      "近年",
+      "超える",
+      "人手不足",
+      "背景",
+      "介護",
+      "建設",
+      "農業",
+      "分野",
+      "欠かせない",
+      "壁",
+      "孤立",
+      "探す",
+      "断る",
+      "報告",
+      "状況",
+      "無料",
+      "国籍",
+      "課題"
+    ]
+  },
+  {
+    "id": "ja-21",
+    "lang": "ja",
+    "level": "N2",
+    "topic": "Công việc – địa phương",
+    "domain": "biz",
+    "title": "リモートワークと{地方|ちほう}{移住|いじゅう}",
+    "titleVi": "Làm việc từ xa và chuyển về địa phương",
+    "grammar": [
+      "N2 | ～つつある",
+      "N2 | ～おかげで／～せいで",
+      "N2 | ～とはいえ",
+      "Chương 14 | ～ためには",
+      "Chương 13 | ～てみる／～ておく"
+    ],
+    "text": "{感染症|かんせんしょう}の{流行|りゅうこう}をきっかけに、{在宅|ざいたく}{勤務|きんむ}が{一気|いっき}に{広|ひろ}まった。それに{伴|ともな}い、{都会|とかい}を{離|はな}れて{地方|ちほう}に{移住|いじゅう}する{人|ひと}が{少|すこ}しずつ{増|ふ}えつつある。\n\n{移住|いじゅう}した{人|ひと}の{多|おお}くは、{自然|しぜん}の{豊|ゆた}かさや{家賃|やちん}の{安|やす}さを{魅力|みりょく}に{挙|あ}げている。{通勤|つうきん}{時間|じかん}がなくなったおかげで、{家族|かぞく}と{過|す}ごす{時間|じかん}が{増|ふ}えたという{声|こえ}も{多|おお}い。{自治体|じちたい}の{中|なか}には、{移住者|いじゅうしゃ}に{住宅|じゅうたく}の{費用|ひよう}を{補助|ほじょ}するところもある。\n\nとはいえ、{地方|ちほう}の{暮|く}らしは{良|よ}いことばかりではない。{車|くるま}がなければ{買|か}い{物|もの}もままならない{地域|ちいき}が{多|おお}く、{病院|びょういん}が{遠|とお}いことを{不安|ふあん}に{感|かん}じる{人|ひと}もいる。{移住|いじゅう}を{成功|せいこう}させるためには、{実際|じっさい}に{住|す}んでみる「お{試|ため}し{移住|いじゅう}」などで、{事前|じぜん}に{生活|せいかつ}をよく{知|し}っておくことが{欠|か}かせないだろう。",
+    "trans": {
+      "vi": "Nhân dịp dịch bệnh bùng phát, làm việc tại nhà đã lan rộng nhanh chóng. Cùng với đó, số người rời thành phố chuyển về sống ở địa phương đang dần tăng lên.\n\nNhiều người đã chuyển về kể ra sức hút là thiên nhiên phong phú và tiền thuê nhà rẻ. Cũng có nhiều ý kiến cho rằng nhờ không còn mất thời gian đi làm nên có thêm thời gian bên gia đình. Một số chính quyền địa phương còn hỗ trợ chi phí nhà ở cho người chuyển đến.\n\nTuy nói vậy, cuộc sống ở địa phương không phải toàn điều tốt. Nhiều nơi nếu không có ô tô thì đến đi chợ cũng khó, và có người lo lắng vì bệnh viện ở xa. Để chuyển về sống thành công, có lẽ không thể thiếu việc tìm hiểu kỹ cuộc sống trước, chẳng hạn qua hình thức \"sống thử\".",
+      "en": "Triggered by the spread of infectious disease, working from home spread rapidly. Along with this, the number of people leaving the cities and moving to the regions is gradually increasing.\n\nMany who have moved cite rich natural surroundings and cheap rent as attractions. Many also say that, thanks to having no commute, they now spend more time with their families. Some local governments even subsidise housing costs for newcomers.\n\nThat said, life in the regions is not all good. In many areas even shopping is difficult without a car, and some people feel anxious that hospitals are far away. To make a move successful, it is probably essential to get to know daily life in advance, for example through a 'trial move' in which you actually live there for a while."
+    },
+    "questions": [
+      {
+        "q": "ちほうに いじゅうする ひとが ふえた きっかけは なにか。",
+        "options": [
+          "やちんが あがった",
+          "かんせんしょうで ざいたくきんむが ひろまった",
+          "とかいに しごとが なくなった",
+          "くるまが やすく なった"
+        ],
+        "answer": 1,
+        "explain": "「感染症の流行をきっかけに、在宅勤務が一気に広まった」."
+      },
+      {
+        "q": "つうきんじかんが なくなった けっか どう なったか。",
+        "options": [
+          "かぞくと すごす じかんが ふえた",
+          "しごとが ふえた",
+          "きゅうりょうが さがった",
+          "びょういんに いく じかんが へった"
+        ],
+        "answer": 0,
+        "explain": "「通勤時間がなくなったおかげで、家族と過ごす時間が増えた」— ～おかげで: nhờ."
+      },
+      {
+        "q": "ちほうの くらしの ふあんと して あげられて いる ものは どれか。",
+        "options": [
+          "しぜんが すくない",
+          "やちんが たかい",
+          "びょういんが とおい",
+          "ひとが おおすぎる"
+        ],
+        "answer": 2,
+        "explain": "「病院が遠いことを不安に感じる人もいる」."
+      },
+      {
+        "q": "いじゅうを せいこうさせる ために ひつような ことは なにか。",
+        "options": [
+          "すぐ いえを かう",
+          "おためし いじゅうなどで じぜんに せいかつを しる",
+          "とかいの しごとを やめる",
+          "くるまを うる"
+        ],
+        "answer": 1,
+        "explain": "「お試し移住などで、事前に生活をよく知っておくことが欠かせない」."
+      }
+    ],
+    "keywords": [
+      "流行",
+      "在宅",
+      "勤務",
+      "広まる",
+      "都会",
+      "離れる",
+      "地方",
+      "移住",
+      "自然",
+      "家賃",
+      "魅力",
+      "通勤",
+      "補助",
+      "不安",
+      "成功",
+      "事前"
+    ]
+  },
+  {
+    "id": "ja-22",
+    "lang": "ja",
+    "level": "N3",
+    "topic": "Công việc",
+    "domain": "biz",
+    "title": "アルバイトの{面接|めんせつ}",
+    "titleVi": "Phỏng vấn xin việc làm thêm",
+    "grammar": [
+      "Chương 23 | Kính ngữ: いらっしゃる、お～になる、ご～ください",
+      "Chương 23 | Khiêm nhường ngữ: 申す、おる、伺う、お～する",
+      "Chương 14 | ～ことになる",
+      "Chương 9 | ～なら (nếu là)"
+    ],
+    "text": "{先週|せんしゅう}、{駅前|えきまえ}のカフェでアルバイトの{面接|めんせつ}を{受|う}けた。{店|みせ}に{入|はい}ると、{店長|てんちょう}が「{面接|めんせつ}にいらっしゃった{方|かた}ですね。どうぞおかけください」と{言|い}った。\n\n{私|わたし}は「ベトナムから{参|まい}りましたグエンと{申|もう}します。{現在|げんざい}、{日本語|にほんご}{学校|がっこう}で{勉強|べんきょう}しております」と{自己紹介|じこしょうかい}した。{店長|てんちょう}は{私|わたし}の{履歴書|りれきしょ}をご{覧|らん}になって、「{週|しゅう}に{何日|なんにち}ぐらい{働|はたら}けますか」とお{聞|き}きになった。「{平日|へいじつ}の{夕方|ゆうがた}と{土曜日|どようび}なら{働|はたら}けます」と{答|こた}えた。\n\n{最後|さいご}に{私|わたし}が「{何|なに}か{質問|しつもん}してもよろしいでしょうか」と{伺|うかが}うと、{店長|てんちょう}は「どうぞ、{何|なん}でもご{質問|しつもん}ください」と{笑顔|えがお}で{答|こた}えてくださった。{二日後|ふつかご}に{電話|でんわ}があり、{来月|らいげつ}から{働|はたら}くことになった。{敬語|けいご}を{練習|れんしゅう}しておいてよかったと{思|おも}う。",
+    "trans": {
+      "vi": "Tuần trước, tôi đi phỏng vấn làm thêm ở một quán cà phê trước ga. Vừa vào quán, quản lý nói: \"Anh là người đến phỏng vấn phải không ạ. Mời anh ngồi.\"\n\nTôi tự giới thiệu: \"Tôi tên là Nguyên, đến từ Việt Nam. Hiện tôi đang học ở trường tiếng Nhật.\" Quản lý xem sơ yếu lý lịch của tôi rồi hỏi: \"Một tuần anh làm được khoảng mấy ngày?\" Tôi trả lời: \"Nếu là chiều tối các ngày thường và thứ Bảy thì tôi làm được.\"\n\nCuối cùng, khi tôi hỏi \"Tôi có thể hỏi một câu được không ạ?\", quản lý tươi cười đáp \"Xin cứ hỏi bất cứ điều gì.\" Hai ngày sau có điện thoại báo, và tôi sẽ bắt đầu làm từ tháng sau. Tôi nghĩ thật may là đã luyện kính ngữ từ trước.",
+      "en": "Last week I had an interview for a part-time job at a café in front of the station. When I went in, the manager said, 'You must be here for the interview. Please have a seat.'\n\nI introduced myself: 'My name is Nguyen and I am from Vietnam. I am currently studying at a Japanese language school.' The manager looked at my CV and asked, 'About how many days a week can you work?' I answered, 'I can work on weekday evenings and on Saturdays.'\n\nFinally, when I asked, 'Would it be all right if I asked a question?', the manager kindly replied with a smile, 'Please, ask anything.' Two days later I got a phone call, and it was decided that I would start working next month. I'm glad I had practised keigo beforehand."
+    },
+    "questions": [
+      {
+        "q": "「いらっしゃった」は どの ことばの けいごか。",
+        "options": [
+          "きた",
+          "いった",
+          "いた",
+          "みた"
+        ],
+        "answer": 0,
+        "explain": "いらっしゃる là kính ngữ của 来る／行く／いる; ở đây 面接にいらっしゃった = 面接に来た."
+      },
+      {
+        "q": "わたしが じぶんの ことを いう ときに つかった けんじょうごは どれか。",
+        "options": [
+          "ご覧になる",
+          "お聞きになる",
+          "申します",
+          "いらっしゃる"
+        ],
+        "answer": 2,
+        "explain": "申す là khiêm nhường ngữ của 言う (nói về mình). ご覧になる, お聞きになる, いらっしゃる là kính ngữ dùng cho người khác."
+      },
+      {
+        "q": "わたしは いつ はたらけると こたえたか。",
+        "options": [
+          "まいにち",
+          "へいじつの ゆうがたと どようび",
+          "にちようびだけ",
+          "あさだけ"
+        ],
+        "answer": 1,
+        "explain": "「平日の夕方と土曜日なら働けます」— ～なら: nếu là."
+      },
+      {
+        "q": "めんせつの けっか どう なったか。",
+        "options": [
+          "ふごうかくだった",
+          "らいげつから はたらく ことに なった",
+          "もう いちど めんせつが ある",
+          "わたしが ことわった"
+        ],
+        "answer": 1,
+        "explain": "「来月から働くことになった」— ～ことになる: được quyết định (không do mình)."
+      }
+    ],
+    "keywords": [
+      "面接",
+      "受ける",
+      "店長",
+      "現在",
+      "自己紹介",
+      "履歴書",
+      "平日",
+      "夕方",
+      "質問",
+      "笑顔",
+      "敬語",
+      "練習"
+    ]
+  }
+]

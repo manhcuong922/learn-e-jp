@@ -1,6 +1,6 @@
 import { useCallback, useMemo, useState, type ReactNode } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { loadReadings, useAsync } from '../lib/data';
+import { loadBookIndex, loadReadings, useAsync } from '../lib/data';
 import { loadPairCards, usePair } from '../lib/pair';
 import { useProgress } from '../lib/progress';
 import { practiceLangsFor, type PracticeLang } from '../lib/practice';
@@ -91,13 +91,32 @@ function ReadingList({ readings, langs, dicts, isKnown }: { readings: Reading[];
   const [params, update] = useParamState();
   const { readings: results } = useProgress();
   const lang = (langs.includes(params.get('lang') as PracticeLang) ? params.get('lang') : langs[0]) as PracticeLang;
-  const list = readings.filter((r) => r.lang === lang);
-  const analyses = useMemo(() => new Map(list.map((r) => [r.id, analyzeReading(r.text, r.lang, dicts, isKnown)])), [list, dicts, isKnown]);
-  const byLevel = LEVEL_ORDER[lang]
-    .map((level) => {
-      const rs = list.filter((r) => r.level === level);
+  const level = params.get('level') ?? '';
+  const order = LEVEL_ORDER[lang];
+  const all = useMemo(
+    () => readings.filter((r) => r.lang === lang).sort((a, b) => order.indexOf(a.level) - order.indexOf(b.level) || a.id.localeCompare(b.id)),
+    [readings, lang, order],
+  );
+  const list = all.filter((r) => !level || r.level === level);
+  const analyses = useMemo(() => new Map(all.map((r) => [r.id, analyzeReading(r.text, r.lang, dicts, isKnown)])), [all, dicts, isKnown]);
+  const vocabStats = useMemo(() => {
+    const used = new Set<string>();
+    const known = new Set<string>();
+    for (const a of analyses.values())
+      for (const p of a.paragraphs)
+        for (const t of p.tokens)
+          if (t.entry) {
+            used.add(t.entry.id);
+            // đếm theo tiến độ học thật (không tính từ chức năng như "one", "first")
+            if (isKnown(t.entry.id)) known.add(t.entry.id);
+          }
+    return { used: used.size, known: known.size };
+  }, [analyses, isKnown]);
+  const byLevel = order
+    .map((lv) => {
+      const rs = all.filter((r) => r.level === lv);
       const avg = rs.length ? rs.reduce((s, r) => s + analyses.get(r.id)!.coverage, 0) / rs.length : 0;
-      return { level, count: rs.length, avg };
+      return { level: lv, count: rs.length, avg };
     })
     .filter((x) => x.count);
 
@@ -106,9 +125,18 @@ function ReadingList({ readings, langs, dicts, isKnown }: { readings: Reading[];
       <div className="page-head">
         <h1>Đọc hiểu</h1>
         {langs.length > 1 && (
-          <Segmented label="Ngôn ngữ" value={lang} onChange={(v) => update({ lang: v })} options={langs.map((l) => ({ value: l, label: l === 'ja' ? 'Tiếng Nhật' : 'Tiếng Anh' }))} />
+          <Segmented
+            label="Ngôn ngữ"
+            value={lang}
+            onChange={(v) => update({ lang: v, level: '' })}
+            options={langs.map((l) => ({ value: l, label: l === 'ja' ? 'Tiếng Nhật' : 'Tiếng Anh' }))}
+          />
         )}
       </div>
+      <p className="muted">
+        {all.length} bài đọc · dùng {vocabStats.used.toLocaleString('vi-VN')} từ & cụm trong kho từ vựng — bạn đã học {vocabStats.known.toLocaleString('vi-VN')}.
+        Mỗi bài gắn nhãn ngữ pháp theo chương giáo trình.
+      </p>
 
       <section className="panel">
         <h2>Mức hiểu ước tính theo cấp</h2>
@@ -130,6 +158,17 @@ function ReadingList({ readings, langs, dicts, isKnown }: { readings: Reading[];
         </div>
       </section>
 
+      <div className="chips reading-filter">
+        <button className={!level ? 'chip active' : 'chip'} onClick={() => update({ level: '' })}>
+          Tất cả ({all.length})
+        </button>
+        {byLevel.map((x) => (
+          <button key={x.level} className={x.level === level ? 'chip active' : 'chip'} onClick={() => update({ level: x.level })}>
+            {x.level} ({x.count})
+          </button>
+        ))}
+      </div>
+
       <div className="reading-grid">
         {list.map((r) => {
           const a = analyses.get(r.id)!;
@@ -149,6 +188,12 @@ function ReadingList({ readings, langs, dicts, isKnown }: { readings: Reading[];
                 {a.total} từ · {r.questions.length} câu hỏi · {a.unknownEntries.length} từ chưa học
                 {res ? ` · Đã làm: ${res.best}/${res.total}` : ''}
               </span>
+              {r.grammar?.length > 0 && (
+                <span className="small reading-grammar">
+                  📐 {r.grammar.map((g) => g.split(' | ')[1].split(/[(（]/)[0].trim()).slice(0, 2).join(' · ')}
+                  {r.grammar.length > 2 ? ` +${r.grammar.length - 2}` : ''}
+                </span>
+              )}
             </Link>
           );
         })}
@@ -159,6 +204,47 @@ function ReadingList({ readings, langs, dicts, isKnown }: { readings: Reading[];
 }
 
 /* ---------------- Bài đọc ---------------- */
+
+/** Nhãn ngữ pháp → link: chương sách (EN/JP) hoặc trang Ngữ pháp lọc mẫu N2. */
+function GrammarTags({ reading }: { reading: Reading }) {
+  const bookLang = reading.lang === 'ja' ? 'jp' : 'en';
+  const book = useAsync(() => loadBookIndex(bookLang), [bookLang]);
+  if (!reading.grammar?.length) return null;
+  return (
+    <section className="panel">
+      <h2>Ngữ pháp trong bài</h2>
+      <p className="muted small">Đọc xong, bấm vào mẫu để ôn lại phần giải thích trong giáo trình.</p>
+      <div className="grammar-tags">
+        {reading.grammar.map((tag) => {
+          const [src, body] = tag.split(' | ');
+          let to = '';
+          if (src === 'N2') {
+            const key = body.split(/[／(]/)[0].replace(/^～/, '').trim();
+            to = `/grammar?level=N2&q=${encodeURIComponent(key)}`;
+          } else {
+            const ch = book.data?.chapters.find((c) => c.title.startsWith(`${src}.`));
+            if (ch) to = `/books/${bookLang}/${ch.slug}`;
+          }
+          const content = (
+            <>
+              <span className="gt-src">{src}</span>
+              <span className={reading.lang === 'ja' ? 'jp' : ''}>{body}</span>
+            </>
+          );
+          return to ? (
+            <Link key={tag} to={to} className="grammar-tag">
+              {content}
+            </Link>
+          ) : (
+            <span key={tag} className="grammar-tag">
+              {content}
+            </span>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
 
 function CoveragePanel({ a, onLearnAll }: { a: ReadingAnalysis; onLearnAll: () => void }) {
   const c = a.coverage;
@@ -381,6 +467,8 @@ function ReadingDetail({ reading, dicts, isKnown }: { reading: Reading; dicts: D
           </div>
         )}
       </div>
+
+      <GrammarTags reading={reading} />
 
       {keywordEntries.length > 0 && (
         <section className="panel">

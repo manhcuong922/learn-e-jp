@@ -4,7 +4,7 @@ Nguồn:
 - Sách ngữ pháp EN (đã chuyển HTML): Phụ lục A (bất quy tắc), B (động từ + V-ing / to V), C (cụm động từ), D (cấu trúc học thuật)
 - Sách ngữ pháp JP: Chương 21 (cụm trợ từ phức)
 - content/phrases_extra.tsv, content/phrasal_doc_extra.tsv: nội dung bổ sung
-- content/readings.json: bài đọc bổ sung
+- content/readings*.json: bài đọc bổ sung (kèm nhãn ngữ pháp)
 
 Chạy (sau convert_xlsx.py và convert_docx.py):  python scripts/convert_extra.py
 """
@@ -204,11 +204,17 @@ def validate_reading(r):
             errs.append(f"{rid} câu {i + 1}: thiếu giải thích")
     if r.get("lang") == "ja" and r.get("text", "").count("{") != r.get("text", "").count("}"):
         errs.append(f"{rid}: ngoặc furigana không khớp")
+    tags = r.get("grammar") or []
+    if not tags:
+        errs.append(f"{rid}: thiếu nhãn ngữ pháp")
+    for t in tags:
+        if " | " not in t:
+            errs.append(f"{rid}: nhãn ngữ pháp sai dạng 'Nguồn | Nội dung': {t}")
     return errs
 
 
 def build_readings():
-    readings = json.loads((CONTENT / "readings.json").read_text(encoding="utf-8"))
+    readings = [r for f in sorted(CONTENT.glob("readings*.json")) for r in json.loads(f.read_text(encoding="utf-8"))]
     errs = [e for r in readings for e in validate_reading(r)]
     ids = [r["id"] for r in readings]
     if len(set(ids)) != len(ids):

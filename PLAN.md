@@ -162,6 +162,10 @@ Nội dung **bổ sung** do AI soạn, đánh dấu `source: "bổ sung"` và hi
 - **Độ phủ từ vựng** (ước tính): % số từ trong bài bạn đã biết (từ chức năng như the/of/は/を tính là biết; từ nội dung tính là biết khi đã học — Đang học/Đã thuộc). ≥ 70%: nắm được ý chính; ≥ 90%: đọc khá thoải mái. Danh sách “từ chưa biết” để học bù.
 - Tiếng Anh: tách từ theo khoảng trắng, đưa về dạng gốc đơn giản (-s, -es, -ies, -ed, -ied, -ing, gấp đôi phụ âm), nhận cụm từ nhiều chữ (tối đa 4 chữ) trước. Tiếng Nhật: khớp dài nhất theo kho từ (cả gốc động từ/tính từ), chuỗi hiragana coi là từ chức năng.
 - Kết quả câu hỏi lưu vào lịch sử (nhóm “Đọc hiểu”).
+- 12/12/2026 — mở rộng lên **46 bài** (EN 24: Cơ bản 5 · Sơ cấp 5 · Trung cấp 5 · Nâng cao 4 · IELTS 5; JA 22: N5 5 · N4 6 · N3 6 · N2 5),
+  nguồn `content/readings*.json`. Mỗi bài có **nhãn ngữ pháp** `"Chương N | …"` (link tới chương sách) hoặc `"N2 | ～…"` (link trang Ngữ pháp N2);
+  bộ bài phủ Chương 1–26 sách EN và Chương 1–23 sách JP. Danh sách có lọc theo cấp và thống kê số từ trong kho mà bài đọc dùng tới / đã học.
+  Kiểm tra: bài thiếu nhãn ngữ pháp hoặc nhãn sai dạng → `convert_extra.py` báo lỗi.
 
 ### 7.5 Kịch bản test
 - `romaji.py`: おはようございます→ohayougozaimasu, こんにちは→konnichiwa, がっこう→gakkou, まっちゃ→matcha, しゃしん→shashin, じゅぎょう→jugyou, きんえん→kin'en, こんや→kon'ya, コーヒー→koohii, ファイル→fairu, ディズニー→dizunii, よん/し→yon/shi.

@@ -2292,3 +2292,45 @@ button.tok:hover {
     flex-basis: 100%;
   }
 }
+
+/* ---------- Ngữ pháp trong bài đọc ---------- */
+.grammar-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.grammar-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px 6px 6px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+a.grammar-tag:hover {
+  border-color: var(--accent);
+}
+
+.gt-src {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.reading-filter {
+  margin: 12px 0 4px;
+}
+
+.reading-grammar {
+  color: var(--blue);
+}

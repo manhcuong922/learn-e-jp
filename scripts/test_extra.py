@@ -45,11 +45,19 @@ check(jp2 == "日本の文化についてレポートを書いた。" and vi2 ==
 good = {
     "id": "x", "lang": "en", "level": "Cơ bản", "title": "T", "text": "Hello.", "trans": {"vi": "Xin chào.", "ja": "こんにちは。"},
     "questions": [{"q": "?", "options": ["a", "b", "c", "d"], "answer": 1, "explain": "e"}], "keywords": [],
+    "grammar": ["Chương 6 | Hiện tại đơn"],
 }
 check(validate_reading(good) == [], "bài hợp lệ không có lỗi")
 bad = dict(good, questions=[{"q": "?", "options": ["a", "b"], "answer": 5, "explain": ""}], trans={"vi": ""})
 errs = validate_reading(bad)
 check(len(errs) >= 3, f"phát hiện lỗi đáp án, số lựa chọn, bản dịch: {errs}")
+
+tagged = dict(good, grammar=["Chương 7 | Quá khứ đơn", "N2 | ～にもかかわらず"])
+check(validate_reading(tagged) == [], "nhãn ngữ pháp đúng dạng 'Nguồn | Nội dung'")
+bad_tag = dict(good, grammar=["Quá khứ đơn"])
+check(any("ngữ pháp" in e for e in validate_reading(bad_tag)), "nhãn ngữ pháp thiếu ' | ' → báo lỗi")
+no_tag = {k: v for k, v in good.items() if k != "grammar"}
+check(any("ngữ pháp" in e for e in validate_reading(no_tag)), "bài thiếu nhãn ngữ pháp → báo lỗi")
 
 print(f"{total - failed}/{total} đạt")
 sys.exit(1 if failed else 0)

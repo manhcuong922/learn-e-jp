@@ -125,6 +125,8 @@ export interface Reading {
   trans: { vi: string; ja?: string; en?: string };
   questions: ReadingQuestion[];
   keywords: string[];
+  /** "Chương 7 | Quá khứ đơn…" (chương sách) hoặc "N2 | ～にもかかわらず" (bảng ngữ pháp N2) */
+  grammar: string[];
   source: string;
 }
 
