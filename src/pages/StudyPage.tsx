@@ -1,34 +1,114 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { cardGroup, cardTopic, loadAllCards, loadCards, useAsync } from '../lib/data';
+import { Link, useNavigate } from 'react-router-dom';
+import { cardGroup, cardTopic, loadCards, loadCardsOf, useAsync } from '../lib/data';
 import { useProgress } from '../lib/progress';
+import { usePair } from '../lib/pair';
+import { dateKey, todayOf } from '../lib/activity';
+import { findGoal, goalCards, newQuotaToday } from '../lib/plan';
 import { formatInterval, GRADE_LABELS, isDue, type Grade } from '../lib/srs';
-import { TYPE_LABELS, type Card, type ItemType } from '../lib/types';
+import { TYPE_LABELS, type Card, type ItemType, type Progress } from '../lib/types';
 import { ErrorBox, Loading } from '../components/ui';
 import { CardBack, CardFront } from '../components/ItemViews';
 import DeckPicker from '../components/DeckPicker';
-import { useParamState } from './VocabPage';
+import { useParamState } from '../components/filters';
+
+const NEW_COUNT_OPTIONS = [10, 20, 30, 50];
+
+function dueCards(cards: Card[], map: Record<string, Progress>, now: number): Card[] {
+  return cards.filter((c) => map[c.id] && isDue(map[c.id], now)).sort((a, b) => map[a.id].dueAt - map[b.id].dueAt);
+}
 
 export default function StudyPage() {
+  const [params] = useParamState();
+  return params.get('mode') === 'today' ? <TodayStudy /> : <DeckStudy />;
+}
+
+/** Học hôm nay theo kế hoạch: thẻ đến hạn + thẻ mới còn trong hạn mức ngày. */
+function TodayStudy() {
+  const { pair, info } = usePair();
+  const { map, plans, activity } = useProgress();
+  const navigate = useNavigate();
+  const [session, setSession] = useState<Card[] | null>(null);
+  const plan = plans[pair];
+  const goal = plan ? findGoal(plan.goalId) : undefined;
+  const cards = useAsync(() => loadCardsOf(info.types), [pair]);
+
+  const { due, fresh } = useMemo(() => {
+    const all = cards.data ?? [];
+    const quota = plan ? newQuotaToday(plan.dailyNew, todayOf(activity, dateKey()).learned) : 0;
+    const fresh = goal ? goalCards(goal, all).filter((c) => (map[c.id]?.status ?? 'new') === 'new').slice(0, quota) : [];
+    return { due: dueCards(all, map, Date.now()), fresh };
+  }, [cards.data, map, plan, goal, activity]);
+
+  if (session) return <Session cards={session} onExit={() => navigate('/plan')} />;
+
+  return (
+    <div>
+      <div className="page-head">
+        <h1>Học hôm nay</h1>
+      </div>
+      {!plan || !goal ? (
+        <div className="notice">
+          Bạn chưa có kế hoạch cho cặp {info.label}. <Link to="/plan">Tạo kế hoạch học</Link> để hệ thống chia thẻ mới mỗi ngày.
+        </div>
+      ) : cards.loading && !cards.data ? (
+        <Loading text="Đang chuẩn bị thẻ…" />
+      ) : (
+        <div className="study-options">
+          <div className="study-box">
+            <div className="study-num">{due.length}</div>
+            <div className="muted">thẻ cần ôn lại</div>
+          </div>
+          <div className="study-box">
+            <div className="study-num">{fresh.length}</div>
+            <div className="muted">
+              thẻ mới ({goal.title}, {plan.dailyNew}/ngày)
+            </div>
+          </div>
+          <div className="study-box">
+            {due.length + fresh.length ? (
+              <>
+                <div className="muted">Ôn thẻ cũ trước, rồi học thẻ mới</div>
+                <button className="btn btn-primary" onClick={() => setSession([...due, ...fresh])}>
+                  Bắt đầu ({due.length + fresh.length} thẻ)
+                </button>
+              </>
+            ) : (
+              <>
+                <div className="study-num">🎉</div>
+                <div className="muted">Hôm nay đã xong! Quay lại vào ngày mai.</div>
+              </>
+            )}
+          </div>
+        </div>
+      )}
+      {cards.error && <ErrorBox message={cards.error} />}
+    </div>
+  );
+}
+
+/** Học theo bộ thẻ tự chọn. */
+function DeckStudy() {
   const [params, update] = useParamState();
-  const type = (params.get('type') ?? 'all') as ItemType | 'all';
+  const { info } = usePair();
+  const raw = (params.get('type') ?? 'all') as ItemType | 'all';
+  const type = raw !== 'all' && info.types.includes(raw) ? raw : 'all';
   const group = params.get('group') ?? '';
   const topic = params.get('topic') ?? '';
   const [newCount, setNewCount] = useState(20);
   const [session, setSession] = useState<Card[] | null>(null);
   const { map } = useProgress();
-  const deckState = useAsync(() => (type === 'all' ? loadAllCards() : loadCards(type)), [type]);
+  const deckState = useAsync(() => (type === 'all' ? loadCardsOf(info.types) : loadCards(type)), [type, info]);
 
   const deck = useMemo(
     () => (deckState.data ?? []).filter((c) => (!group || cardGroup(c) === group) && (!topic || cardTopic(c) === topic)),
     [deckState.data, group, topic],
   );
 
-  const { due, fresh } = useMemo(() => {
-    const now = Date.now();
-    const due = deck.filter((c) => map[c.id] && isDue(map[c.id], now)).sort((a, b) => map[a.id].dueAt - map[b.id].dueAt);
-    const fresh = deck.filter((c) => (map[c.id]?.status ?? 'new') === 'new');
-    return { due, fresh };
-  }, [deck, map]);
+  const { due, fresh } = useMemo(
+    () => ({ due: dueCards(deck, map, Date.now()), fresh: deck.filter((c) => (map[c.id]?.status ?? 'new') === 'new') }),
+    [deck, map],
+  );
 
   if (session) return <Session cards={session} onExit={() => setSession(null)} />;
 
@@ -36,13 +116,16 @@ export default function StudyPage() {
     <div>
       <div className="page-head">
         <h1>Ôn tập bằng flashcard</h1>
+        <Link className="btn btn-primary" to="/study?mode=today">
+          Học hôm nay theo kế hoạch
+        </Link>
       </div>
       <p className="muted">
         Lật thẻ rồi tự chấm <b>Quên / Khó / Nhớ / Dễ</b>. Hệ thống tự hẹn lịch ôn lại (ôn lặp ngắt quãng). Phím tắt: <kbd>Space</kbd> lật
         thẻ, <kbd>1</kbd>–<kbd>4</kbd> chấm điểm.
       </p>
 
-      <DeckPicker type={type} group={group} topic={topic} cards={deckState.data ?? []} allowAll onChange={update} />
+      <DeckPicker type={type} group={group} topic={topic} cards={deckState.data ?? []} types={info.types} allowAll onChange={update} />
 
       {deckState.error && <ErrorBox message={deckState.error} />}
       {deckState.loading && !deckState.data ? (
@@ -62,7 +145,7 @@ export default function StudyPage() {
               <div className="muted">thẻ chưa học</div>
               <div className="row">
                 <select value={newCount} onChange={(e) => setNewCount(Number(e.target.value))} aria-label="Số thẻ mới">
-                  {[10, 20, 30, 50].map((n) => (
+                  {NEW_COUNT_OPTIONS.map((n) => (
                     <option key={n} value={n}>
                       {n} thẻ
                     </option>

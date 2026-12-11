@@ -6,6 +6,18 @@ flashcard ôn lặp ngắt quãng (SRS) và quiz trắc nghiệm.
 
 Stack: Vite + React + TypeScript, Firebase (Hosting, Authentication, Firestore). Kế hoạch chi tiết: [PLAN.md](PLAN.md).
 
+**3 chế độ (cặp ngôn ngữ)** chọn ở trang chủ hoặc thanh trên cùng: **Nhật – Việt**, **Anh – Việt**, **Anh – Nhật**.
+Có romaji (bật/tắt được, tìm kiếm bằng romaji), ~3.600 từ tiếng Anh (Cơ bản → Nâng cao + IELTS),
+**kế hoạch học** theo mục tiêu (JLPT N5–N2, tiếng Anh theo cấp, IELTS) với “Học hôm nay”, chuỗi ngày học,
+lịch hoạt động 12 tuần và dự báo lịch ôn 7 ngày.
+
+## Kiểm thử
+
+```bash
+npm test             # Vitest: SRS, chuỗi ngày học, kế hoạch, quiz theo cặp ngôn ngữ
+npm run test:data    # Python: romaji, chọn từ tiếng Anh khớp IPA
+```
+
 ## Chạy ở máy
 
 ```bash
@@ -26,7 +38,7 @@ npm run data
 
 | Nguồn | Sinh ra |
 |---|---|
-| `Bộ dữ liệu học tiếng Nhật Anh Việt - N5 đến N2.xlsx` | `public/data/vocab/n5…n2.json`, `kanji.json`, `grammar-jp.json`, `ielts.json`, `summary.json` |
+| `Bộ dữ liệu học tiếng Nhật Anh Việt - N5 đến N2.xlsx` | `public/data/vocab/n5…n2.json`, `kanji.json`, `grammar-jp.json`, `ielts.json`, `english.json` (suy ra từ cột tiếng Anh), `summary.json` — kèm romaji |
 | `Ngữ pháp tiếng Nhật toàn tập - N5 đến N3.docx` | `public/data/books/jp/` (mục lục + HTML từng chương) |
 | `Ngữ pháp tiếng Anh toàn tập - IELTS 7.0.docx` | `public/data/books/en/` |
 

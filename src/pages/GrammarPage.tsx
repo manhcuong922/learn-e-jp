@@ -5,7 +5,7 @@ import { useProgress } from '../lib/progress';
 import { LEVELS, type GrammarJp, type Level } from '../lib/types';
 import { ErrorBox, Loading, Segmented, StatusButtons, StatusDot } from '../components/ui';
 import { GrammarBody } from '../components/ItemViews';
-import { useParamState } from './VocabPage';
+import { useParamState } from '../components/filters';
 
 const chapterKey = (title: string) => title.split('. ')[0].trim();
 

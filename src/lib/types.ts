@@ -7,6 +7,7 @@ export interface Vocab {
   topic: string;
   word: string;
   reading: string;
+  romaji: string;
   pos: string;
   hanViet: string;
   vi: string;
@@ -21,6 +22,7 @@ export interface Vocab {
 export interface KanjiExample {
   word: string;
   reading: string;
+  romaji: string;
   vi: string;
 }
 
@@ -30,6 +32,8 @@ export interface Kanji {
   kanji: string;
   on: string;
   kun: string;
+  onRomaji: string;
+  kunRomaji: string;
   hanViet: string;
   vi: string;
   en: string;
@@ -48,15 +52,22 @@ export interface GrammarJp {
   enLink: string;
 }
 
-export interface Ielts {
+export const ENGLISH_LEVELS = ['Cơ bản', 'Sơ cấp', 'Trung cấp', 'Nâng cao'] as const;
+
+/** Từ tiếng Anh: kho suy ra từ từ vựng JP (loại `english`) và IELTS (loại `ielts`) dùng chung dạng này. */
+export interface EnglishWord {
   id: string;
+  level: string;
   topic: string;
   word: string;
+  /** Các nghĩa tiếng Anh khác (đồng nghĩa) */
+  senses: string;
   pos: string;
   ipa: string;
   vi: string;
   jp: string;
   jpReading: string;
+  jpRomaji: string;
   collocation: string;
   exEn: string;
   exVi: string;
@@ -84,13 +95,18 @@ export interface BookIndex {
   chapters: BookChapter[];
 }
 
-export type ItemType = 'vocab' | 'kanji' | 'grammar' | 'ielts';
+export type ItemType = 'vocab' | 'kanji' | 'grammar' | 'english' | 'ielts';
+export const ITEM_TYPES: ItemType[] = ['vocab', 'kanji', 'grammar', 'english', 'ielts'];
+
+/** Cặp ngôn ngữ: ngôn ngữ đang học – ngôn ngữ hiển thị nghĩa. */
+export type Pair = 'jp-vi' | 'en-vi' | 'en-jp';
 export type Status = 'new' | 'learning' | 'mastered';
 
 export const TYPE_LABELS: Record<ItemType, string> = {
   vocab: 'Từ vựng JP',
   kanji: 'Kanji',
   grammar: 'Ngữ pháp JP',
+  english: 'Từ vựng tiếng Anh',
   ielts: 'Từ vựng IELTS',
 };
 
@@ -114,7 +130,7 @@ export interface Progress {
   lastReviewedAt: number;
 }
 
-export type AnyItem = Vocab | Kanji | GrammarJp | Ielts;
+export type AnyItem = Vocab | Kanji | GrammarJp | EnglishWord;
 
 export interface Card {
   id: string;

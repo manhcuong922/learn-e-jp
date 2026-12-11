@@ -9,6 +9,10 @@ from pathlib import Path
 
 import openpyxl
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from english_vocab import build_english  # noqa: E402
+from romaji import to_romaji  # noqa: E402
+
 sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -58,6 +62,7 @@ def convert_vocab(wb):
             "topic": pick(r, "Chủ đề"),
             "word": pick(r, "Từ (Kanji)"),
             "reading": pick(r, "Cách đọc"),
+            "romaji": to_romaji(pick(r, "Cách đọc")),
             "pos": pick(r, "Loại từ"),
             "hanViet": pick(r, "Âm Hán Việt"),
             "vi": pick(r, "Nghĩa tiếng Việt"),
@@ -71,7 +76,7 @@ def convert_vocab(wb):
         by_level.setdefault(item["level"], []).append(item)
     for level, items in by_level.items():
         write(OUT / "vocab" / f"{level.lower()}.json", items)
-    return {k: len(v) for k, v in by_level.items()}
+    return by_level
 
 
 EXAMPLE_RE = re.compile(r"^(.+?)（(.+?)）\s*(.*)$")
@@ -85,9 +90,9 @@ def parse_kanji_examples(s):
             continue
         m = EXAMPLE_RE.match(part)
         if m:
-            out.append({"word": m.group(1), "reading": m.group(2), "vi": m.group(3)})
+            out.append({"word": m.group(1), "reading": m.group(2), "romaji": to_romaji(m.group(2)), "vi": m.group(3)})
         else:
-            out.append({"word": part, "reading": "", "vi": ""})
+            out.append({"word": part, "reading": "", "romaji": "", "vi": ""})
     return out
 
 
@@ -102,6 +107,8 @@ def convert_kanji(wb):
             "kanji": k,
             "on": pick(r, "On'yomi"),
             "kun": pick(r, "Kun'yomi"),
+            "onRomaji": to_romaji(pick(r, "On'yomi")).upper(),
+            "kunRomaji": to_romaji(pick(r, "Kun'yomi")),
             "hanViet": pick(r, "Hán Việt"),
             "vi": pick(r, "Nghĩa tiếng Việt"),
             "en": pick(r, "Nghĩa tiếng Anh"),
@@ -139,6 +146,7 @@ def convert_ielts(wb):
         stt = int(r["STT"])
         items.append({
             "id": f"i-{stt:03d}",
+            "level": "IELTS",
             "topic": pick(r, "Chủ đề"),
             "word": pick(r, "Từ / cụm từ"),
             "pos": pick(r, "Loại từ"),
@@ -146,24 +154,35 @@ def convert_ielts(wb):
             "vi": pick(r, "Nghĩa tiếng Việt"),
             "jp": pick(r, "Tiếng Nhật"),
             "jpReading": pick(r, "Cách đọc (JP)"),
+            "jpRomaji": to_romaji(pick(r, "Cách đọc (JP)")),
             "collocation": pick(r, "Collocation / Đồng nghĩa"),
             "exEn": pick(r, "Ví dụ (EN)"),
             "exVi": pick(r, "Ví dụ (VN)"),
             "exJp": pick(r, "Ví dụ (JP)"),
             "band": pick(r, "Band", "Band gợi ý"),
+            "senses": "",
         })
     write(OUT / "ielts.json", items)
-    return len(items)
+    return items
 
 
 def main():
     print("Đọc", SRC.name)
     wb = openpyxl.load_workbook(SRC, read_only=True, data_only=True)
+    vocab_by_level = convert_vocab(wb)
+    ielts = convert_ielts(wb)
+    vocab_all = [v for items in vocab_by_level.values() for v in items]
+    english = build_english(vocab_all, {w["word"].lower() for w in ielts})
+    write(OUT / "english.json", english)
+    english_levels = {}
+    for e in english:
+        english_levels[e["level"]] = english_levels.get(e["level"], 0) + 1
     summary = {
-        "vocab": convert_vocab(wb),
+        "vocab": {k: len(v) for k, v in vocab_by_level.items()},
         "kanji": convert_kanji(wb),
         "grammarJp": convert_grammar(wb),
-        "ielts": convert_ielts(wb),
+        "ielts": len(ielts),
+        "english": english_levels,
     }
     write(OUT / "summary.json", summary)
     print(json.dumps(summary, ensure_ascii=False))

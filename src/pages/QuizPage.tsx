@@ -1,72 +1,18 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { cardGroup, cardTopic, loadCards, shuffle, useAsync } from '../lib/data';
+import { cardGroup, cardTopic, loadCards, useAsync } from '../lib/data';
 import { useProgress } from '../lib/progress';
-import type { Card, GrammarJp, Ielts, ItemType, Kanji, Vocab } from '../lib/types';
+import { usePair } from '../lib/pair';
+import { buildQuestions, QUESTIONS_PER_QUIZ as QUESTIONS, type Question } from '../lib/quiz';
+import type { ItemType } from '../lib/types';
 import { ErrorBox, Loading, SpeakButton } from '../components/ui';
 import DeckPicker from '../components/DeckPicker';
-import { useParamState } from './VocabPage';
-
-const QUESTIONS = 10;
-
-interface Question {
-  card: Card;
-  prompt: string;
-  promptJp: boolean;
-  hint: string;
-  options: string[];
-  optionsJp: boolean;
-  answer: number;
-}
-
-/** Trả về [câu hỏi, đáp án, gợi ý, câu hỏi là tiếng Nhật?, đáp án là tiếng Nhật?] */
-function describe(card: Card, reverse: boolean): [string, (c: Card) => string, string, boolean, boolean] {
-  switch (card.type) {
-    case 'vocab': {
-      const v = card.item as Vocab;
-      return reverse
-        ? [v.vi, (c) => (c.item as Vocab).word, 'Từ tiếng Nhật nào có nghĩa này?', false, true]
-        : [v.word, (c) => (c.item as Vocab).vi, v.reading !== v.word ? v.reading : 'Nghĩa của từ này là gì?', true, false];
-    }
-    case 'kanji': {
-      const k = card.item as Kanji;
-      return [k.kanji, (c) => `${(c.item as Kanji).hanViet} – ${(c.item as Kanji).vi}`, 'Âm Hán Việt và nghĩa của chữ này?', true, false];
-    }
-    case 'grammar': {
-      const g = card.item as GrammarJp;
-      return [g.exJp, (c) => (c.item as GrammarJp).pattern, `Câu ví dụ dùng mẫu nào? (${g.exVi})`, true, true];
-    }
-    case 'ielts': {
-      const w = card.item as Ielts;
-      return reverse
-        ? [w.vi, (c) => (c.item as Ielts).word, 'Từ tiếng Anh nào có nghĩa này?', false, false]
-        : [w.word, (c) => (c.item as Ielts).vi, w.ipa, false, false];
-    }
-  }
-}
-
-function buildQuestions(deck: Card[], pool: Card[]): Question[] {
-  const usable = deck.filter((c) => c.type !== 'grammar' || (c.item as GrammarJp).exJp);
-  return shuffle(usable)
-    .slice(0, QUESTIONS)
-    .map((card) => {
-      const reverse = (card.type === 'vocab' || card.type === 'ielts') && Math.random() < 0.5;
-      const [prompt, textOf, hint, promptJp, optionsJp] = describe(card, reverse);
-      const correct = textOf(card);
-      const source = deck.length >= 8 ? deck : pool;
-      const distractors: string[] = [];
-      for (const c of shuffle(source)) {
-        const t = textOf(c);
-        if (t && t !== correct && !distractors.includes(t)) distractors.push(t);
-        if (distractors.length === 3) break;
-      }
-      const options = shuffle([correct, ...distractors]);
-      return { card, prompt, promptJp, hint, options, optionsJp, answer: options.indexOf(correct) };
-    });
-}
+import { useParamState } from '../components/filters';
 
 export default function QuizPage() {
   const [params, update] = useParamState();
-  const type = (params.get('type') ?? 'vocab') as ItemType;
+  const { pair, info } = usePair();
+  const raw = params.get('type') as ItemType | null;
+  const type = raw && info.types.includes(raw) ? raw : info.types[0];
   const group = params.get('group') ?? '';
   const topic = params.get('topic') ?? '';
   const [questions, setQuestions] = useState<Question[] | null>(null);
@@ -92,13 +38,14 @@ export default function QuizPage() {
         group={group}
         topic={topic}
         cards={pool.data ?? []}
+        types={info.types}
         onChange={update}
       />
       {pool.error && <ErrorBox message={pool.error} />}
       {pool.loading && !pool.data ? (
         <Loading />
       ) : (
-        <button className="btn btn-primary" disabled={deck.length < 4} onClick={() => setQuestions(buildQuestions(deck, pool.data ?? []))}>
+        <button className="btn btn-primary" disabled={deck.length < 4} onClick={() => setQuestions(buildQuestions(deck, pool.data ?? [], pair))}>
           Bắt đầu ({deck.length} mục)
         </button>
       )}
@@ -158,7 +105,7 @@ function QuizRun({ questions, type, group, onExit }: { questions: Question[]; ty
     );
   }
 
-  const speakLang = q.promptJp ? 'ja-JP' : type === 'ielts' ? 'en-GB' : null;
+  const speakLang = q.promptJp ? 'ja-JP' : (type === 'ielts' || type === 'english') && !q.reverse ? 'en-GB' : null;
   return (
     <div className="session">
       <div className="session-top">

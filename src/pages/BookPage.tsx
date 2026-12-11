@@ -1,6 +1,7 @@
 import { useEffect, useMemo } from 'react';
 import { Link, Navigate, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { loadBookIndex, loadChapter, useAsync } from '../lib/data';
+import { usePair } from '../lib/pair';
 import type { BookChapter } from '../lib/types';
 import { ErrorBox, Loading, Segmented } from '../components/ui';
 
@@ -8,6 +9,7 @@ export default function BookPage() {
   const { lang = 'jp', slug } = useParams();
   const navigate = useNavigate();
   const location = useLocation();
+  const { info } = usePair();
   const index = useAsync(() => loadBookIndex(lang), [lang]);
   const chapter = useAsync(() => (slug ? loadChapter(lang, slug) : Promise.resolve('')), [lang, slug]);
 
@@ -48,7 +50,7 @@ export default function BookPage() {
           options={[
             { value: 'jp', label: 'Ngữ pháp tiếng Nhật' },
             { value: 'en', label: 'Ngữ pháp tiếng Anh' },
-          ]}
+          ].filter((o) => info.books.includes(o.value as 'jp' | 'en') || o.value === lang)}
         />
       </div>
       {index.error && <ErrorBox message={index.error} />}

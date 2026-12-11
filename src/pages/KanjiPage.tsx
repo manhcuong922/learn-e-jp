@@ -2,10 +2,11 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { loadKanji, normalize, useAsync } from '../lib/data';
 import { useProgress } from '../lib/progress';
+import { usePair } from '../lib/pair';
 import { LEVELS, type Kanji, type Level } from '../lib/types';
 import { ErrorBox, Loading, Modal, Segmented } from '../components/ui';
 import { KanjiDetail } from '../components/ItemViews';
-import { StatusFilter, useParamState } from './VocabPage';
+import { StatusFilter, useParamState } from '../components/filters';
 
 const PAGE = 240;
 
@@ -17,6 +18,8 @@ export default function KanjiPage() {
   const [limit, setLimit] = useState(PAGE);
   const [selected, setSelected] = useState<Kanji | null>(null);
   const { map } = useProgress();
+  const { pair } = usePair();
+  const toEn = pair === 'en-jp';
   const { data, error, loading } = useAsync(loadKanji, []);
 
   const filtered = useMemo(() => {
@@ -25,7 +28,7 @@ export default function KanjiPage() {
       (k) =>
         (level === 'all' || k.level === level) &&
         (!status || (map[k.id]?.status ?? 'new') === status) &&
-        (!nq || k.kanji === q.trim() || normalize(`${k.hanViet} ${k.vi} ${k.en} ${k.on} ${k.kun}`).includes(nq)),
+        (!nq || k.kanji === q.trim() || normalize(`${k.hanViet} ${k.vi} ${k.en} ${k.on} ${k.kun} ${k.onRomaji} ${k.kunRomaji}`).includes(nq)),
     );
   }, [data, level, status, q, map]);
 
@@ -52,7 +55,7 @@ export default function KanjiPage() {
           options={[...LEVELS.map((l) => ({ value: l as Level | 'all', label: l })), { value: 'all', label: 'Tất cả' }]}
         />
         <StatusFilter value={status} onChange={(v) => set({ status: v })} />
-        <input type="search" placeholder="Tìm: chữ, Hán Việt, nghĩa, âm On/Kun…" value={q} onChange={(e) => set({ q: e.target.value })} />
+        <input type="search" placeholder="Tìm: chữ, Hán Việt, nghĩa, âm On/Kun, romaji…" value={q} onChange={(e) => set({ q: e.target.value })} />
       </div>
 
       {error && <ErrorBox message={error} />}
@@ -65,7 +68,7 @@ export default function KanjiPage() {
             {filtered.slice(0, limit).map((k) => (
               <button key={k.id} className={`kanji-cell s-${map[k.id]?.status ?? 'new'}`} onClick={() => setSelected(k)}>
                 <span className="jp">{k.kanji}</span>
-                <small>{k.hanViet}</small>
+                <small>{toEn ? k.en.split(';')[0] : k.hanViet}</small>
               </button>
             ))}
           </div>

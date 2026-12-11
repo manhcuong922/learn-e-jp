@@ -1,24 +1,33 @@
 import { useMemo } from 'react';
 import { cardGroup, cardTopic, uniqueInOrder } from '../lib/data';
-import { LEVELS, TYPE_LABELS, type Card, type ItemType } from '../lib/types';
+import { ENGLISH_LEVELS, LEVELS, TYPE_LABELS, type Card, type ItemType } from '../lib/types';
 
 interface Props {
   type: ItemType | 'all';
   group: string;
   topic: string;
   cards: Card[];
+  /** Các loại nội dung của cặp ngôn ngữ đang chọn */
+  types: ItemType[];
   allowAll?: boolean;
   onChange: (patch: Record<string, string>) => void;
 }
 
-/** Chọn bộ thẻ: loại → cấp (hoặc chủ đề IELTS) → chủ đề từ vựng. */
-export default function DeckPicker({ type, group, topic, cards, allowAll, onChange }: Props) {
-  const groups = useMemo(
-    () => (type === 'ielts' ? uniqueInOrder(cards.map(cardGroup)) : type === 'all' ? [] : LEVELS),
-    [type, cards],
-  );
+function groupsOf(type: ItemType | 'all', cards: Card[]): readonly string[] {
+  if (type === 'all') return [];
+  if (type === 'ielts') return uniqueInOrder(cards.filter((c) => c.type === 'ielts').map(cardGroup));
+  if (type === 'english') return ENGLISH_LEVELS;
+  return LEVELS;
+}
+
+/** Chọn bộ thẻ: loại → cấp (hoặc chủ đề IELTS) → chủ đề. */
+export default function DeckPicker({ type, group, topic, cards, types, allowAll, onChange }: Props) {
+  const groups = useMemo(() => groupsOf(type, cards), [type, cards]);
   const topics = useMemo(
-    () => (type === 'vocab' ? uniqueInOrder(cards.filter((c) => !group || cardGroup(c) === group).map(cardTopic)) : []),
+    () =>
+      type === 'vocab' || type === 'english'
+        ? uniqueInOrder(cards.filter((c) => c.type === type && (!group || cardGroup(c) === group)).map(cardTopic))
+        : [],
     [type, group, cards],
   );
 
@@ -28,7 +37,7 @@ export default function DeckPicker({ type, group, topic, cards, allowAll, onChan
         <span>Nội dung</span>
         <select value={type} onChange={(e) => onChange({ type: e.target.value, group: '', topic: '' })}>
           {allowAll && <option value="all">Tất cả (thẻ đến hạn)</option>}
-          {(Object.keys(TYPE_LABELS) as ItemType[]).map((t) => (
+          {types.map((t) => (
             <option key={t} value={t}>
               {TYPE_LABELS[t]}
             </option>

@@ -94,6 +94,41 @@ learn-E-JP/
 > 11/12/2026: project `tiengviet-68b03` trước đó chạy app Mingo HR — đã thay Hosting, xóa dữ liệu Realtime Database và 31 tài khoản cũ;
 > Realtime Database bị khóa bằng `database.rules.json` (web này chỉ dùng Firestore).
 
+## 6b. Giai đoạn 7 — Cặp ngôn ngữ, romaji, từ vựng tiếng Anh, kế hoạch học
+
+### 7.1 Ba cặp ngôn ngữ (chọn ở trang chủ / thanh trên cùng, lưu trên trình duyệt)
+
+| Cặp | Dành cho | Nội dung hiện | Nghĩa hiển thị |
+|---|---|---|---|
+| **Nhật – Việt** (`jp-vi`) | Người Việt học tiếng Nhật | Từ vựng JP, Kanji, Ngữ pháp JP, Sách JP | Nghĩa Việt + Hán Việt + romaji |
+| **Anh – Việt** (`en-vi`) | Người Việt học tiếng Anh | Từ vựng tiếng Anh, IELTS, Sách EN | Nghĩa Việt + IPA |
+| **Anh – Nhật** (`en-jp`) | Học song song Anh ↔ Nhật | Tất cả nội dung | Từ JP → nghĩa Anh; từ EN → nghĩa Nhật (kèm romaji) |
+
+Giao diện vẫn bằng tiếng Việt ở cả 3 chế độ. Tiến độ một mục dùng chung giữa các cặp.
+
+### 7.2 Romaji
+- Sinh lúc chuyển dữ liệu (`scripts/romaji.py`, Hepburn): `romaji` cho từ vựng, `onRomaji/kunRomaji` cho kanji, romaji cho từ ví dụ kanji và cho phần tiếng Nhật của từ tiếng Anh.
+- Quy ước: âm dài viết đôi (コーヒー → `koohii`), `ん` trước nguyên âm/y → `n'`, `っ` gấp đôi phụ âm (`まっちゃ` → `matcha`), ngoại lệ chào hỏi `こんにちは` → `konnichiwa`.
+- Tìm kiếm từ vựng/kanji nhận romaji. Có công tắc bật/tắt hiện romaji.
+
+### 7.3 Từ vựng tiếng Anh (~3.500 từ)
+- `public/data/english.json`: suy ra từ cột tiếng Anh của kho 3.987 từ JP (đã có IPA, ví dụ EN/VN/JP). Từ chính = nghĩa tiếng Anh **khớp với IPA nhất** (vì IPA đôi khi là của nghĩa thứ 2), bỏ trùng, bỏ từ đã có trong IELTS.
+- Cấp (ước lượng theo cấp JLPT của từ gốc, không phải CEFR chính thức): N5 → **Cơ bản**, N4 → **Sơ cấp**, N3 → **Trung cấp**, N2 → **Nâng cao**; cộng nhóm **IELTS** (350 từ cũ). Mã `e-0001…` (loại `english`), IELTS giữ `i-001…`.
+
+### 7.4 Kế hoạch học & theo dõi tiến độ (`/plan`)
+- **Mục tiêu** theo cặp: JLPT N5/N4/N3/N2 (từ vựng + kanji + ngữ pháp cấp đó, xen kẽ theo tỉ lệ), Tiếng Anh Cơ bản/Sơ cấp/Trung cấp/Nâng cao, IELTS.
+- **Kế hoạch** = mục tiêu + số thẻ mới/ngày (5–50) + hạn hoàn thành (tuỳ chọn). Hiện: % hoàn thành, ngày dự kiến xong, số thẻ/ngày cần để kịp hạn.
+- **Học hôm nay** (`/study?mode=today`): toàn bộ thẻ đến hạn của cặp + thẻ mới còn lại trong hạn mức ngày.
+- **Theo dõi**: chuỗi ngày học liên tiếp, lịch hoạt động 12 tuần, số thẻ ôn/học mới hôm nay, dự báo số thẻ cần ôn 7 ngày tới.
+- Lưu: `users/{uid}` thêm `plans` (theo cặp) và `activity` (`{ "YYYY-MM-DD": { reviews, learned, quizzes } }`); khách lưu localStorage. Gộp khi đăng nhập: lấy giá trị lớn hơn mỗi ngày.
+- Firestore rules: loại tiến độ thêm `english`.
+
+### 7.5 Kịch bản test
+- `romaji.py`: おはようございます→ohayougozaimasu, こんにちは→konnichiwa, がっこう→gakkou, まっちゃ→matcha, しゃしん→shashin, じゅぎょう→jugyou, きんえん→kin'en, こんや→kon'ya, コーヒー→koohii, ファイル→fairu, ディズニー→dizunii, よん/し→yon/shi.
+- `activity.ts`: chuỗi ngày = 3 khi học 9,10,11/12 và hôm nay 11/12; = 2 khi hôm nay 12/12 chưa học (tính tới hôm qua); = 0 khi bỏ 1 ngày; gộp lấy max từng trường.
+- `plan.ts`: còn 100 thẻ, 20 thẻ/ngày, hôm nay 11/12 → xong 15/12; hạn 20/12 (10 ngày tính cả hôm nay) → cần 10 thẻ/ngày; hạn mức mới hôm nay = 20 − đã học 5 = 15; xen kẽ 2 bộ 4 và 2 thẻ theo tỉ lệ.
+- `srs.ts`: thẻ mới chấm Quên → 10 phút; Nhớ → 2 ngày; Dễ → 4 ngày; khoảng ≥ 21 ngày → Đã thuộc.
+
 ## 7. Các bước đưa lên Firebase (khi sẵn sàng)
 
 1. Vào https://console.firebase.google.com → **Add project** (ví dụ `learn-e-jp`).

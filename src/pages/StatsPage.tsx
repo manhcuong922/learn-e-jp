@@ -1,5 +1,7 @@
 import { useMemo } from 'react';
-import { cardGroup, loadAllCards, useAsync } from '../lib/data';
+import { Link } from 'react-router-dom';
+import { cardGroup, loadCardsOf, useAsync } from '../lib/data';
+import { usePair } from '../lib/pair';
 import { useProgress } from '../lib/progress';
 import { isDue } from '../lib/srs';
 import { TYPE_LABELS, type ItemType } from '../lib/types';
@@ -16,7 +18,8 @@ interface Row {
 
 export default function StatsPage() {
   const { map, quizHistory } = useProgress();
-  const { data, error } = useAsync(loadAllCards, []);
+  const { pair, info } = usePair();
+  const { data, error } = useAsync(() => loadCardsOf(info.types), [pair]);
 
   const rows = useMemo(() => {
     const now = Date.now();
@@ -38,7 +41,10 @@ export default function StatsPage() {
   return (
     <div>
       <div className="page-head">
-        <h1>Tiến độ học</h1>
+        <h1>Tiến độ học · {info.label}</h1>
+        <Link className="btn btn-ghost" to="/plan">
+          Kế hoạch & lịch hoạt động
+        </Link>
       </div>
       {error && <ErrorBox message={error} />}
       {!data ? (
@@ -92,7 +98,7 @@ export default function StatsPage() {
               </tr>
             </thead>
             <tbody>
-              {quizHistory.map((r) => (
+              {quizHistory.filter((r) => info.types.includes(r.kind)).map((r) => (
                 <tr key={r.createdAt}>
                   <td>{new Date(r.createdAt).toLocaleString('vi-VN')}</td>
                   <td>{TYPE_LABELS[r.kind]}</td>

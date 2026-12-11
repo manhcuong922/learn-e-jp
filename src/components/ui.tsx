@@ -1,6 +1,7 @@
 import { useEffect, type ReactNode } from 'react';
 import { speak, speechSupported, type SpeechLang } from '../lib/speech';
 import { useProgress } from '../lib/progress';
+import { usePair } from '../lib/pair';
 import { STATUS_LABELS, type ItemType, type Status } from '../lib/types';
 
 export const REPO_URL = 'https://github.com/manhcuong922/learn-e-jp';
@@ -56,6 +57,13 @@ export function SpeakButton({ text, lang, label }: { text: string; lang: SpeechL
       🔊{label ? ` ${label}` : ''}
     </button>
   );
+}
+
+/** Romaji (ẩn khi người dùng tắt hiện romaji). */
+export function Romaji({ text, upper }: { text?: string; upper?: boolean }) {
+  const { showRomaji } = usePair();
+  if (!showRomaji || !text) return null;
+  return <span className={`romaji ${upper ? 'upper' : ''}`}>{text}</span>;
 }
 
 export function StatusDot({ status }: { status: Status }) {

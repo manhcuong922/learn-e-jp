@@ -1,15 +1,17 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { BrowserRouter, Link, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Link, Navigate, Route, Routes } from 'react-router-dom';
 import { AuthProvider } from './lib/auth';
 import { ProgressProvider } from './lib/progress';
+import { PairProvider } from './lib/pair';
 import Layout from './components/Layout';
 import HomePage from './pages/HomePage';
 import VocabPage from './pages/VocabPage';
 import KanjiPage from './pages/KanjiPage';
 import GrammarPage from './pages/GrammarPage';
 import BookPage from './pages/BookPage';
-import IeltsPage from './pages/IeltsPage';
+import EnglishPage from './pages/EnglishPage';
+import PlanPage from './pages/PlanPage';
 import StudyPage from './pages/StudyPage';
 import QuizPage from './pages/QuizPage';
 import StatsPage from './pages/StatsPage';
@@ -30,6 +32,7 @@ createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <BrowserRouter>
       <AuthProvider>
+        <PairProvider>
         <ProgressProvider>
           <Routes>
             <Route element={<Layout />}>
@@ -38,7 +41,9 @@ createRoot(document.getElementById('root')!).render(
               <Route path="kanji" element={<KanjiPage />} />
               <Route path="grammar" element={<GrammarPage />} />
               <Route path="books/:lang/:slug?" element={<BookPage />} />
-              <Route path="ielts" element={<IeltsPage />} />
+              <Route path="english" element={<EnglishPage />} />
+              <Route path="ielts" element={<Navigate to="/english?level=IELTS" replace />} />
+              <Route path="plan" element={<PlanPage />} />
               <Route path="study" element={<StudyPage />} />
               <Route path="quiz" element={<QuizPage />} />
               <Route path="stats" element={<StatsPage />} />
@@ -46,6 +51,7 @@ createRoot(document.getElementById('root')!).render(
             </Route>
           </Routes>
         </ProgressProvider>
+        </PairProvider>
       </AuthProvider>
     </BrowserRouter>
   </StrictMode>,
