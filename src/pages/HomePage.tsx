@@ -130,6 +130,7 @@ export default function HomePage() {
             {tilesFor(pair, data)}
             <Tile to="/reading" num={`📖 ${pair === 'jp-vi' ? data.readings?.ja ?? '' : pair === 'en-vi' ? data.readings?.en ?? '' : sum(data.readings)}`} title="Đọc hiểu" sub="Bài đọc theo cấp, đo độ phủ từ vựng (mục tiêu ≥ 70%)" />
             <Tile to="/groups" num={fmt(sum(data.phrases))} title="Nhóm từ & khối cụm từ" sub="Phrasal verbs, chuyên ngành, cấu trúc, thành ngữ" />
+            <Tile to="/games" num="🧩 ⚡ ⌨️" title="Luyện tập đa dạng" sub="Ghép cặp, đúng/sai, gõ từ, điền câu, sắp xếp câu" />
             <Tile to="/practice" num="🎧 🎤" title="Luyện nghe & phát âm" sub="Nghe chọn nghĩa, chép chính tả, chấm phát âm" />
             <Tile to="/quiz" num="Quiz" title="Kiểm tra nhanh" sub="10 câu trắc nghiệm mỗi lượt" />
           </div>

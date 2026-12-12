@@ -199,3 +199,31 @@ Nội dung **bổ sung** do AI soạn, đánh dấu `source: "bổ sung"` và hi
    firebase deploy            # hosting + firestore rules + indexes
    ```
    Thử ở local trước bằng `firebase emulators:start`.
+
+## 6c. Giai đoạn 8 — Thêm khối từ & nhiều cách học (12/12/2026)
+
+### 8.1 Khối từ mới (`content/phrases_extra.tsv`, `content/phrases_ja.tsv` — **bổ sung**)
+| Nhóm | Ngôn ngữ | Nội dung |
+|---|---|---|
+| `collocation` | EN | Kết hợp từ thông dụng: make a decision, take a break… |
+| `idiom` | EN | Thành ngữ: piece of cake, break the ice… |
+| `linking` | EN | Từ nối / liên kết lập luận: in addition, on the contrary… |
+| `jp-conversation` | JA | Mẫu câu giao tiếp: よろしくお願いします… |
+| `jp-onomatopoeia` | JA | Từ tượng thanh – tượng hình: ドキドキ, ぺこぺこ… |
+| `jp-yoji` | JA | Thành ngữ bốn chữ 四字熟語: 一石二鳥… |
+| `jp-conjunction` | JA | Liên từ 接続詞: しかし, つまり… |
+- Cụm tiếng Nhật có thêm `reading` (kana) và `romaji` (sinh bằng `romaji.py`). Mỗi nhóm thành một bộ ở trang Nhóm từ; kế hoạch thêm mục tiêu *Collocation & thành ngữ*, *Mẫu câu giao tiếp tiếng Nhật*.
+- Luyện nghe/quiz/flashcard dùng được các nhóm mới; bài đọc nhận diện cụm (tô & tra nghĩa).
+
+### 8.2 Trang **Luyện tập** (`/games`) — 5 cách học mới, nguồn = một bộ ở Nhóm từ hoặc “Từ đang học”
+1. **Ghép cặp**: 6 từ ↔ 6 nghĩa, tính giờ, số lần sai.
+2. **Đúng / Sai nhanh**: 60 giây, từ + nghĩa có khớp không (≈ một nửa đúng; nghĩa sai lấy của từ khác).
+3. **Gõ từ**: xem nghĩa → gõ từ (EN không phân biệt hoa/thường; JA nhận chữ Nhật, kana, romaji); gợi ý chữ cái đầu.
+4. **Điền vào câu**: câu ví dụ che từ cần học (nhận cả dạng chia: deleted, studies; tiếng Nhật khớp chữ hoặc gốc) → chọn 1 trong 4.
+5. **Sắp xếp câu**: câu ví dụ bị xáo trộn thành mảnh (EN theo từ, 4–12 từ; JA theo cụm “chữ Hán/katakana + hiragana”, 3–8 mảnh) → xếp lại.
+- Gõ từ và Điền vào câu: trả lời sai → thẻ vào lịch ôn (như Quiz). Mọi trò lưu kết quả vào lịch sử và lịch hoạt động.
+
+### 8.3 Kịch bản test
+- `games.ts`: ghép cặp 6 cặp không trùng từ/nghĩa; đúng/sai: thẻ “sai” luôn có nghĩa khác nghĩa thật; điền câu: "I deleted the data." + delete → che "deleted"; "She studies hard." + study → "studies"; 学校へ行きます + 学校 → che 学校; 食べました + 食べる → che 食べ; không tìm thấy → null;
+  sắp xếp: "I like green tea." → 4 mảnh, ghép đúng thứ tự → true; 私は学生です。 → [私は, 学生です。]; câu quá ngắn/dài → null.
+- `convert_extra.py`: cụm JA có `reading` và `romaji`; nhóm mới có mặt; mã ổn định.

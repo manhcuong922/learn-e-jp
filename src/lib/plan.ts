@@ -62,10 +62,22 @@ export const GOALS: Goal[] = [
     decks: ['biz', 'tech', 'med', 'env', 'law', 'research'].map((g) => ({ type: 'phrase' as const, group: g })),
   },
   { id: 'jp-particles', title: 'Cụm trợ từ phức', desc: 'について, に関して, にとって… (Chương 21)', decks: [{ type: 'phrase', group: 'jp-particle' }] },
+  {
+    id: 'en-expressions',
+    title: 'Collocation, thành ngữ & từ nối',
+    desc: 'make a decision, a piece of cake, in addition…',
+    decks: ['collocation', 'idiom', 'linking'].map((g) => ({ type: 'phrase' as const, group: g })),
+  },
+  {
+    id: 'jp-expressions',
+    title: 'Mẫu câu giao tiếp & cách nói tự nhiên',
+    desc: 'Câu giao tiếp, từ tượng thanh, liên từ, thành ngữ 4 chữ',
+    decks: ['jp-conversation', 'jp-onomatopoeia', 'jp-conjunction', 'jp-yoji'].map((g) => ({ type: 'phrase' as const, group: g })),
+  },
 ];
 
-const JLPT_IDS = ['jlpt-n5', 'jlpt-n4', 'jlpt-n3', 'jlpt-n2', 'jp-particles'];
-const EN_IDS = ['en-basic', 'en-elementary', 'en-intermediate', 'en-advanced', 'ielts', 'en-phrasal', 'en-domain'];
+const JLPT_IDS = ['jlpt-n5', 'jlpt-n4', 'jlpt-n3', 'jlpt-n2', 'jp-particles', 'jp-expressions'];
+const EN_IDS = ['en-basic', 'en-elementary', 'en-intermediate', 'en-advanced', 'ielts', 'en-phrasal', 'en-expressions', 'en-domain'];
 
 export const GOALS_BY_PAIR: Record<Pair, string[]> = {
   'jp-vi': JLPT_IDS,

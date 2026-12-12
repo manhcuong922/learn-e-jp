@@ -160,7 +160,14 @@ export function PhraseDetail({ p }: { p: Phrase }) {
       </div>
       <div className={`big-word ${isJa ? 'jp' : ''}`}>
         {p.phrase} {!isJa && p.group !== 'pattern' && p.group !== 'academic' && <SpeakButton text={audio} lang="en-GB" />}
+        {isJa && p.group !== 'jp-particle' && <SpeakButton text={p.reading || p.phrase} lang="ja-JP" />}
       </div>
+      {isJa && p.reading && (
+        <div className="reading">
+          {p.reading !== p.phrase && <span className="jp">{p.reading} </span>}
+          <Romaji text={p.romaji} />
+        </div>
+      )}
       {p.note && <div className="muted">{p.note}</div>}
       <Field label={pair === 'en-jp' ? (isJa ? 'English' : '日本語') : 'Nghĩa'}>
         <span className={`meaning ${pair === 'en-jp' && !isJa ? 'jp' : ''}`}>{phraseMeaning(p, pair)}</span>
@@ -302,6 +309,12 @@ export function CardBack({ card }: { card: Card }) {
       return (
         <div className="card-back">
           {!isJa && p.group !== 'pattern' && p.group !== 'academic' && <SpeakButton text={speakablePhrase(p.phrase)} lang="en-GB" />}
+          {isJa && p.reading && (
+            <div className="reading">
+              {p.reading !== p.phrase && <span className="jp">{p.reading} </span>}
+              <Romaji text={p.romaji} /> <SpeakButton text={p.reading} lang="ja-JP" />
+            </div>
+          )}
           {p.note && <div className="muted">{p.note}</div>}
           <div className={`meaning ${pair === 'en-jp' && !isJa ? 'jp' : ''}`}>{phraseMeaning(p, pair)}</div>
           <Example lines={isJa ? [{ text: p.exJp, jp: true }, { text: p.exVi }] : [{ text: p.exEn }, { text: pair === 'en-jp' ? p.exJp : p.exVi }]} />
@@ -342,7 +355,8 @@ export function cardSummary(card: Card, pair: import('../lib/types').Pair): Card
     }
     case 'phrase': {
       const p = card.item as Phrase;
-      return { main: p.phrase, sub: p.group === 'irregular' ? p.note : '', meaning: phraseMeaning(p, pair), jp: p.lang === 'ja' };
+      const sub = p.group === 'irregular' ? p.note : p.reading && p.reading !== p.phrase ? p.reading : '';
+      return { main: p.phrase, sub, romaji: p.romaji, meaning: phraseMeaning(p, pair), jp: p.lang === 'ja' };
     }
   }
 }

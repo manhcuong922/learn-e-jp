@@ -17,6 +17,8 @@ import sys
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from romaji import to_romaji  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 BOOKS = ROOT / "public" / "data" / "books"
@@ -60,9 +62,10 @@ def read_tsv(path):
         return list(csv.DictReader(f, delimiter="\t"))
 
 
-def item(group, lang, phrase, *, vi="", jp="", en="", note="", exEn="", exVi="", exJp="", source=DOC):
+def item(group, lang, phrase, *, vi="", jp="", en="", note="", exEn="", exVi="", exJp="", reading="", source=DOC):
     return {
         "id": phrase_id(group, phrase), "lang": lang, "group": group, "phrase": phrase,
+        "reading": reading, "romaji": to_romaji(reading) if reading else "",
         "vi": vi, "jp": jp, "en": en, "note": note, "exEn": exEn, "exVi": exVi, "exJp": exJp, "source": source,
     }
 
@@ -173,6 +176,14 @@ def extra_phrases():
     ]
 
 
+def ja_phrases():
+    """Cụm tiếng Nhật bổ sung: mẫu câu giao tiếp, tượng thanh – tượng hình, thành ngữ 4 chữ, liên từ."""
+    return [
+        item(r["group"], "ja", r["phrase"], reading=r["reading"], vi=r["vi"], en=r["en"], exJp=r["exJp"], exVi=r["exVi"], source=EXTRA)
+        for r in read_tsv(CONTENT / "phrases_ja.tsv")
+    ]
+
+
 def dedupe(items):
     seen = set()
     out = []
@@ -246,7 +257,7 @@ def main():
 
     phrases = dedupe(
         phrasal_from_doc() + extra_phrases() + irregular_verbs() + academic_structures()
-        + verb_patterns(english_by_word) + jp_particles()
+        + verb_patterns(english_by_word) + jp_particles() + ja_phrases()
     )
     ids = [p["id"] for p in phrases]
     assert len(set(ids)) == len(ids), "trùng mã cụm từ"

@@ -81,6 +81,9 @@ export interface Phrase {
   lang: 'en' | 'ja';
   group: string;
   phrase: string;
+  /** Cách đọc kana (cụm tiếng Nhật) */
+  reading?: string;
+  romaji?: string;
   vi: string;
   jp: string;
   en: string;
@@ -103,6 +106,13 @@ export const PHRASE_GROUP_LABELS: Record<string, string> = {
   law: 'Cụm từ Luật – Chính trị',
   research: 'Cụm từ Học thuật – Nghiên cứu',
   'jp-particle': 'Cụm trợ từ phức (複合助詞)',
+  collocation: 'Collocation (kết hợp từ)',
+  idiom: 'Thành ngữ tiếng Anh (Idioms)',
+  linking: 'Từ nối & liên kết',
+  'jp-conversation': 'Mẫu câu giao tiếp',
+  'jp-onomatopoeia': 'Từ tượng thanh – tượng hình (擬音語・擬態語)',
+  'jp-yoji': 'Thành ngữ bốn chữ (四字熟語)',
+  'jp-conjunction': 'Liên từ (接続詞)',
 };
 
 export interface ReadingQuestion {

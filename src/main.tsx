@@ -15,6 +15,7 @@ import PlanPage from './pages/PlanPage';
 import PracticePage from './pages/PracticePage';
 import GroupsPage from './pages/GroupsPage';
 import ReadingPage from './pages/ReadingPage';
+import GamesPage from './pages/GamesPage';
 import StudyPage from './pages/StudyPage';
 import QuizPage from './pages/QuizPage';
 import StatsPage from './pages/StatsPage';
@@ -52,6 +53,7 @@ createRoot(document.getElementById('root')!).render(
               <Route path="practice" element={<PracticePage />} />
               <Route path="groups/:id?" element={<GroupsPage />} />
               <Route path="reading/:id?" element={<ReadingPage />} />
+              <Route path="games" element={<GamesPage />} />
               <Route path="stats" element={<StatsPage />} />
               <Route path="*" element={<NotFound />} />
             </Route>

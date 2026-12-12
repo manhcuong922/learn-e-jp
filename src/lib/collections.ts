@@ -65,6 +65,18 @@ const enCollections: Collection[] = [
     desc: 'give up, look after, carry out… — xuất hiện dày đặc trong văn nói và báo chí', match: (c) => phraseIn(c, 'en', 'phrasal'),
   },
   {
+    id: 'en-collocation', lang: 'en', kind: 'phrase', title: 'Collocation (kết hợp từ)', source: 'bổ sung', types: ['phrase'],
+    desc: 'make a decision, take a break, pay attention… — nói tự nhiên như người bản xứ', match: (c) => phraseIn(c, 'en', 'collocation'),
+  },
+  {
+    id: 'en-idiom', lang: 'en', kind: 'phrase', title: 'Thành ngữ tiếng Anh (Idioms)', source: 'bổ sung', types: ['phrase'],
+    desc: 'a piece of cake, break the ice, in the long run…', match: (c) => phraseIn(c, 'en', 'idiom'),
+  },
+  {
+    id: 'en-linking', lang: 'en', kind: 'phrase', title: 'Từ nối & liên kết', source: 'bổ sung', types: ['phrase'],
+    desc: 'however, in addition, as a result of… — viết đoạn văn mạch lạc', match: (c) => phraseIn(c, 'en', 'linking'),
+  },
+  {
     id: 'en-irregular', lang: 'en', kind: 'phrase', title: 'Động từ bất quy tắc', source: 'tài liệu', types: ['phrase'],
     desc: 'V1 – V2 – V3 (Phụ lục A sách ngữ pháp)', match: (c) => phraseIn(c, 'en', 'irregular'),
   },
@@ -113,6 +125,22 @@ const jaCollections: Collection[] = [
   {
     id: 'ja-particle', lang: 'ja', kind: 'phrase', title: 'Cụm trợ từ phức (複合助詞)', source: 'tài liệu', types: ['phrase'],
     desc: 'について, に関して, にとって… (Chương 21 sách ngữ pháp)', match: (c) => phraseIn(c, 'ja', 'jp-particle'),
+  },
+  {
+    id: 'ja-conversation', lang: 'ja', kind: 'phrase', title: 'Mẫu câu giao tiếp', source: 'bổ sung', types: ['phrase'],
+    desc: 'よろしくお願いします, お先に失礼します… — câu nói hằng ngày', match: (c) => phraseIn(c, 'ja', 'jp-conversation'),
+  },
+  {
+    id: 'ja-onomatopoeia', lang: 'ja', kind: 'phrase', title: 'Từ tượng thanh – tượng hình', source: 'bổ sung', types: ['phrase'],
+    desc: 'ドキドキ, ワクワク, ぺこぺこ… (擬音語・擬態語)', match: (c) => phraseIn(c, 'ja', 'jp-onomatopoeia'),
+  },
+  {
+    id: 'ja-yoji', lang: 'ja', kind: 'phrase', title: 'Thành ngữ bốn chữ (四字熟語)', source: 'bổ sung', types: ['phrase'],
+    desc: '一石二鳥, 一期一会, 十人十色…', match: (c) => phraseIn(c, 'ja', 'jp-yoji'),
+  },
+  {
+    id: 'ja-conjunction', lang: 'ja', kind: 'phrase', title: 'Liên từ (接続詞)', source: 'bổ sung', types: ['phrase'],
+    desc: 'しかし, それに, つまり… — nối câu, đọc văn bản dài', match: (c) => phraseIn(c, 'ja', 'jp-conjunction'),
   },
   ...DOMAINS.filter((d) => d.id !== 'research').map(
     (d): Collection => ({

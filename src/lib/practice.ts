@@ -154,8 +154,12 @@ const NO_LISTEN_GROUPS = new Set(['pattern', 'academic']);
 function phraseItem(card: Card, unit: PracticeUnit, pair: Pair): PracticeItem | null {
   const p = card.item as Phrase;
   if (p.lang === 'ja') {
-    // Cụm trợ từ: chỉ luyện câu ví dụ (nghĩa tiếng Việt)
-    if (unit !== 'sentence' || !p.exJp || pair === 'en-jp') return null;
+    if (unit === 'word') {
+      // Cụm trợ từ (N + について…) không đọc riêng được; cụm khác đọc theo cách đọc kana
+      if (p.group === 'jp-particle') return null;
+      return ja(card, p.reading || p.phrase, p.phrase, p.reading ?? '', p.romaji ?? '', phraseMeaning(p, pair));
+    }
+    if (!p.exJp || pair === 'en-jp') return null;
     return ja(card, p.exJp, p.exJp, '', '', p.exVi);
   }
   if (unit === 'sentence') {

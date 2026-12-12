@@ -2369,3 +2369,244 @@ a.chip {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------- Luyện tập (trò chơi) ---------- */
+.mode-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.mode-card {
+  display: grid;
+  gap: 4px;
+  text-align: left;
+  padding: 14px;
+  border-radius: var(--radius);
+  border: 2px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.mode-card.active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.mode-icon {
+  font-size: 1.6rem;
+}
+
+.match-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.match-col {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+
+.match-item {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 2px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 1.05rem;
+  text-align: left;
+  cursor: pointer;
+  transition: opacity 0.2s, border-color 0.15s;
+}
+
+.match-item.meaning {
+  font-size: 0.95rem;
+}
+
+.match-item.picked {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.match-item.wrong {
+  border-color: var(--red);
+  background: var(--red-soft);
+}
+
+.match-item.matched {
+  border-color: var(--green);
+  background: var(--green-soft);
+  opacity: 0.45;
+  cursor: default;
+}
+
+.tf-card {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 32px 16px;
+  margin-bottom: 16px;
+  border-radius: 20px;
+  border: 2px solid var(--border);
+  background: var(--surface);
+  text-align: center;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.tf-card.ok {
+  border-color: var(--green);
+  background: var(--green-soft);
+}
+
+.tf-card.bad {
+  border-color: var(--red);
+  background: var(--red-soft);
+}
+
+.tf-term {
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.tf-eq {
+  color: var(--muted);
+  font-size: 1.4rem;
+}
+
+.tf-meaning {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.tf-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.tf-buttons .btn {
+  padding: 16px;
+  font-size: 1.1rem;
+}
+
+.tf-yes {
+  border-color: var(--green);
+  color: var(--green);
+}
+
+.tf-no {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+.typing-meaning {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.typing-meaning.small-meaning {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.cloze-sentence {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.cloze-blank {
+  display: inline-block;
+  min-width: 80px;
+  padding: 0 8px;
+  margin: 0 2px;
+  border-bottom: 2px solid var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.cloze-blank.ok {
+  color: var(--green);
+  border-color: var(--green);
+}
+
+.cloze-blank.bad {
+  color: var(--red);
+  border-color: var(--red);
+}
+
+.scramble-answer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  min-height: 52px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: 2px dashed var(--border);
+}
+
+.scramble-answer.ok {
+  border-color: var(--green);
+  background: var(--green-soft);
+}
+
+.scramble-answer.bad {
+  border-color: var(--red);
+  background: var(--red-soft);
+}
+
+.scramble-pieces {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.piece {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 1.05rem;
+  cursor: pointer;
+}
+
+.piece:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.piece.placed {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.piece.placed:disabled {
+  opacity: 1;
+}
+
+@media (max-width: 640px) {
+  .match-grid {
+    gap: 8px;
+  }
+  .match-item {
+    padding: 10px;
+    font-size: 0.95rem;
+  }
+  .tf-term {
+    font-size: 1.8rem;
+  }
+}

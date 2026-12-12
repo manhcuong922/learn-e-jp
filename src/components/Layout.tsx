@@ -40,6 +40,7 @@ function navFor(pair: Pair): NavItem[] {
     { to: '/groups', label: 'Nhóm từ' },
     { to: '/reading', label: 'Đọc hiểu' },
     { to: '/study', label: 'Ôn tập' },
+    { to: '/games', label: 'Luyện tập' },
     { to: '/quiz', label: 'Quiz' },
     { to: '/practice', label: 'Nghe & nói' },
     { to: '/stats', label: 'Tiến độ' },

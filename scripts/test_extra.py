@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from convert_extra import phrase_id, parse_patterns, split_jp_example, validate_reading  # noqa: E402
+from convert_extra import ja_phrases, phrase_id, parse_patterns, split_jp_example, validate_reading  # noqa: E402
 
 failed = 0
 total = 0
@@ -62,6 +62,13 @@ check(any("ngữ pháp" in e for e in validate_reading(no_tag)), "bài thiếu n
 check(validate_reading(dict(good, domain="biz", groups=["en-phrasal"])) == [], "miền & nhóm hợp lệ")
 check(any("miền" in e for e in validate_reading(dict(good, domain="space"))), "miền lạ → báo lỗi")
 check(any("nhóm" in e for e in validate_reading(dict(good, groups=["ja-keigo"]))), "nhóm khác ngôn ngữ bài → báo lỗi")
+
+jp = ja_phrases()
+groups = {p["group"] for p in jp}
+check({"jp-conversation", "jp-onomatopoeia", "jp-yoji", "jp-conjunction"} <= groups, f"đủ 4 nhóm cụm tiếng Nhật: {groups}")
+check(all(p["reading"] and p["romaji"] and p["lang"] == "ja" for p in jp), "cụm tiếng Nhật có cách đọc và romaji")
+yoroshiku = next((p for p in jp if p["phrase"] == "よろしくお願いします"), None)
+check(yoroshiku is not None and yoroshiku["romaji"] == "yoroshikuonegaishimasu", f"romaji sinh từ cách đọc: {yoroshiku and yoroshiku['romaji']}")
 
 print(f"{total - failed}/{total} đạt")
 sys.exit(1 if failed else 0)
