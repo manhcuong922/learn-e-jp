@@ -135,3 +135,18 @@ export const findCollection = (id: string) => COLLECTIONS.find((c) => c.id === i
 export function collectionsFor(pair: Pair): Collection[] {
   return COLLECTIONS.filter((c) => (pair === 'jp-vi' ? c.lang === 'ja' : pair === 'en-vi' ? c.lang === 'en' : true));
 }
+
+/* ---------- Nhóm của bài đọc ---------- */
+
+export const DAILY_TITLE = 'Đời sống hằng ngày';
+
+/** Nhóm của một bài đọc: bộ chuyên ngành theo miền (không có miền → đời sống) + nhóm khối cụm từ ghi thêm. */
+export function readingGroups(r: { lang: 'en' | 'ja'; domain?: string; groups?: string[] }): string[] {
+  const base = r.domain ? `${r.lang}-${r.domain}` : `${r.lang}-daily`;
+  return [...new Set([base, ...(r.groups ?? [])])];
+}
+
+export function groupTitle(id: string): string {
+  if (id.endsWith('-daily')) return DAILY_TITLE;
+  return findCollection(id)?.title ?? id;
+}

@@ -1073,6 +1073,10 @@
       "Chương 14 | ～ようにする",
       "Chương 11 | Bị động: 注目されている",
       "Chương 21 | ～によると"
+    ],
+    "domain": "med",
+    "groups": [
+      "ja-particle"
     ]
   },
   {
@@ -1145,6 +1149,10 @@
       "Chương 17 | ～から (nguyên nhân)",
       "Chương 18 | 一方で、ただし",
       "Chương 8 | Thể khả năng: 生かせる"
+    ],
+    "domain": "biz",
+    "groups": [
+      "ja-particle"
     ]
   },
   {
@@ -1218,7 +1226,8 @@
       "N2 | ～ものの",
       "Chương 20 | ～こそ",
       "Chương 21 | ～に対して"
-    ]
+    ],
+    "domain": "law"
   },
   {
     "id": "ja-08",
@@ -1290,6 +1299,7 @@
       "Chương 21 | ～に応じて",
       "Chương 18 | その反面",
       "Chương 19 | ～だろう (phán đoán)"
-    ]
+    ],
+    "domain": "edu"
   }
 ]

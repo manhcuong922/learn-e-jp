@@ -1,230 +1,1003 @@
 [
   {
-    "id": "en-11", "lang": "en", "level": "Cơ bản", "topic": "Gia đình",
-    "title": "My Family", "titleVi": "Gia đình tôi",
-    "grammar": ["Chương 6 | Hiện tại đơn (gets up, comes, loves)", "Chương 4 | Tính từ sở hữu (my, her, our)", "Chương 10 | There are + danh từ số nhiều"],
+    "id": "en-11",
+    "lang": "en",
+    "level": "Cơ bản",
+    "topic": "Gia đình",
+    "title": "My Family",
+    "titleVi": "Gia đình tôi",
+    "grammar": [
+      "Chương 6 | Hiện tại đơn (gets up, comes, loves)",
+      "Chương 4 | Tính từ sở hữu (my, her, our)",
+      "Chương 10 | There are + danh từ số nhiều"
+    ],
     "text": "There are five people in my family: my parents, my grandmother, my younger brother and me. We live in a small house in Hue.\n\nMy father is a bus driver. He gets up very early and comes home late, so he is often tired. My mother is a nurse at a hospital near our house. She is kind and always busy. My grandmother is seventy-eight years old. She cannot walk far, but she tells us wonderful stories every evening.\n\nMy brother, Tuan, is ten. He loves football and plays with his friends after school. I am fifteen and I want to be a teacher. On Sundays, we often have lunch together and talk about our week.",
     "trans": {
       "vi": "Gia đình tôi có năm người: bố mẹ, bà, em trai và tôi. Chúng tôi sống trong một ngôi nhà nhỏ ở Huế.\n\nBố tôi là tài xế xe buýt. Bố dậy rất sớm và về nhà muộn nên thường mệt. Mẹ tôi là y tá ở một bệnh viện gần nhà. Mẹ hiền và lúc nào cũng bận. Bà tôi bảy mươi tám tuổi. Bà không đi xa được, nhưng tối nào cũng kể cho chúng tôi nghe những câu chuyện tuyệt vời.\n\nEm trai tôi, Tuấn, mười tuổi. Em mê bóng đá và chơi với bạn sau giờ học. Tôi mười lăm tuổi và muốn trở thành giáo viên. Chủ nhật, cả nhà thường ăn trưa cùng nhau và kể chuyện trong tuần.",
       "ja": "私の家族は5人です。両親、祖母、弟、そして私です。フエの小さな家に住んでいます。\n\n父はバスの運転手です。朝とても早く起きて、夜遅く帰ってくるので、よく疲れています。母は家の近くの病院の看護師です。やさしくて、いつも忙しいです。祖母は78歳です。遠くまでは歩けませんが、毎晩すてきな話をしてくれます。\n\n弟のトゥアンは10歳です。サッカーが大好きで、放課後に友だちとサッカーをします。私は15歳で、先生になりたいです。日曜日にはよく家族みんなで昼ごはんを食べて、一週間のことを話します。"
     },
     "questions": [
-      { "q": "How many people are there in the writer's family?", "options": ["Four", "Five", "Six", "Seven"], "answer": 1, "explain": "\"There are five people in my family\"." },
-      { "q": "What does the writer's mother do?", "options": ["She is a teacher", "She is a bus driver", "She is a nurse", "She is a cook"], "answer": 2, "explain": "\"My mother is a nurse at a hospital\"." },
-      { "q": "What does the grandmother do every evening?", "options": ["She walks in the park", "She tells stories", "She cooks dinner", "She plays football"], "answer": 1, "explain": "\"she tells us wonderful stories every evening\"." }
+      {
+        "q": "How many people are there in the writer's family?",
+        "options": [
+          "Four",
+          "Five",
+          "Six",
+          "Seven"
+        ],
+        "answer": 1,
+        "explain": "\"There are five people in my family\"."
+      },
+      {
+        "q": "What does the writer's mother do?",
+        "options": [
+          "She is a teacher",
+          "She is a bus driver",
+          "She is a nurse",
+          "She is a cook"
+        ],
+        "answer": 2,
+        "explain": "\"My mother is a nurse at a hospital\"."
+      },
+      {
+        "q": "What does the grandmother do every evening?",
+        "options": [
+          "She walks in the park",
+          "She tells stories",
+          "She cooks dinner",
+          "She plays football"
+        ],
+        "answer": 1,
+        "explain": "\"she tells us wonderful stories every evening\"."
+      }
     ],
-    "keywords": ["family", "parents", "grandmother", "driver", "nurse", "hospital", "tired", "kind", "story", "together"]
+    "keywords": [
+      "family",
+      "parents",
+      "grandmother",
+      "driver",
+      "nurse",
+      "hospital",
+      "tired",
+      "kind",
+      "story",
+      "together"
+    ]
   },
   {
-    "id": "en-12", "lang": "en", "level": "Cơ bản", "topic": "Thời tiết", "domain": "env",
-    "title": "Seasons in Vietnam", "titleVi": "Các mùa ở Việt Nam",
-    "grammar": ["Chương 5 | So sánh nhất (the most beautiful)", "Chương 5 | Trạng từ tần suất (often, sometimes, rarely)", "Chương 6 | Hiện tại đơn diễn tả sự thật"],
+    "id": "en-12",
+    "lang": "en",
+    "level": "Cơ bản",
+    "topic": "Thời tiết",
+    "domain": "env",
+    "title": "Seasons in Vietnam",
+    "titleVi": "Các mùa ở Việt Nam",
+    "grammar": [
+      "Chương 5 | So sánh nhất (the most beautiful)",
+      "Chương 5 | Trạng từ tần suất (often, sometimes, rarely)",
+      "Chương 6 | Hiện tại đơn diễn tả sự thật"
+    ],
     "text": "Vietnam is a long country, so the weather is different in the north and the south. In Hanoi, there are four seasons. Spring is warm and sometimes rainy. Summer is very hot and humid. Autumn is the most beautiful season: the sky is clear and the air is cool. Winter is cold, and many people wear coats and scarves.\n\nIn Ho Chi Minh City, there are only two seasons: the dry season and the rainy season. In the rainy season, it often rains heavily in the afternoon, but the rain usually stops after an hour. It is hot all year, so people there rarely need warm clothes.\n\nWhich season do you like best? I like autumn because it is not too hot and not too cold.",
     "trans": {
       "vi": "Việt Nam là một đất nước dài nên thời tiết ở miền Bắc và miền Nam khác nhau. Ở Hà Nội có bốn mùa. Mùa xuân ấm áp và đôi khi có mưa. Mùa hè rất nóng và ẩm. Mùa thu là mùa đẹp nhất: trời trong và không khí mát mẻ. Mùa đông lạnh, nhiều người mặc áo khoác và quàng khăn.\n\nỞ TP. Hồ Chí Minh chỉ có hai mùa: mùa khô và mùa mưa. Vào mùa mưa, buổi chiều thường mưa to, nhưng mưa thường tạnh sau khoảng một tiếng. Trời nóng quanh năm nên người dân ở đó hiếm khi cần quần áo ấm.\n\nBạn thích mùa nào nhất? Tôi thích mùa thu vì không quá nóng cũng không quá lạnh.",
       "ja": "ベトナムは細長い国なので、北と南で天気が違います。ハノイには四季があります。春は暖かく、ときどき雨が降ります。夏はとても暑くて、湿気が多いです。秋はいちばん美しい季節で、空は晴れて空気は涼しいです。冬は寒く、多くの人がコートやマフラーを身につけます。\n\nホーチミン市には乾季と雨季の二つの季節しかありません。雨季には午後によく激しい雨が降りますが、たいてい1時間ほどでやみます。一年中暑いので、そこではあたたかい服はほとんどいりません。\n\nあなたはどの季節がいちばん好きですか。私は暑すぎず寒すぎない秋が好きです。"
     },
     "questions": [
-      { "q": "How many seasons are there in Hanoi?", "options": ["Two", "Three", "Four", "Five"], "answer": 2, "explain": "\"In Hanoi, there are four seasons.\"" },
-      { "q": "What is autumn in Hanoi like?", "options": ["Hot and humid", "Cold and snowy", "Clear and cool", "Rainy all day"], "answer": 2, "explain": "\"the sky is clear and the air is cool\"." },
-      { "q": "What usually happens to the rain in Ho Chi Minh City?", "options": ["It lasts all day", "It stops after about an hour", "It only falls at night", "It never stops"], "answer": 1, "explain": "\"the rain usually stops after an hour\"." }
+      {
+        "q": "How many seasons are there in Hanoi?",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "Five"
+        ],
+        "answer": 2,
+        "explain": "\"In Hanoi, there are four seasons.\""
+      },
+      {
+        "q": "What is autumn in Hanoi like?",
+        "options": [
+          "Hot and humid",
+          "Cold and snowy",
+          "Clear and cool",
+          "Rainy all day"
+        ],
+        "answer": 2,
+        "explain": "\"the sky is clear and the air is cool\"."
+      },
+      {
+        "q": "What usually happens to the rain in Ho Chi Minh City?",
+        "options": [
+          "It lasts all day",
+          "It stops after about an hour",
+          "It only falls at night",
+          "It never stops"
+        ],
+        "answer": 1,
+        "explain": "\"the rain usually stops after an hour\"."
+      }
     ],
-    "keywords": ["weather", "season", "warm", "humid", "beautiful", "clear", "cool", "dry", "heavily", "rarely", "clothes"]
+    "keywords": [
+      "weather",
+      "season",
+      "warm",
+      "humid",
+      "beautiful",
+      "clear",
+      "cool",
+      "dry",
+      "heavily",
+      "rarely",
+      "clothes"
+    ]
   },
   {
-    "id": "en-13", "lang": "en", "level": "Cơ bản", "topic": "Sự kiện", "domain": "culture",
-    "title": "A Birthday Party", "titleVi": "Bữa tiệc sinh nhật",
-    "grammar": ["Chương 7 | Quá khứ đơn: có quy tắc (arrived, cooked) và bất quy tắc (ate, sang, went)", "Chương 3 | Mạo từ a / an / the", "Phụ lục A | Động từ bất quy tắc (bring – brought, blow – blew)"],
+    "id": "en-13",
+    "lang": "en",
+    "level": "Cơ bản",
+    "topic": "Sự kiện",
+    "domain": "culture",
+    "title": "A Birthday Party",
+    "titleVi": "Bữa tiệc sinh nhật",
+    "grammar": [
+      "Chương 7 | Quá khứ đơn: có quy tắc (arrived, cooked) và bất quy tắc (ate, sang, went)",
+      "Chương 3 | Mạo từ a / an / the",
+      "Phụ lục A | Động từ bất quy tắc (bring – brought, blow – blew)"
+    ],
     "text": "Last Saturday was my best friend Mai's sixteenth birthday. Her family had a small party at their house. I arrived at six o'clock with a present: a blue notebook and a pen.\n\nThere were about fifteen people at the party. Mai's mother cooked a lot of delicious food, like spring rolls, fried rice and chicken. We ate, talked and sang karaoke. At eight o'clock, Mai's father brought out a big chocolate cake. We sang Happy Birthday, and Mai blew out the candles.\n\nI went home at ten. I was tired but very happy. It was a wonderful evening.",
     "trans": {
       "vi": "Thứ Bảy tuần trước là sinh nhật mười sáu tuổi của Mai, bạn thân nhất của tôi. Gia đình bạn ấy tổ chức một bữa tiệc nhỏ ở nhà. Tôi đến lúc sáu giờ với một món quà: một cuốn sổ màu xanh và một cây bút.\n\nBữa tiệc có khoảng mười lăm người. Mẹ của Mai nấu rất nhiều món ngon như chả giò, cơm chiên và gà. Chúng tôi ăn, trò chuyện và hát karaoke. Lúc tám giờ, bố của Mai mang ra một chiếc bánh sô-cô-la lớn. Chúng tôi hát bài Chúc mừng sinh nhật và Mai thổi nến.\n\nTôi về nhà lúc mười giờ. Tôi mệt nhưng rất vui. Đó là một buổi tối tuyệt vời.",
       "ja": "先週の土曜日は、親友のマイの16歳の誕生日でした。マイの家族は家で小さなパーティーを開きました。私は6時に、青いノートとペンのプレゼントを持って行きました。\n\nパーティーには15人ぐらいいました。マイのお母さんは春巻きやチャーハン、チキンなど、おいしい料理をたくさん作りました。私たちは食べて、話して、カラオケを歌いました。8時に、マイのお父さんが大きなチョコレートケーキを持ってきました。みんなでハッピーバースデーを歌って、マイがろうそくを吹き消しました。\n\n私は10時に家に帰りました。疲れましたが、とても楽しかったです。すばらしい夜でした。"
     },
     "questions": [
-      { "q": "What present did the writer bring?", "options": ["A chocolate cake", "A notebook and a pen", "Spring rolls", "Some flowers"], "answer": 1, "explain": "\"a present: a blue notebook and a pen\"." },
-      { "q": "Who cooked the food?", "options": ["Mai", "The writer", "Mai's mother", "Mai's father"], "answer": 2, "explain": "\"Mai's mother cooked a lot of delicious food\"." },
-      { "q": "What happened at eight o'clock?", "options": ["The writer arrived", "Mai's father brought out a cake", "Everyone went home", "They started karaoke"], "answer": 1, "explain": "\"At eight o'clock, Mai's father brought out a big chocolate cake.\"" }
+      {
+        "q": "What present did the writer bring?",
+        "options": [
+          "A chocolate cake",
+          "A notebook and a pen",
+          "Spring rolls",
+          "Some flowers"
+        ],
+        "answer": 1,
+        "explain": "\"a present: a blue notebook and a pen\"."
+      },
+      {
+        "q": "Who cooked the food?",
+        "options": [
+          "Mai",
+          "The writer",
+          "Mai's mother",
+          "Mai's father"
+        ],
+        "answer": 2,
+        "explain": "\"Mai's mother cooked a lot of delicious food\"."
+      },
+      {
+        "q": "What happened at eight o'clock?",
+        "options": [
+          "The writer arrived",
+          "Mai's father brought out a cake",
+          "Everyone went home",
+          "They started karaoke"
+        ],
+        "answer": 1,
+        "explain": "\"At eight o'clock, Mai's father brought out a big chocolate cake.\""
+      }
     ],
-    "keywords": ["birthday", "party", "present", "arrive", "delicious", "cook", "cake", "candle", "tired", "wonderful"]
+    "keywords": [
+      "birthday",
+      "party",
+      "present",
+      "arrive",
+      "delicious",
+      "cook",
+      "cake",
+      "candle",
+      "tired",
+      "wonderful"
+    ]
   },
   {
-    "id": "en-14", "lang": "en", "level": "Sơ cấp", "topic": "Sức khỏe", "domain": "med",
-    "title": "At the Doctor's", "titleVi": "Đi khám bác sĩ",
-    "grammar": ["Chương 11 | Động từ khuyết thiếu: should / must / shouldn't", "Chương 8 | Hiện tại hoàn thành (has not felt … for three days)", "Chương 14 | Câu điều kiện loại 1 (If you don't feel better, …)", "Chương 17 | Câu tường thuật: told him to take…"],
+    "id": "en-14",
+    "lang": "en",
+    "level": "Sơ cấp",
+    "topic": "Sức khỏe",
+    "domain": "med",
+    "title": "At the Doctor's",
+    "titleVi": "Đi khám bác sĩ",
+    "grammar": [
+      "Chương 11 | Động từ khuyết thiếu: should / must / shouldn't",
+      "Chương 8 | Hiện tại hoàn thành (has not felt … for three days)",
+      "Chương 14 | Câu điều kiện loại 1 (If you don't feel better, …)",
+      "Chương 17 | Câu tường thuật: told him to take…"
+    ],
     "text": "Nam has not felt well for three days. He has a sore throat, a headache and a slight fever, so this morning he went to see a doctor.\n\nThe doctor checked his temperature and listened to his chest. 'You have a bad cold,' she said. 'It isn't serious, but you should rest for a few days. You must drink plenty of water, and you shouldn't go to the gym this week.' She gave him a prescription for some medicine and told him to take it twice a day after meals.\n\n'If you don't feel better in five days, come back and see me,' the doctor added. Nam thanked her and went to the pharmacy next to the clinic.",
     "trans": {
       "vi": "Nam thấy không khỏe đã ba ngày. Cậu bị đau họng, đau đầu và sốt nhẹ nên sáng nay cậu đi khám bác sĩ.\n\nBác sĩ đo nhiệt độ và nghe phổi cho cậu. Bà nói: \"Cháu bị cảm nặng. Không nghiêm trọng đâu, nhưng cháu nên nghỉ ngơi vài ngày. Cháu phải uống nhiều nước và tuần này không nên đi tập gym.\" Bà kê đơn thuốc và dặn cậu uống thuốc hai lần mỗi ngày sau bữa ăn.\n\nBác sĩ nói thêm: \"Nếu năm ngày nữa không đỡ thì quay lại gặp tôi.\" Nam cảm ơn bác sĩ rồi đến hiệu thuốc cạnh phòng khám.",
       "ja": "ナムは3日前から体調がよくありません。のどが痛く、頭痛がして、少し熱もあるので、今朝、医者に行きました。\n\n医者は熱を測り、胸の音を聞きました。「ひどいかぜですね」と医者は言いました。「重い病気ではありませんが、数日休んだほうがいいです。水をたくさん飲まなければいけません。今週はジムに行かないほうがいいですよ。」医者は薬の処方箋を出し、1日2回、食後に飲むように言いました。\n\n「5日たってもよくならなければ、また来てください」と医者は付け加えました。ナムはお礼を言って、診療所のとなりの薬局へ行きました。"
     },
     "questions": [
-      { "q": "Which is NOT one of Nam's symptoms?", "options": ["A sore throat", "A headache", "A slight fever", "A stomach ache"], "answer": 3, "explain": "Nam bị đau họng, đau đầu, sốt nhẹ — không có đau bụng." },
-      { "q": "What does the doctor say Nam MUST do?", "options": ["Go to the gym", "Drink plenty of water", "Stay in hospital", "Stop eating"], "answer": 1, "explain": "\"You must drink plenty of water\" — must = bắt buộc; should = nên." },
-      { "q": "When should Nam come back?", "options": ["Tomorrow", "Next week in any case", "If he doesn't feel better in five days", "After three days"], "answer": 2, "explain": "\"If you don't feel better in five days, come back\" — câu điều kiện loại 1." }
+      {
+        "q": "Which is NOT one of Nam's symptoms?",
+        "options": [
+          "A sore throat",
+          "A headache",
+          "A slight fever",
+          "A stomach ache"
+        ],
+        "answer": 3,
+        "explain": "Nam bị đau họng, đau đầu, sốt nhẹ — không có đau bụng."
+      },
+      {
+        "q": "What does the doctor say Nam MUST do?",
+        "options": [
+          "Go to the gym",
+          "Drink plenty of water",
+          "Stay in hospital",
+          "Stop eating"
+        ],
+        "answer": 1,
+        "explain": "\"You must drink plenty of water\" — must = bắt buộc; should = nên."
+      },
+      {
+        "q": "When should Nam come back?",
+        "options": [
+          "Tomorrow",
+          "Next week in any case",
+          "If he doesn't feel better in five days",
+          "After three days"
+        ],
+        "answer": 2,
+        "explain": "\"If you don't feel better in five days, come back\" — câu điều kiện loại 1."
+      }
     ],
-    "keywords": ["sore throat", "headache", "fever", "temperature", "serious", "rest", "should", "must", "prescription", "medicine", "pharmacy", "clinic"]
+    "keywords": [
+      "sore throat",
+      "headache",
+      "fever",
+      "temperature",
+      "serious",
+      "rest",
+      "should",
+      "must",
+      "prescription",
+      "medicine",
+      "pharmacy",
+      "clinic"
+    ]
   },
   {
-    "id": "en-15", "lang": "en", "level": "Sơ cấp", "topic": "Giáo dục", "domain": "edu",
-    "title": "Learning a New Language", "titleVi": "Học một ngôn ngữ mới",
-    "grammar": ["Chương 8 | Hiện tại hoàn thành với for / since / yet", "Chương 13 | tell sb to V; instead of + V-ing", "Chương 9 | Tương lai: will, hope"],
+    "id": "en-15",
+    "lang": "en",
+    "level": "Sơ cấp",
+    "topic": "Giáo dục",
+    "domain": "edu",
+    "title": "Learning a New Language",
+    "titleVi": "Học một ngôn ngữ mới",
+    "grammar": [
+      "Chương 8 | Hiện tại hoàn thành với for / since / yet",
+      "Chương 13 | tell sb to V; instead of + V-ing",
+      "Chương 9 | Tương lai: will, hope"
+    ],
     "text": "I have studied Japanese for two years. At first, it was very difficult. There are three writing systems, and I could not remember any kanji. But I have made a lot of progress since then.\n\nMy teacher gave me some useful advice. She told me to study a little every day instead of studying for many hours once a week. I now learn ten new words every morning on my phone, and I review old words on the bus. I have also joined an online club where I chat with Japanese students.\n\nI haven't visited Japan yet, but I am saving money for a trip next year. I hope I will be able to talk with people there without using a dictionary.",
     "trans": {
       "vi": "Tôi đã học tiếng Nhật được hai năm. Lúc đầu rất khó. Có ba hệ chữ viết và tôi không nhớ nổi chữ kanji nào. Nhưng từ đó đến nay tôi đã tiến bộ nhiều.\n\nCô giáo cho tôi một lời khuyên hữu ích. Cô bảo tôi học một chút mỗi ngày thay vì học nhiều giờ một lần mỗi tuần. Giờ mỗi sáng tôi học mười từ mới trên điện thoại và ôn từ cũ trên xe buýt. Tôi cũng tham gia một câu lạc bộ trực tuyến để trò chuyện với sinh viên Nhật.\n\nTôi chưa đến Nhật, nhưng đang để dành tiền cho chuyến đi năm sau. Tôi hy vọng sẽ nói chuyện được với người ở đó mà không cần từ điển.",
       "ja": "私は日本語を2年間勉強しています。最初はとても難しかったです。文字が3種類もあり、漢字が一つも覚えられませんでした。でも、それから大きく上達しました。\n\n先生は役に立つアドバイスをくれました。週に1回長時間勉強するかわりに、毎日少しずつ勉強するように言われました。今は毎朝スマートフォンで新しい単語を10個覚え、バスの中で古い単語を復習しています。また、オンラインのクラブに入って日本人の学生とチャットしています。\n\nまだ日本へ行ったことはありませんが、来年の旅行のためにお金をためています。辞書を使わずに現地の人と話せるようになりたいです。"
     },
     "questions": [
-      { "q": "How long has the writer studied Japanese?", "options": ["Two months", "One year", "Two years", "Ten years"], "answer": 2, "explain": "\"I have studied Japanese for two years.\"" },
-      { "q": "What was the teacher's advice?", "options": ["Study many hours once a week", "Study a little every day", "Stop learning kanji", "Use a dictionary all the time"], "answer": 1, "explain": "\"study a little every day instead of studying for many hours once a week\"." },
-      { "q": "Has the writer visited Japan?", "options": ["Yes, last year", "Yes, many times", "No, not yet", "No, and they don't want to"], "answer": 2, "explain": "\"I haven't visited Japan yet\" — yet trong câu phủ định = chưa." }
+      {
+        "q": "How long has the writer studied Japanese?",
+        "options": [
+          "Two months",
+          "One year",
+          "Two years",
+          "Ten years"
+        ],
+        "answer": 2,
+        "explain": "\"I have studied Japanese for two years.\""
+      },
+      {
+        "q": "What was the teacher's advice?",
+        "options": [
+          "Study many hours once a week",
+          "Study a little every day",
+          "Stop learning kanji",
+          "Use a dictionary all the time"
+        ],
+        "answer": 1,
+        "explain": "\"study a little every day instead of studying for many hours once a week\"."
+      },
+      {
+        "q": "Has the writer visited Japan?",
+        "options": [
+          "Yes, last year",
+          "Yes, many times",
+          "No, not yet",
+          "No, and they don't want to"
+        ],
+        "answer": 2,
+        "explain": "\"I haven't visited Japan yet\" — yet trong câu phủ định = chưa."
+      }
     ],
-    "keywords": ["difficult", "remember", "progress", "advice", "instead of", "review", "join", "yet", "save", "hope", "dictionary"]
+    "keywords": [
+      "difficult",
+      "remember",
+      "progress",
+      "advice",
+      "instead of",
+      "review",
+      "join",
+      "yet",
+      "save",
+      "hope",
+      "dictionary"
+    ]
   },
   {
-    "id": "en-16", "lang": "en", "level": "Sơ cấp", "topic": "Giao thông", "domain": "travel",
-    "title": "Getting Around Hanoi", "titleVi": "Đi lại ở Hà Nội",
-    "grammar": ["Chương 5 | So sánh hơn & nhất (faster than, the quickest, not as … as)", "Chương 24 | Từ nối tương phản: but, however", "Chương 7 | Quá khứ đơn với mốc thời gian (In 2021, the city opened…)"],
+    "id": "en-16",
+    "lang": "en",
+    "level": "Sơ cấp",
+    "topic": "Giao thông",
+    "domain": "travel",
+    "title": "Getting Around Hanoi",
+    "titleVi": "Đi lại ở Hà Nội",
+    "grammar": [
+      "Chương 5 | So sánh hơn & nhất (faster than, the quickest, not as … as)",
+      "Chương 24 | Từ nối tương phản: but, however",
+      "Chương 7 | Quá khứ đơn với mốc thời gian (In 2021, the city opened…)"
+    ],
     "text": "Hanoi has many ways to get around, and each has advantages and disadvantages. Motorbikes are the most popular. They are faster than buses and can go through narrow streets, but riding in heavy traffic can be stressful.\n\nBuses are cheaper than taxis and much safer than motorbikes in the rain. However, they are often slower, especially during rush hour. In 2021, the city opened its first metro line. The metro is the quickest way to cross the city because it never gets stuck in traffic. It is also cleaner and more comfortable than the bus.\n\nFor short trips, many young people now use ride-hailing apps. They are convenient, but not as cheap as public transport.",
     "trans": {
       "vi": "Hà Nội có nhiều cách đi lại, cách nào cũng có ưu và nhược điểm. Xe máy phổ biến nhất. Xe máy nhanh hơn xe buýt và đi được vào ngõ hẹp, nhưng chạy giữa dòng xe đông đúc có thể rất căng thẳng.\n\nXe buýt rẻ hơn taxi và an toàn hơn xe máy nhiều khi trời mưa. Tuy nhiên, xe buýt thường chậm hơn, nhất là vào giờ cao điểm. Năm 2021, thành phố khai trương tuyến tàu điện đầu tiên. Tàu điện là cách băng qua thành phố nhanh nhất vì không bao giờ bị kẹt xe. Nó cũng sạch và thoải mái hơn xe buýt.\n\nVới những chuyến đi ngắn, nhiều bạn trẻ giờ dùng ứng dụng gọi xe. Chúng tiện lợi nhưng không rẻ bằng phương tiện công cộng.",
       "ja": "ハノイには移動手段がたくさんあり、それぞれに長所と短所があります。いちばん人気があるのはバイクです。バスより速く、狭い道も通れますが、渋滞の中を走るのはストレスになることがあります。\n\nバスはタクシーより安く、雨の日はバイクよりずっと安全です。しかし、特にラッシュアワーは遅いことが多いです。2021年、市は最初の地下鉄（メトロ）路線を開業しました。メトロは渋滞に巻き込まれないので、街を横断するいちばん速い方法です。バスよりきれいで快適でもあります。\n\n短い移動には、今では多くの若者が配車アプリを使っています。便利ですが、公共交通機関ほど安くはありません。"
     },
     "questions": [
-      { "q": "Which form of transport is the most popular?", "options": ["The metro", "Buses", "Motorbikes", "Taxis"], "answer": 2, "explain": "\"Motorbikes are the most popular.\"" },
-      { "q": "Why is the metro the quickest way to cross the city?", "options": ["It is very cheap", "It never gets stuck in traffic", "It goes through narrow streets", "It runs all night"], "answer": 1, "explain": "\"because it never gets stuck in traffic\"." },
-      { "q": "How do ride-hailing apps compare with public transport?", "options": ["They are cheaper", "They are not as cheap", "They are slower", "They are less convenient"], "answer": 1, "explain": "\"not as cheap as public transport\" — not as … as = không bằng." }
+      {
+        "q": "Which form of transport is the most popular?",
+        "options": [
+          "The metro",
+          "Buses",
+          "Motorbikes",
+          "Taxis"
+        ],
+        "answer": 2,
+        "explain": "\"Motorbikes are the most popular.\""
+      },
+      {
+        "q": "Why is the metro the quickest way to cross the city?",
+        "options": [
+          "It is very cheap",
+          "It never gets stuck in traffic",
+          "It goes through narrow streets",
+          "It runs all night"
+        ],
+        "answer": 1,
+        "explain": "\"because it never gets stuck in traffic\"."
+      },
+      {
+        "q": "How do ride-hailing apps compare with public transport?",
+        "options": [
+          "They are cheaper",
+          "They are not as cheap",
+          "They are slower",
+          "They are less convenient"
+        ],
+        "answer": 1,
+        "explain": "\"not as cheap as public transport\" — not as … as = không bằng."
+      }
     ],
-    "keywords": ["get around", "advantage", "popular", "narrow", "traffic", "stressful", "safer", "however", "rush hour", "metro", "convenient", "public transport"]
+    "keywords": [
+      "get around",
+      "advantage",
+      "popular",
+      "narrow",
+      "traffic",
+      "stressful",
+      "safer",
+      "however",
+      "rush hour",
+      "metro",
+      "convenient",
+      "public transport"
+    ]
   },
   {
-    "id": "en-17", "lang": "en", "level": "Trung cấp", "topic": "Truyền thông", "domain": "culture",
-    "title": "Teenagers and Social Media", "titleVi": "Thanh thiếu niên và mạng xã hội",
-    "grammar": ["Chương 12 | Bị động (is used by)", "Chương 13 | Danh động từ làm chủ ngữ (spending too much time…)", "Chương 16 | Mệnh đề quan hệ (teenagers who…, which can make…)", "Chương 13 | recommend + V-ing, suggest + V-ing"],
+    "id": "en-17",
+    "lang": "en",
+    "level": "Trung cấp",
+    "topic": "Truyền thông",
+    "domain": "culture",
+    "title": "Teenagers and Social Media",
+    "titleVi": "Thanh thiếu niên và mạng xã hội",
+    "grammar": [
+      "Chương 12 | Bị động (is used by)",
+      "Chương 13 | Danh động từ làm chủ ngữ (spending too much time…)",
+      "Chương 16 | Mệnh đề quan hệ (teenagers who…, which can make…)",
+      "Chương 13 | recommend + V-ing, suggest + V-ing"
+    ],
     "text": "Social media is used by almost every teenager in Vietnam. Platforms such as Facebook, TikTok and Zalo allow young people to keep in touch with friends, share their interests and discover new ideas. Many students say that online groups have helped them improve their English or find study partners.\n\nHowever, spending too much time online can be harmful. Studies have shown that teenagers who check their phones late at night often get less sleep and find it harder to concentrate at school. Some also compare their lives with the carefully edited photos they see, which can make them feel anxious or unhappy.\n\nExperts do not recommend banning social media. Instead, they suggest setting time limits, turning off notifications during homework and talking openly with parents about what young people see online.",
     "trans": {
       "vi": "Hầu như thiếu niên nào ở Việt Nam cũng dùng mạng xã hội. Các nền tảng như Facebook, TikTok và Zalo giúp người trẻ giữ liên lạc với bạn bè, chia sẻ sở thích và khám phá ý tưởng mới. Nhiều học sinh nói các nhóm trực tuyến đã giúp các em cải thiện tiếng Anh hoặc tìm bạn học cùng.\n\nTuy nhiên, dành quá nhiều thời gian trên mạng có thể gây hại. Các nghiên cứu cho thấy thiếu niên xem điện thoại khuya thường ngủ ít hơn và khó tập trung ở trường hơn. Một số em còn so sánh cuộc sống của mình với những bức ảnh đã được chỉnh sửa kỹ lưỡng, điều này có thể khiến các em lo âu hoặc buồn bã.\n\nCác chuyên gia không khuyên cấm mạng xã hội. Thay vào đó, họ đề xuất đặt giới hạn thời gian, tắt thông báo khi làm bài tập và cởi mở trò chuyện với cha mẹ về những gì người trẻ thấy trên mạng.",
       "ja": "ベトナムでは、ほぼすべての10代がSNSを使っています。Facebook、TikTok、Zaloなどのプラットフォームによって、若者は友だちと連絡を取り合い、趣味を共有し、新しい考えに出会うことができます。オンラインのグループのおかげで英語が上達した、勉強仲間が見つかったという学生も多いです。\n\nしかし、ネットに時間を使いすぎるのは有害になり得ます。研究によると、夜遅くまでスマホを見る10代は睡眠が短くなり、学校で集中しにくくなる傾向があります。また、丁寧に加工された写真と自分の生活を比べて、不安になったり落ち込んだりする人もいます。\n\n専門家はSNSを禁止することはすすめていません。そのかわりに、利用時間を決めること、宿題中は通知を切ること、ネットで見たものについて親と率直に話すことを提案しています。"
     },
     "questions": [
-      { "q": "According to the text, how have online groups helped students?", "options": ["They gave them free phones", "They helped them improve English or find study partners", "They replaced school", "They made them sleep more"], "answer": 1, "explain": "\"online groups have helped them improve their English or find study partners\"." },
-      { "q": "What happens to teenagers who check their phones late at night?", "options": ["They get better grades", "They get less sleep and concentrate less", "They feel happier", "They make more friends"], "answer": 1, "explain": "\"often get less sleep and find it harder to concentrate\"." },
-      { "q": "What do experts recommend?", "options": ["Banning social media", "Setting time limits and talking with parents", "Using more apps", "Posting more photos"], "answer": 1, "explain": "\"Experts do not recommend banning… they suggest setting time limits… talking openly with parents\"." }
+      {
+        "q": "According to the text, how have online groups helped students?",
+        "options": [
+          "They gave them free phones",
+          "They helped them improve English or find study partners",
+          "They replaced school",
+          "They made them sleep more"
+        ],
+        "answer": 1,
+        "explain": "\"online groups have helped them improve their English or find study partners\"."
+      },
+      {
+        "q": "What happens to teenagers who check their phones late at night?",
+        "options": [
+          "They get better grades",
+          "They get less sleep and concentrate less",
+          "They feel happier",
+          "They make more friends"
+        ],
+        "answer": 1,
+        "explain": "\"often get less sleep and find it harder to concentrate\"."
+      },
+      {
+        "q": "What do experts recommend?",
+        "options": [
+          "Banning social media",
+          "Setting time limits and talking with parents",
+          "Using more apps",
+          "Posting more photos"
+        ],
+        "answer": 1,
+        "explain": "\"Experts do not recommend banning… they suggest setting time limits… talking openly with parents\"."
+      }
     ],
-    "keywords": ["platform", "keep in touch", "share", "discover", "improve", "harmful", "concentrate", "compare", "anxious", "recommend", "suggest", "notification"]
+    "keywords": [
+      "platform",
+      "keep in touch",
+      "share",
+      "discover",
+      "improve",
+      "harmful",
+      "concentrate",
+      "compare",
+      "anxious",
+      "recommend",
+      "suggest",
+      "notification"
+    ]
   },
   {
-    "id": "en-18", "lang": "en", "level": "Trung cấp", "topic": "Môi trường", "domain": "env",
-    "title": "Plastic in the Ocean", "titleVi": "Rác nhựa trong đại dương",
-    "grammar": ["Chương 12 | Bị động (are eaten by, have been introduced, can be broken down)", "Chương 24 | Liên kết nguyên nhân – kết quả: as a result, nevertheless", "Chương 8 | Hiện tại hoàn thành (has become)"],
+    "id": "en-18",
+    "lang": "en",
+    "level": "Trung cấp",
+    "topic": "Môi trường",
+    "domain": "env",
+    "title": "Plastic in the Ocean",
+    "titleVi": "Rác nhựa trong đại dương",
+    "grammar": [
+      "Chương 12 | Bị động (are eaten by, have been introduced, can be broken down)",
+      "Chương 24 | Liên kết nguyên nhân – kết quả: as a result, nevertheless",
+      "Chương 8 | Hiện tại hoàn thành (has become)"
+    ],
     "text": "Every year, around eleven million tonnes of plastic enter the world's oceans. Much of it comes from rivers in Asia, including the Mekong and the Red River. Plastic bags, bottles and fishing nets do not break down naturally; instead, they slowly split into tiny pieces called microplastics.\n\nThese pieces are eaten by fish and seabirds, and some of them end up in the seafood we eat. Turtles often mistake plastic bags for jellyfish, which can kill them. As a result, plastic pollution has become one of the most serious environmental problems of our time.\n\nSeveral solutions have been introduced. Some countries have banned single-use plastic bags, and many cafés in Vietnam now offer paper or bamboo straws. Scientists are also developing new materials that can be broken down by bacteria. Nevertheless, experts agree that the most effective solution is simple: use less plastic in the first place.",
     "trans": {
       "vi": "Mỗi năm có khoảng mười một triệu tấn nhựa đổ ra các đại dương trên thế giới. Phần lớn đến từ các con sông ở châu Á, trong đó có sông Mê Kông và sông Hồng. Túi nhựa, chai nhựa và lưới đánh cá không tự phân hủy; thay vào đó, chúng vỡ dần thành những mảnh rất nhỏ gọi là vi nhựa.\n\nNhững mảnh này bị cá và chim biển ăn phải, và một phần cuối cùng nằm trong hải sản chúng ta ăn. Rùa biển hay nhầm túi nhựa với sứa, điều này có thể giết chết chúng. Vì vậy, ô nhiễm nhựa đã trở thành một trong những vấn đề môi trường nghiêm trọng nhất thời nay.\n\nNhiều giải pháp đã được đưa ra. Một số nước đã cấm túi nhựa dùng một lần, nhiều quán cà phê ở Việt Nam giờ dùng ống hút giấy hoặc tre. Các nhà khoa học cũng đang phát triển vật liệu mới có thể bị vi khuẩn phân hủy. Dù vậy, các chuyên gia đồng ý rằng giải pháp hiệu quả nhất rất đơn giản: ngay từ đầu hãy dùng ít nhựa hơn.",
       "ja": "毎年、約1100万トンのプラスチックが世界の海に流れ込んでいます。その多くはメコン川や紅河を含むアジアの川から来ています。レジ袋やペットボトル、漁網は自然には分解されず、少しずつマイクロプラスチックと呼ばれる小さな破片に分かれていきます。\n\nこうした破片は魚や海鳥に食べられ、その一部は私たちが食べる海産物に入ってしまいます。ウミガメはレジ袋をクラゲとまちがえることが多く、それが命取りになることもあります。その結果、プラスチック汚染は現代で最も深刻な環境問題の一つになりました。\n\nいくつかの対策が導入されています。使い捨てのレジ袋を禁止した国もあり、ベトナムの多くのカフェは今では紙や竹のストローを出しています。科学者は細菌によって分解できる新しい素材の開発も進めています。それでも専門家は、最も効果的な解決策は簡単だという点で一致しています。そもそもプラスチックを使う量を減らすことです。"
     },
     "questions": [
-      { "q": "Where does much of the plastic in the ocean come from?", "options": ["Ships in Europe", "Rivers in Asia", "Cafés in Vietnam", "Fishing boats only"], "answer": 1, "explain": "\"Much of it comes from rivers in Asia\"." },
-      { "q": "Why are turtles in danger?", "options": ["They eat too many fish", "They mistake plastic bags for jellyfish", "The water is too hot", "They cannot find straws"], "answer": 1, "explain": "\"Turtles often mistake plastic bags for jellyfish, which can kill them.\"" },
-      { "q": "What do experts see as the most effective solution?", "options": ["Bamboo straws", "New materials", "Using less plastic in the first place", "Cleaning the rivers"], "answer": 2, "explain": "\"the most effective solution is simple: use less plastic in the first place\"." }
+      {
+        "q": "Where does much of the plastic in the ocean come from?",
+        "options": [
+          "Ships in Europe",
+          "Rivers in Asia",
+          "Cafés in Vietnam",
+          "Fishing boats only"
+        ],
+        "answer": 1,
+        "explain": "\"Much of it comes from rivers in Asia\"."
+      },
+      {
+        "q": "Why are turtles in danger?",
+        "options": [
+          "They eat too many fish",
+          "They mistake plastic bags for jellyfish",
+          "The water is too hot",
+          "They cannot find straws"
+        ],
+        "answer": 1,
+        "explain": "\"Turtles often mistake plastic bags for jellyfish, which can kill them.\""
+      },
+      {
+        "q": "What do experts see as the most effective solution?",
+        "options": [
+          "Bamboo straws",
+          "New materials",
+          "Using less plastic in the first place",
+          "Cleaning the rivers"
+        ],
+        "answer": 2,
+        "explain": "\"the most effective solution is simple: use less plastic in the first place\"."
+      }
     ],
-    "keywords": ["tonne", "break down", "microplastics", "end up", "mistake", "pollution", "serious", "solution", "ban", "single-use", "develop", "nevertheless"]
+    "keywords": [
+      "tonne",
+      "break down",
+      "microplastics",
+      "end up",
+      "mistake",
+      "pollution",
+      "serious",
+      "solution",
+      "ban",
+      "single-use",
+      "develop",
+      "nevertheless"
+    ]
   },
   {
-    "id": "en-19", "lang": "en", "level": "Trung cấp", "topic": "Kinh tế", "domain": "biz",
-    "title": "The Gig Economy", "titleVi": "Nền kinh tế việc làm tự do",
-    "grammar": ["Chương 16 | Mệnh đề quan hệ (in which, who, which)", "Chương 24 | Liên kết: meanwhile, on the other hand", "Chương 14 | would trong đề xuất giả định (laws that would give…)"],
+    "id": "en-19",
+    "lang": "en",
+    "level": "Trung cấp",
+    "topic": "Kinh tế",
+    "domain": "biz",
+    "title": "The Gig Economy",
+    "titleVi": "Nền kinh tế việc làm tự do",
+    "grammar": [
+      "Chương 16 | Mệnh đề quan hệ (in which, who, which)",
+      "Chương 24 | Liên kết: meanwhile, on the other hand",
+      "Chương 14 | would trong đề xuất giả định (laws that would give…)"
+    ],
     "text": "The gig economy refers to a labour market in which people work on short-term jobs rather than permanent contracts. Drivers who deliver food through apps, freelancers who design websites and tutors who teach online are all part of it.\n\nFor workers, the main attraction is flexibility. They can choose when and how much they work, which suits students and parents with young children. Companies, meanwhile, can hire workers only when they need them, which reduces costs.\n\nOn the other hand, gig workers usually have no paid holidays, health insurance or pension. Their income can change from week to week, and some say that the apps, which decide their pay, treat them unfairly. Several governments are now discussing new laws that would give gig workers basic protections while keeping the flexibility that many of them value.",
     "trans": {
       "vi": "Kinh tế gig (việc làm tự do) là thị trường lao động trong đó người ta làm các công việc ngắn hạn thay vì hợp đồng dài hạn. Tài xế giao đồ ăn qua ứng dụng, người làm tự do thiết kế web và gia sư dạy trực tuyến đều thuộc nhóm này.\n\nVới người lao động, sức hút chính là sự linh hoạt. Họ có thể chọn làm khi nào và làm bao nhiêu, điều này phù hợp với sinh viên và phụ huynh có con nhỏ. Trong khi đó, các công ty chỉ thuê người khi cần, nhờ vậy giảm chi phí.\n\nMặt khác, người làm gig thường không có ngày nghỉ được trả lương, bảo hiểm y tế hay lương hưu. Thu nhập có thể thay đổi theo từng tuần, và một số người cho rằng các ứng dụng — nơi quyết định tiền công của họ — đối xử không công bằng. Nhiều chính phủ đang thảo luận luật mới để bảo vệ cơ bản cho người làm gig mà vẫn giữ được sự linh hoạt mà nhiều người trong số họ coi trọng.",
       "ja": "ギグエコノミーとは、人々が正社員の契約ではなく短期の仕事をする労働市場のことです。アプリで料理を配達する配達員、ウェブサイトをデザインするフリーランス、オンラインで教える家庭教師は、みなその一部です。\n\n働く人にとっての一番の魅力は柔軟さです。いつ、どれだけ働くかを自分で選べるので、学生や小さな子どもがいる親に向いています。一方、企業は必要なときだけ人を雇えるので、コストを減らせます。\n\nしかしその反面、ギグワーカーには有給休暇も健康保険も年金もないのがふつうです。収入は週ごとに変わり、報酬を決めるアプリが不公平だと言う人もいます。いくつかの国の政府は、多くのワーカーが大切にしている柔軟さを保ちながら、基本的な保護を与える新しい法律について議論しています。"
     },
     "questions": [
-      { "q": "What is the gig economy?", "options": ["A market of permanent office jobs", "A labour market of short-term jobs", "A type of online shop", "A government programme"], "answer": 1, "explain": "\"a labour market in which people work on short-term jobs rather than permanent contracts\"." },
-      { "q": "How do companies benefit?", "options": ["They pay higher wages", "They hire workers only when needed, reducing costs", "They give everyone insurance", "They avoid using apps"], "answer": 1, "explain": "\"can hire workers only when they need them, which reduces costs\"." },
-      { "q": "Which is a disadvantage for gig workers?", "options": ["Too much flexibility", "No paid holidays or pension", "Too many holidays", "Fixed income"], "answer": 1, "explain": "\"usually have no paid holidays, health insurance or pension\"." }
+      {
+        "q": "What is the gig economy?",
+        "options": [
+          "A market of permanent office jobs",
+          "A labour market of short-term jobs",
+          "A type of online shop",
+          "A government programme"
+        ],
+        "answer": 1,
+        "explain": "\"a labour market in which people work on short-term jobs rather than permanent contracts\"."
+      },
+      {
+        "q": "How do companies benefit?",
+        "options": [
+          "They pay higher wages",
+          "They hire workers only when needed, reducing costs",
+          "They give everyone insurance",
+          "They avoid using apps"
+        ],
+        "answer": 1,
+        "explain": "\"can hire workers only when they need them, which reduces costs\"."
+      },
+      {
+        "q": "Which is a disadvantage for gig workers?",
+        "options": [
+          "Too much flexibility",
+          "No paid holidays or pension",
+          "Too many holidays",
+          "Fixed income"
+        ],
+        "answer": 1,
+        "explain": "\"usually have no paid holidays, health insurance or pension\"."
+      }
     ],
-    "keywords": ["refer to", "labour market", "short-term", "permanent", "contract", "freelancer", "flexibility", "suit", "meanwhile", "reduce", "insurance", "pension", "income"]
+    "keywords": [
+      "refer to",
+      "labour market",
+      "short-term",
+      "permanent",
+      "contract",
+      "freelancer",
+      "flexibility",
+      "suit",
+      "meanwhile",
+      "reduce",
+      "insurance",
+      "pension",
+      "income"
+    ]
   },
   {
-    "id": "en-20", "lang": "en", "level": "Nâng cao", "topic": "Y tế – công nghệ", "domain": "med",
-    "title": "Telemedicine", "titleVi": "Y tế từ xa",
-    "grammar": ["Chương 22 | Câu chẻ What… (What started as… has become…)", "Chương 14 | Điều kiện trang trọng: If … is to + V", "Chương 11 | Động từ khuyết thiếu chỉ khả năng (cannot, may)", "Chương 17 | Tường thuật xen giữa câu (…, experts argue, …)"],
+    "id": "en-20",
+    "lang": "en",
+    "level": "Nâng cao",
+    "topic": "Y tế – công nghệ",
+    "domain": "med",
+    "title": "Telemedicine",
+    "titleVi": "Y tế từ xa",
+    "grammar": [
+      "Chương 22 | Câu chẻ What… (What started as… has become…)",
+      "Chương 14 | Điều kiện trang trọng: If … is to + V",
+      "Chương 11 | Động từ khuyết thiếu chỉ khả năng (cannot, may)",
+      "Chương 17 | Tường thuật xen giữa câu (…, experts argue, …)"
+    ],
     "text": "When the pandemic closed many clinics in 2020, millions of patients turned to telemedicine: consulting doctors through video calls and apps. What started as an emergency measure has since become a permanent part of many health systems.\n\nThe benefits are clear. Patients in remote areas no longer have to travel for hours to see a specialist, and people with chronic diseases can have regular check-ups from home. Doctors say that online appointments also reduce waiting times and the risk of spreading infections in waiting rooms.\n\nNevertheless, telemedicine has limits. A doctor cannot listen to a patient's heart or examine a swollen stomach through a screen, and a diagnosis may be missed as a result. Older patients may struggle with the technology, and poor internet connections remain a problem in rural areas. If telemedicine is to reach its full potential, experts argue, it must be combined with face-to-face care rather than replace it.",
     "trans": {
       "vi": "Khi đại dịch khiến nhiều phòng khám đóng cửa năm 2020, hàng triệu bệnh nhân chuyển sang y tế từ xa: khám bác sĩ qua cuộc gọi video và ứng dụng. Điều khởi đầu như một biện pháp khẩn cấp từ đó đã trở thành một phần lâu dài của nhiều hệ thống y tế.\n\nLợi ích rất rõ ràng. Bệnh nhân ở vùng xa không còn phải đi nhiều giờ để gặp bác sĩ chuyên khoa, người mắc bệnh mãn tính có thể khám định kỳ tại nhà. Các bác sĩ cho biết khám trực tuyến còn giảm thời gian chờ và nguy cơ lây nhiễm trong phòng chờ.\n\nTuy vậy, y tế từ xa có giới hạn. Bác sĩ không thể nghe tim hay khám bụng sưng của bệnh nhân qua màn hình, và vì thế có thể bỏ sót chẩn đoán. Người cao tuổi có thể gặp khó khăn với công nghệ, và kết nối Internet kém vẫn là vấn đề ở nông thôn. Các chuyên gia cho rằng nếu muốn y tế từ xa phát huy hết tiềm năng, nó phải được kết hợp với khám trực tiếp chứ không thay thế.",
       "ja": "2020年、パンデミックで多くの診療所が閉まったとき、何百万人もの患者が遠隔医療、つまりビデオ通話やアプリで医師の診察を受ける方法に頼りました。緊急の対策として始まったものが、その後、多くの医療制度の恒久的な一部になりました。\n\n利点は明らかです。遠隔地の患者は専門医に会うために何時間も移動する必要がなくなり、慢性疾患のある人は自宅で定期的な健診を受けられます。医師によると、オンライン診療は待ち時間を減らし、待合室での感染のリスクも下げます。\n\nとはいえ、遠隔医療には限界があります。画面越しでは患者の心音を聞いたり、腫れたお腹を診察したりできず、その結果、診断を見落とすおそれがあります。高齢の患者は技術に戸惑うかもしれず、農村部ではネット回線の弱さも課題として残っています。専門家は、遠隔医療が可能性を十分に発揮するには、対面診療に取って代わるのではなく、組み合わせる必要があると主張しています。"
     },
     "questions": [
-      { "q": "What is telemedicine, according to the text?", "options": ["Building more clinics", "Consulting doctors through video calls and apps", "Selling medicine online", "Training doctors abroad"], "answer": 1, "explain": "\"telemedicine: consulting doctors through video calls and apps\"." },
-      { "q": "How does telemedicine help patients in remote areas?", "options": ["They get free medicine", "They no longer have to travel for hours", "They can skip diagnosis", "They get faster internet"], "answer": 1, "explain": "\"no longer have to travel for hours to see a specialist\"." },
-      { "q": "Why may a diagnosis be missed?", "options": ["Doctors are too busy", "A doctor cannot examine the patient physically through a screen", "Patients lie", "Apps are expensive"], "answer": 1, "explain": "Bác sĩ không thể nghe tim, khám bụng qua màn hình → \"a diagnosis may be missed as a result\"." },
-      { "q": "What do experts argue?", "options": ["Telemedicine should replace face-to-face care", "Telemedicine should be banned", "It must be combined with face-to-face care", "Only young patients should use it"], "answer": 2, "explain": "\"it must be combined with face-to-face care rather than replace it\"." }
+      {
+        "q": "What is telemedicine, according to the text?",
+        "options": [
+          "Building more clinics",
+          "Consulting doctors through video calls and apps",
+          "Selling medicine online",
+          "Training doctors abroad"
+        ],
+        "answer": 1,
+        "explain": "\"telemedicine: consulting doctors through video calls and apps\"."
+      },
+      {
+        "q": "How does telemedicine help patients in remote areas?",
+        "options": [
+          "They get free medicine",
+          "They no longer have to travel for hours",
+          "They can skip diagnosis",
+          "They get faster internet"
+        ],
+        "answer": 1,
+        "explain": "\"no longer have to travel for hours to see a specialist\"."
+      },
+      {
+        "q": "Why may a diagnosis be missed?",
+        "options": [
+          "Doctors are too busy",
+          "A doctor cannot examine the patient physically through a screen",
+          "Patients lie",
+          "Apps are expensive"
+        ],
+        "answer": 1,
+        "explain": "Bác sĩ không thể nghe tim, khám bụng qua màn hình → \"a diagnosis may be missed as a result\"."
+      },
+      {
+        "q": "What do experts argue?",
+        "options": [
+          "Telemedicine should replace face-to-face care",
+          "Telemedicine should be banned",
+          "It must be combined with face-to-face care",
+          "Only young patients should use it"
+        ],
+        "answer": 2,
+        "explain": "\"it must be combined with face-to-face care rather than replace it\"."
+      }
     ],
-    "keywords": ["pandemic", "turn to", "consult", "emergency", "permanent", "remote", "specialist", "chronic disease", "check-up", "infection", "diagnosis", "rural", "potential"]
+    "keywords": [
+      "pandemic",
+      "turn to",
+      "consult",
+      "emergency",
+      "permanent",
+      "remote",
+      "specialist",
+      "chronic disease",
+      "check-up",
+      "infection",
+      "diagnosis",
+      "rural",
+      "potential"
+    ]
   },
   {
-    "id": "en-21", "lang": "en", "level": "Nâng cao", "topic": "An ninh mạng", "domain": "tech",
-    "title": "Protecting Small Businesses from Cyber Attacks", "titleVi": "Bảo vệ doanh nghiệp nhỏ trước tấn công mạng",
-    "grammar": ["Chương 12 | Bị động với động từ khuyết thiếu (should be trained, need to be installed)", "Chương 18 | Mệnh đề trạng ngữ (since, when, as soon as, if)", "Chương 16 | Mệnh đề quan hệ không xác định (…, which often fix security bugs, …)"],
+    "id": "en-21",
+    "lang": "en",
+    "level": "Nâng cao",
+    "topic": "An ninh mạng",
+    "domain": "tech",
+    "title": "Protecting Small Businesses from Cyber Attacks",
+    "titleVi": "Bảo vệ doanh nghiệp nhỏ trước tấn công mạng",
+    "grammar": [
+      "Chương 12 | Bị động với động từ khuyết thiếu (should be trained, need to be installed)",
+      "Chương 18 | Mệnh đề trạng ngữ (since, when, as soon as, if)",
+      "Chương 16 | Mệnh đề quan hệ không xác định (…, which often fix security bugs, …)"
+    ],
     "text": "Many small business owners believe that hackers are only interested in large companies. In reality, small firms are attacked more often, precisely because they tend to have weaker cyber security. A single data breach can lead to stolen customer information, lost revenue and a damaged reputation.\n\nFortunately, most attacks can be prevented with simple measures. Staff should be trained to recognise suspicious emails, since many attacks begin when someone clicks on a fake link. Passwords must be long and unique, and two-factor authentication should be turned on for every important account. Software updates, which often fix security bugs, need to be installed as soon as they are released.\n\nFinally, businesses should back up their data regularly. If files are locked by ransomware, a recent backup allows the company to restore its systems without paying the criminals.",
     "trans": {
       "vi": "Nhiều chủ doanh nghiệp nhỏ tin rằng tin tặc chỉ quan tâm đến các công ty lớn. Thực tế, doanh nghiệp nhỏ bị tấn công thường xuyên hơn, chính vì họ thường có an ninh mạng yếu hơn. Chỉ một vụ rò rỉ dữ liệu cũng có thể dẫn đến mất thông tin khách hàng, mất doanh thu và tổn hại uy tín.\n\nMay mắn là phần lớn các cuộc tấn công có thể ngăn chặn bằng biện pháp đơn giản. Nhân viên nên được đào tạo để nhận biết email đáng ngờ, vì nhiều vụ tấn công bắt đầu khi ai đó bấm vào đường link giả. Mật khẩu phải dài và không trùng lặp, và nên bật xác thực hai lớp cho mọi tài khoản quan trọng. Các bản cập nhật phần mềm — thường vá lỗi bảo mật — cần được cài ngay khi phát hành.\n\nCuối cùng, doanh nghiệp nên sao lưu dữ liệu thường xuyên. Nếu tệp bị mã độc tống tiền khóa, bản sao lưu gần nhất giúp công ty khôi phục hệ thống mà không phải trả tiền cho bọn tội phạm.",
       "ja": "多くの中小企業の経営者は、ハッカーが狙うのは大企業だけだと思っています。実際には、中小企業のほうが攻撃されることが多いのです。まさにサイバーセキュリティが弱い傾向があるからです。一度のデータ漏洩で、顧客情報の盗難、売上の損失、評判の低下につながることがあります。\n\n幸い、ほとんどの攻撃は簡単な対策で防げます。多くの攻撃は誰かが偽のリンクをクリックしたときに始まるので、社員は怪しいメールを見分けられるよう訓練を受けるべきです。パスワードは長く、使い回さないものにし、重要なアカウントにはすべて二要素認証を設定すべきです。セキュリティ上のバグを修正することが多いソフトウェアの更新は、公開されたらすぐにインストールする必要があります。\n\n最後に、企業は定期的にデータをバックアップすべきです。ランサムウェアにファイルをロックされても、最近のバックアップがあれば、犯罪者にお金を払わずにシステムを復旧できます。"
     },
     "questions": [
-      { "q": "Why are small firms attacked more often?", "options": ["They have more money", "They tend to have weaker cyber security", "They use more email", "Hackers dislike large companies"], "answer": 1, "explain": "\"precisely because they tend to have weaker cyber security\"." },
-      { "q": "How do many attacks begin?", "options": ["When software is updated", "When someone clicks on a fake link", "When passwords are long", "When data is backed up"], "answer": 1, "explain": "\"many attacks begin when someone clicks on a fake link\"." },
-      { "q": "Why should businesses back up their data?", "options": ["To make files larger", "To restore systems without paying criminals", "To share data with hackers", "To avoid software updates"], "answer": 1, "explain": "\"a recent backup allows the company to restore its systems without paying the criminals\"." }
+      {
+        "q": "Why are small firms attacked more often?",
+        "options": [
+          "They have more money",
+          "They tend to have weaker cyber security",
+          "They use more email",
+          "Hackers dislike large companies"
+        ],
+        "answer": 1,
+        "explain": "\"precisely because they tend to have weaker cyber security\"."
+      },
+      {
+        "q": "How do many attacks begin?",
+        "options": [
+          "When software is updated",
+          "When someone clicks on a fake link",
+          "When passwords are long",
+          "When data is backed up"
+        ],
+        "answer": 1,
+        "explain": "\"many attacks begin when someone clicks on a fake link\"."
+      },
+      {
+        "q": "Why should businesses back up their data?",
+        "options": [
+          "To make files larger",
+          "To restore systems without paying criminals",
+          "To share data with hackers",
+          "To avoid software updates"
+        ],
+        "answer": 1,
+        "explain": "\"a recent backup allows the company to restore its systems without paying the criminals\"."
+      }
     ],
-    "keywords": ["hacker", "attack", "cyber security", "data breach", "revenue", "reputation", "prevent", "suspicious", "two-factor authentication", "software update", "back up", "restore"]
+    "keywords": [
+      "hacker",
+      "attack",
+      "cyber security",
+      "data breach",
+      "revenue",
+      "reputation",
+      "prevent",
+      "suspicious",
+      "two-factor authentication",
+      "software update",
+      "back up",
+      "restore"
+    ]
   },
   {
-    "id": "en-22", "lang": "en", "level": "IELTS", "topic": "Health & Government", "domain": "law",
-    "title": "Should Governments Tax Sugary Drinks?", "titleVi": "Có nên đánh thuế đồ uống có đường?",
-    "grammar": ["Chương 23 | Danh từ hóa (rising rates of obesity, the average sugar content)", "Chương 26 | Hedging trong IELTS Writing (arguably, is unlikely to)", "Chương 13 | discourage sb from V-ing; encourage sb to V", "Chương 12 | Bị động (manufacturers are encouraged, is found in)"],
+    "id": "en-22",
+    "lang": "en",
+    "level": "IELTS",
+    "topic": "Health & Government",
+    "domain": "law",
+    "title": "Should Governments Tax Sugary Drinks?",
+    "titleVi": "Có nên đánh thuế đồ uống có đường?",
+    "grammar": [
+      "Chương 23 | Danh từ hóa (rising rates of obesity, the average sugar content)",
+      "Chương 26 | Hedging trong IELTS Writing (arguably, is unlikely to)",
+      "Chương 13 | discourage sb from V-ing; encourage sb to V",
+      "Chương 12 | Bị động (manufacturers are encouraged, is found in)"
+    ],
     "text": "Rising rates of obesity and diabetes have led many governments to introduce taxes on sugary drinks. Mexico, the United Kingdom and more than forty other countries now charge extra for soft drinks that contain large amounts of sugar.\n\nSupporters argue that such taxes work in two ways. Higher prices discourage consumers from buying unhealthy drinks, and manufacturers are encouraged to reduce the sugar in their products. In the UK, for instance, the average sugar content of soft drinks fell by almost thirty percent after the tax was announced. The revenue can also be spent on public health programmes.\n\nCritics, however, claim that the tax is unfair because it hits low-income families hardest, as they spend a larger share of their income on food and drink. Others point out that sugar is also found in sweets, cakes and sauces, so taxing drinks alone is unlikely to solve the problem. Arguably, a tax is most effective when it forms part of a broader strategy that includes education and clearer food labelling.",
     "trans": {
       "vi": "Tỉ lệ béo phì và tiểu đường gia tăng đã khiến nhiều chính phủ đánh thuế đồ uống có đường. Mexico, Anh và hơn bốn mươi quốc gia khác hiện thu thêm phí với nước ngọt chứa nhiều đường.\n\nNgười ủng hộ cho rằng loại thuế này tác động theo hai cách. Giá cao hơn khiến người tiêu dùng ngại mua đồ uống không lành mạnh, và nhà sản xuất được khuyến khích giảm đường trong sản phẩm. Ví dụ ở Anh, hàm lượng đường trung bình trong nước ngọt giảm gần 30% sau khi thuế được công bố. Tiền thu được còn có thể chi cho các chương trình y tế công cộng.\n\nTuy nhiên, người phản đối cho rằng thuế này bất công vì ảnh hưởng nặng nhất đến gia đình thu nhập thấp, do họ chi phần lớn hơn thu nhập cho đồ ăn thức uống. Người khác chỉ ra rằng đường còn có trong kẹo, bánh và nước sốt, nên chỉ đánh thuế đồ uống khó giải quyết được vấn đề. Có thể nói, thuế hiệu quả nhất khi là một phần của chiến lược rộng hơn, gồm cả giáo dục và nhãn thực phẩm rõ ràng hơn.",
       "ja": "肥満や糖尿病の増加を受けて、多くの政府が砂糖入り飲料に課税するようになりました。メキシコやイギリスなど40か国以上が、砂糖を多く含む清涼飲料水に追加の税金をかけています。\n\n賛成派は、この税には二つの効果があると主張します。価格が上がれば消費者は不健康な飲み物を買わなくなり、メーカーは製品の砂糖を減らすよう促されます。たとえばイギリスでは、課税が発表された後、清涼飲料水の平均糖分が約30％減りました。税収は公衆衛生の取り組みに使うこともできます。\n\nしかし批判する人々は、低所得の家庭ほど収入に占める食費の割合が大きいため、この税は彼らに最も重くのしかかり不公平だと主張します。また、砂糖はお菓子やケーキ、ソースにも含まれているので、飲み物だけに課税しても問題は解決しにくいと指摘する人もいます。おそらく、税は教育やわかりやすい食品表示を含むより広い戦略の一部であるときに、最も効果を発揮するでしょう。"
     },
     "questions": [
-      { "q": "What has led governments to tax sugary drinks?", "options": ["Falling sales", "Rising rates of obesity and diabetes", "Pressure from manufacturers", "A shortage of sugar"], "answer": 1, "explain": "\"Rising rates of obesity and diabetes have led many governments to introduce taxes\"." },
-      { "q": "What happened in the UK after the tax was announced?", "options": ["Drink prices fell", "The average sugar content fell by almost 30%", "Sales doubled", "The tax was cancelled"], "answer": 1, "explain": "\"the average sugar content of soft drinks fell by almost thirty percent\"." },
-      { "q": "Why do critics say the tax is unfair?", "options": ["It is too small", "It hits low-income families hardest", "It only affects rich people", "It is not collected"], "answer": 1, "explain": "\"it hits low-income families hardest, as they spend a larger share of their income on food and drink\"." },
-      { "q": "What is the writer's view?", "options": ["Taxes should be abolished", "Taxes alone fully solve the problem", "A tax works best as part of a broader strategy", "Only sweets should be taxed"], "answer": 2, "explain": "\"Arguably, a tax is most effective when it forms part of a broader strategy\" — arguably = có thể cho rằng (hedging)." }
+      {
+        "q": "What has led governments to tax sugary drinks?",
+        "options": [
+          "Falling sales",
+          "Rising rates of obesity and diabetes",
+          "Pressure from manufacturers",
+          "A shortage of sugar"
+        ],
+        "answer": 1,
+        "explain": "\"Rising rates of obesity and diabetes have led many governments to introduce taxes\"."
+      },
+      {
+        "q": "What happened in the UK after the tax was announced?",
+        "options": [
+          "Drink prices fell",
+          "The average sugar content fell by almost 30%",
+          "Sales doubled",
+          "The tax was cancelled"
+        ],
+        "answer": 1,
+        "explain": "\"the average sugar content of soft drinks fell by almost thirty percent\"."
+      },
+      {
+        "q": "Why do critics say the tax is unfair?",
+        "options": [
+          "It is too small",
+          "It hits low-income families hardest",
+          "It only affects rich people",
+          "It is not collected"
+        ],
+        "answer": 1,
+        "explain": "\"it hits low-income families hardest, as they spend a larger share of their income on food and drink\"."
+      },
+      {
+        "q": "What is the writer's view?",
+        "options": [
+          "Taxes should be abolished",
+          "Taxes alone fully solve the problem",
+          "A tax works best as part of a broader strategy",
+          "Only sweets should be taxed"
+        ],
+        "answer": 2,
+        "explain": "\"Arguably, a tax is most effective when it forms part of a broader strategy\" — arguably = có thể cho rằng (hedging)."
+      }
     ],
-    "keywords": ["obesity", "introduce", "contain", "discourage", "consumer", "manufacturer", "encourage", "revenue", "public health", "low-income", "point out", "unlikely", "arguably", "strategy"]
+    "keywords": [
+      "obesity",
+      "introduce",
+      "contain",
+      "discourage",
+      "consumer",
+      "manufacturer",
+      "encourage",
+      "revenue",
+      "public health",
+      "low-income",
+      "point out",
+      "unlikely",
+      "arguably",
+      "strategy"
+    ]
   },
   {
-    "id": "en-23", "lang": "en", "level": "IELTS", "topic": "Environment", "domain": "env",
-    "title": "Urban Farming", "titleVi": "Nông nghiệp đô thị",
-    "grammar": ["Chương 22 | Câu chẻ It is … that … (It is the cost that remains…)", "Chương 20 | Rút gọn mệnh đề (Having learned…, Food grown close to…)", "Chương 21 | Trạng từ phủ định / nhấn mạnh (hardly, rather)"],
+    "id": "en-23",
+    "lang": "en",
+    "level": "IELTS",
+    "topic": "Environment",
+    "domain": "env",
+    "title": "Urban Farming",
+    "titleVi": "Nông nghiệp đô thị",
+    "grammar": [
+      "Chương 22 | Câu chẻ It is … that … (It is the cost that remains…)",
+      "Chương 20 | Rút gọn mệnh đề (Having learned…, Food grown close to…)",
+      "Chương 21 | Trạng từ phủ định / nhấn mạnh (hardly, rather)"
+    ],
     "text": "Growing food in cities is hardly a new idea, but urban farming has expanded rapidly over the past decade. Rooftop gardens, vertical farms inside empty warehouses and community plots between apartment blocks now supply fresh vegetables to residents of cities from Singapore to Hanoi.\n\nProponents highlight several advantages. Food grown close to consumers travels shorter distances, reducing transport emissions and keeping produce fresher. Green roofs help to cool buildings during heatwaves, and community gardens give neighbours a reason to meet. Having learned to grow their own food, many residents also report eating more vegetables.\n\nIt is the cost, however, that remains the greatest obstacle. Vertical farms consume large amounts of electricity for lighting and climate control, and land in city centres is expensive. Consequently, urban farms are unlikely to replace traditional agriculture; rather, they are best seen as a complement to it, particularly for fresh, perishable crops such as herbs and leafy greens.",
     "trans": {
       "vi": "Trồng thực phẩm trong thành phố hầu như không phải ý tưởng mới, nhưng nông nghiệp đô thị đã phát triển nhanh trong thập kỷ qua. Vườn trên sân thượng, trang trại thẳng đứng trong các nhà kho bỏ trống và mảnh vườn cộng đồng giữa các khu chung cư hiện cung cấp rau tươi cho cư dân nhiều thành phố, từ Singapore đến Hà Nội.\n\nNgười ủng hộ nêu bật một số ưu điểm. Thực phẩm trồng gần người tiêu dùng được vận chuyển quãng đường ngắn hơn, giảm khí thải giao thông và giữ nông sản tươi hơn. Mái nhà xanh giúp làm mát tòa nhà trong đợt nắng nóng, còn vườn cộng đồng cho hàng xóm lý do để gặp nhau. Sau khi học cách tự trồng rau, nhiều cư dân cũng cho biết họ ăn nhiều rau hơn.\n\nTuy nhiên, chính chi phí mới là trở ngại lớn nhất. Trang trại thẳng đứng tiêu thụ nhiều điện cho chiếu sáng và điều hòa khí hậu, còn đất ở trung tâm thành phố thì đắt. Do đó, trang trại đô thị khó thay thế nông nghiệp truyền thống; đúng hơn, nên xem chúng là phần bổ sung, đặc biệt cho những loại cây dễ hỏng như rau thơm và rau lá.",
       "ja": "都市で食べ物を育てることは決して新しい考えではありませんが、都市農業はこの10年で急速に広がりました。屋上菜園、空き倉庫の中の垂直農場、マンションの間の共同菜園が、今ではシンガポールからハノイまで、さまざまな都市の住民に新鮮な野菜を届けています。\n\n推進派はいくつかの利点を強調します。消費者の近くで育てた食べ物は運ぶ距離が短く、輸送による排出を減らし、農産物を新鮮に保ちます。屋上緑化は熱波のときに建物を冷やし、共同菜園は近所の人が集まるきっかけになります。自分で食べ物を育てることを覚えて、野菜を多く食べるようになったという住民も多いです。\n\nしかし、最大の障害として残っているのはコストです。垂直農場は照明や温度管理に大量の電力を使い、都心の土地は高価です。そのため、都市農業が従来の農業に取って代わる可能性は低く、むしろ補完するものと考えるのがよいでしょう。特に、ハーブや葉物野菜のように傷みやすい作物にとってそうです。"
     },
     "questions": [
-      { "q": "Which is NOT mentioned as a form of urban farming?", "options": ["Rooftop gardens", "Vertical farms in warehouses", "Community plots", "Rice paddies in the countryside"], "answer": 3, "explain": "Ruộng lúa ở nông thôn không phải nông nghiệp đô thị và không được nhắc đến." },
-      { "q": "Why does food grown close to consumers stay fresher?", "options": ["It uses more electricity", "It travels shorter distances", "It is grown on rooftops only", "It is more expensive"], "answer": 1, "explain": "\"travels shorter distances, reducing transport emissions and keeping produce fresher\"." },
-      { "q": "What is the greatest obstacle?", "options": ["Lack of interest", "The cost", "Bad weather", "Too many neighbours"], "answer": 1, "explain": "\"It is the cost, however, that remains the greatest obstacle\" — câu chẻ nhấn mạnh 'the cost'." },
-      { "q": "What is the writer's conclusion?", "options": ["Urban farms will replace traditional agriculture", "Urban farms should be closed", "Urban farms are a complement to traditional agriculture", "Only herbs should be grown"], "answer": 2, "explain": "\"they are best seen as a complement to it\"." }
+      {
+        "q": "Which is NOT mentioned as a form of urban farming?",
+        "options": [
+          "Rooftop gardens",
+          "Vertical farms in warehouses",
+          "Community plots",
+          "Rice paddies in the countryside"
+        ],
+        "answer": 3,
+        "explain": "Ruộng lúa ở nông thôn không phải nông nghiệp đô thị và không được nhắc đến."
+      },
+      {
+        "q": "Why does food grown close to consumers stay fresher?",
+        "options": [
+          "It uses more electricity",
+          "It travels shorter distances",
+          "It is grown on rooftops only",
+          "It is more expensive"
+        ],
+        "answer": 1,
+        "explain": "\"travels shorter distances, reducing transport emissions and keeping produce fresher\"."
+      },
+      {
+        "q": "What is the greatest obstacle?",
+        "options": [
+          "Lack of interest",
+          "The cost",
+          "Bad weather",
+          "Too many neighbours"
+        ],
+        "answer": 1,
+        "explain": "\"It is the cost, however, that remains the greatest obstacle\" — câu chẻ nhấn mạnh 'the cost'."
+      },
+      {
+        "q": "What is the writer's conclusion?",
+        "options": [
+          "Urban farms will replace traditional agriculture",
+          "Urban farms should be closed",
+          "Urban farms are a complement to traditional agriculture",
+          "Only herbs should be grown"
+        ],
+        "answer": 2,
+        "explain": "\"they are best seen as a complement to it\"."
+      }
     ],
-    "keywords": ["expand", "rapidly", "decade", "vertical", "supply", "resident", "highlight", "emissions", "produce", "obstacle", "consume", "consequently", "complement", "perishable"]
+    "keywords": [
+      "expand",
+      "rapidly",
+      "decade",
+      "vertical",
+      "supply",
+      "resident",
+      "highlight",
+      "emissions",
+      "produce",
+      "obstacle",
+      "consume",
+      "consequently",
+      "complement",
+      "perishable"
+    ]
   },
   {
-    "id": "en-24", "lang": "en", "level": "IELTS", "topic": "Task 1", "domain": "research",
-    "title": "Describing a Chart: Daily Internet Use by Age", "titleVi": "Mô tả biểu đồ: Dùng Internet hằng ngày theo độ tuổi",
-    "grammar": ["Chương 26 | Ngôn ngữ mô tả biểu đồ IELTS Task 1 (rise, increase, account for, by far)", "Chương 8 | Quá khứ hoàn thành (By 2025, the figure had risen)", "Chương 5 | So sánh: more than tripled, the highest, the lowest"],
+    "id": "en-24",
+    "lang": "en",
+    "level": "IELTS",
+    "topic": "Task 1",
+    "domain": "research",
+    "title": "Describing a Chart: Daily Internet Use by Age",
+    "titleVi": "Mô tả biểu đồ: Dùng Internet hằng ngày theo độ tuổi",
+    "grammar": [
+      "Chương 26 | Ngôn ngữ mô tả biểu đồ IELTS Task 1 (rise, increase, account for, by far)",
+      "Chương 8 | Quá khứ hoàn thành (By 2025, the figure had risen)",
+      "Chương 5 | So sánh: more than tripled, the highest, the lowest"
+    ],
     "text": "The bar chart compares the percentage of people in four age groups who used the internet every day in Vietnam in 2015 and 2025.\n\nOverall, daily internet use increased in every age group over the ten-year period, and the gap between younger and older users narrowed considerably.\n\nIn 2015, the 18 to 29 age group had by far the highest rate, at 72%, followed by people aged 30 to 44, at 55%. Only 21% of those aged 45 to 59 and a mere 6% of people over 60 went online daily. By 2025, the figure for young adults had risen to 96%, while the rate for the 30 to 44 group almost reached the same level, at 91%.\n\nThe most dramatic change was seen among older users. The proportion of people aged 45 to 59 using the internet daily more than tripled to 68%, and the figure for those over 60 rose sevenfold to 42%. Nevertheless, the oldest group still had the lowest rate in 2025.",
     "trans": {
       "vi": "Biểu đồ cột so sánh tỉ lệ người dùng Internet hằng ngày ở bốn nhóm tuổi tại Việt Nam năm 2015 và 2025.\n\nNhìn chung, việc dùng Internet hằng ngày tăng ở mọi nhóm tuổi trong giai đoạn mười năm, và khoảng cách giữa người dùng trẻ và lớn tuổi thu hẹp đáng kể.\n\nNăm 2015, nhóm 18–29 tuổi có tỉ lệ cao nhất với khoảng cách lớn, ở mức 72%, tiếp theo là nhóm 30–44 tuổi với 55%. Chỉ 21% người 45–59 tuổi và vỏn vẹn 6% người trên 60 tuổi lên mạng hằng ngày. Đến năm 2025, con số của nhóm thanh niên đã tăng lên 96%, trong khi tỉ lệ của nhóm 30–44 gần đạt mức tương đương, 91%.\n\nThay đổi mạnh nhất diễn ra ở nhóm người dùng lớn tuổi. Tỉ lệ người 45–59 tuổi dùng Internet hằng ngày tăng hơn gấp ba lên 68%, và con số của nhóm trên 60 tăng gấp bảy lên 42%. Tuy vậy, nhóm lớn tuổi nhất vẫn có tỉ lệ thấp nhất năm 2025.",
       "ja": "この棒グラフは、2015年と2025年のベトナムにおける、4つの年齢層の毎日インターネットを使う人の割合を比較したものです。\n\n全体として、10年間ですべての年齢層の毎日の利用が増え、若い利用者と高齢の利用者の差は大きく縮まりました。\n\n2015年には18〜29歳の層が72％と群を抜いて高く、30〜44歳の層が55％でそれに続きました。45〜59歳では21％、60歳以上ではわずか6％しか毎日ネットを使っていませんでした。2025年までに若年層の数字は96％に上昇し、30〜44歳の層も91％とほぼ同じ水準に達しました。\n\n最も劇的な変化が見られたのは高齢の利用者でした。毎日ネットを使う45〜59歳の割合は3倍以上の68％になり、60歳以上の数字は7倍の42％に上がりました。それでも、2025年に最も低い割合だったのは依然として最年長の層でした。"
     },
     "questions": [
-      { "q": "What does the chart compare?", "options": ["Internet prices in 2015 and 2025", "Daily internet use in four age groups in 2015 and 2025", "The number of phones sold", "Internet speed by age"], "answer": 1, "explain": "\"compares the percentage of people in four age groups who used the internet every day … in 2015 and 2025\"." },
-      { "q": "Which group had the highest rate in 2015?", "options": ["18 to 29", "30 to 44", "45 to 59", "Over 60"], "answer": 0, "explain": "\"the 18 to 29 age group had by far the highest rate, at 72%\"." },
-      { "q": "By how much did the rate for people over 60 increase?", "options": ["It doubled", "It tripled", "It rose sevenfold", "It stayed the same"], "answer": 2, "explain": "\"rose sevenfold to 42%\" (6% → 42%)." },
-      { "q": "Which phrase in the text introduces the overview?", "options": ["In 2015", "Overall", "Nevertheless", "By 2025"], "answer": 1, "explain": "\"Overall, …\" — câu tổng quan bắt buộc trong IELTS Task 1." }
+      {
+        "q": "What does the chart compare?",
+        "options": [
+          "Internet prices in 2015 and 2025",
+          "Daily internet use in four age groups in 2015 and 2025",
+          "The number of phones sold",
+          "Internet speed by age"
+        ],
+        "answer": 1,
+        "explain": "\"compares the percentage of people in four age groups who used the internet every day … in 2015 and 2025\"."
+      },
+      {
+        "q": "Which group had the highest rate in 2015?",
+        "options": [
+          "18 to 29",
+          "30 to 44",
+          "45 to 59",
+          "Over 60"
+        ],
+        "answer": 0,
+        "explain": "\"the 18 to 29 age group had by far the highest rate, at 72%\"."
+      },
+      {
+        "q": "By how much did the rate for people over 60 increase?",
+        "options": [
+          "It doubled",
+          "It tripled",
+          "It rose sevenfold",
+          "It stayed the same"
+        ],
+        "answer": 2,
+        "explain": "\"rose sevenfold to 42%\" (6% → 42%)."
+      },
+      {
+        "q": "Which phrase in the text introduces the overview?",
+        "options": [
+          "In 2015",
+          "Overall",
+          "Nevertheless",
+          "By 2025"
+        ],
+        "answer": 1,
+        "explain": "\"Overall, …\" — câu tổng quan bắt buộc trong IELTS Task 1."
+      }
     ],
-    "keywords": ["percentage", "compare", "overall", "increase", "gap", "narrow", "considerably", "by far", "followed by", "figure", "rise", "dramatic", "proportion", "nevertheless"]
+    "keywords": [
+      "percentage",
+      "compare",
+      "overall",
+      "increase",
+      "gap",
+      "narrow",
+      "considerably",
+      "by far",
+      "followed by",
+      "figure",
+      "rise",
+      "dramatic",
+      "proportion",
+      "nevertheless"
+    ]
   }
 ]

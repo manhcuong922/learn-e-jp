@@ -2334,3 +2334,38 @@ a.grammar-tag:hover {
 .reading-grammar {
   color: var(--blue);
 }
+
+/* ---------- Lọc bài đọc theo cấp & nhóm ---------- */
+.reading-filters {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 12px;
+  align-items: start;
+  margin: 12px 0 4px;
+}
+
+.rf-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--muted);
+  padding-top: 5px;
+}
+
+.group-readings {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+.group-readings:hover {
+  text-decoration: underline;
+}
+
+a.chip {
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .reading-filters {
+    grid-template-columns: 1fr;
+  }
+}

@@ -18,7 +18,7 @@ import {
 } from '../lib/reading';
 import { speak, stopSpeaking } from '../lib/speech';
 import { speakablePhrase } from '../lib/practice';
-import { DOMAINS } from '../lib/collections';
+import { groupTitle, readingGroups } from '../lib/collections';
 import { ENGLISH_LEVELS, LEVELS, type Card, type ItemType, type Pair, type Reading, type Vocab } from '../lib/types';
 import { ErrorBox, Loading, Modal, Segmented, SpeakButton, StatusButtons } from '../components/ui';
 import { CardDetail } from '../components/ItemViews';
@@ -29,7 +29,6 @@ type Dicts = { en: Map<string, DictEntry>; ja: Map<string, DictEntry> };
 const LEVEL_ORDER: Record<PracticeLang, string[]> = { en: [...ENGLISH_LEVELS, 'IELTS'], ja: [...LEVELS] };
 const DICT_TYPES: Record<PracticeLang, ItemType[]> = { en: ['english', 'ielts', 'phrase'], ja: ['vocab', 'phrase'] };
 const pct = (x: number) => Math.round(x * 100);
-const domainTitle = (id?: string) => DOMAINS.find((d) => d.id === id)?.title;
 
 function coverageClass(c: number) {
   return c >= COVERAGE_COMFORT ? 'cov-good' : c >= COVERAGE_GIST ? 'cov-ok' : 'cov-low';
@@ -92,12 +91,18 @@ function ReadingList({ readings, langs, dicts, isKnown }: { readings: Reading[];
   const { readings: results } = useProgress();
   const lang = (langs.includes(params.get('lang') as PracticeLang) ? params.get('lang') : langs[0]) as PracticeLang;
   const level = params.get('level') ?? '';
+  const group = params.get('group') ?? '';
   const order = LEVEL_ORDER[lang];
   const all = useMemo(
     () => readings.filter((r) => r.lang === lang).sort((a, b) => order.indexOf(a.level) - order.indexOf(b.level) || a.id.localeCompare(b.id)),
     [readings, lang, order],
   );
-  const list = all.filter((r) => !level || r.level === level);
+  const list = all.filter((r) => (!level || r.level === level) && (!group || readingGroups(r).includes(group)));
+  const groupCounts = useMemo(() => {
+    const m = new Map<string, number>();
+    for (const r of all) for (const g of readingGroups(r)) m.set(g, (m.get(g) ?? 0) + 1);
+    return [...m.entries()].sort((a, b) => b[1] - a[1]);
+  }, [all]);
   const analyses = useMemo(() => new Map(all.map((r) => [r.id, analyzeReading(r.text, r.lang, dicts, isKnown)])), [all, dicts, isKnown]);
   const vocabStats = useMemo(() => {
     const used = new Set<string>();
@@ -128,7 +133,7 @@ function ReadingList({ readings, langs, dicts, isKnown }: { readings: Reading[];
           <Segmented
             label="Ngôn ngữ"
             value={lang}
-            onChange={(v) => update({ lang: v, level: '' })}
+            onChange={(v) => update({ lang: v, level: '', group: '' })}
             options={langs.map((l) => ({ value: l, label: l === 'ja' ? 'Tiếng Nhật' : 'Tiếng Anh' }))}
           />
         )}
@@ -158,16 +163,39 @@ function ReadingList({ readings, langs, dicts, isKnown }: { readings: Reading[];
         </div>
       </section>
 
-      <div className="chips reading-filter">
-        <button className={!level ? 'chip active' : 'chip'} onClick={() => update({ level: '' })}>
-          Tất cả ({all.length})
-        </button>
-        {byLevel.map((x) => (
-          <button key={x.level} className={x.level === level ? 'chip active' : 'chip'} onClick={() => update({ level: x.level })}>
-            {x.level} ({x.count})
+      <div className="reading-filters">
+        <span className="rf-label">Cấp độ</span>
+        <div className="chips">
+          <button className={!level ? 'chip active' : 'chip'} onClick={() => update({ level: '' })}>
+            Tất cả ({all.length})
           </button>
-        ))}
+          {byLevel.map((x) => (
+            <button key={x.level} className={x.level === level ? 'chip active' : 'chip'} onClick={() => update({ level: x.level })}>
+              {x.level} ({x.count})
+            </button>
+          ))}
+        </div>
+        <span className="rf-label">Nhóm</span>
+        <div className="chips">
+          <button className={!group ? 'chip active' : 'chip'} onClick={() => update({ group: '' })}>
+            Tất cả nhóm
+          </button>
+          {groupCounts.map(([g, n]) => (
+            <button key={g} className={g === group ? 'chip active' : 'chip'} onClick={() => update({ group: g })}>
+              {groupTitle(g)} ({n})
+            </button>
+          ))}
+        </div>
       </div>
+      <p className="muted count">{list.length} bài</p>
+      {list.length === 0 && (
+        <div className="notice">
+          Chưa có bài cho bộ lọc này.{' '}
+          <button className="btn btn-ghost btn-sm" onClick={() => update({ level: '', group: '' })}>
+            Bỏ lọc
+          </button>
+        </div>
+      )}
 
       <div className="reading-grid">
         {list.map((r) => {
@@ -177,7 +205,11 @@ function ReadingList({ readings, langs, dicts, isKnown }: { readings: Reading[];
             <Link key={r.id} to={`/reading/${r.id}`} className="reading-card">
               <div className="row">
                 <span className="tag">{r.level}</span>
-                {r.domain && <span className="tag muted">{domainTitle(r.domain)}</span>}
+                {readingGroups(r).map((g) => (
+                  <span key={g} className="tag muted">
+                    {groupTitle(g)}
+                  </span>
+                ))}
                 <span className={`cov-badge ${coverageClass(a.coverage)}`}>{pct(a.coverage)}%</span>
               </div>
               <b className={r.lang === 'ja' ? 'jp' : ''}>
@@ -424,7 +456,11 @@ function ReadingDetail({ reading, dicts, isKnown }: { reading: Reading; dicts: D
       <div className="row">
         <span className="tag">{reading.level}</span>
         <span className="tag muted">{reading.topic}</span>
-        {reading.domain && <span className="tag muted">{domainTitle(reading.domain)}</span>}
+        {readingGroups(reading).map((g) => (
+          <Link key={g} to={`/reading?lang=${reading.lang}&group=${g}`} className="tag muted">
+            {groupTitle(g)}
+          </Link>
+        ))}
         <span className="tag muted">bổ sung</span>
         {best && (
           <span className="tag">

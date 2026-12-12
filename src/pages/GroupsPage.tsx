@@ -1,11 +1,12 @@
 import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { normalize, useAsync } from '../lib/data';
+import { loadReadings, normalize, useAsync } from '../lib/data';
 import { loadPairCards, usePair } from '../lib/pair';
 import { useProgress } from '../lib/progress';
-import { collectionsFor, findCollection, KIND_LABELS, type Collection, type CollectionKind } from '../lib/collections';
+import { collectionsFor, findCollection, KIND_LABELS, readingGroups, type Collection, type CollectionKind } from '../lib/collections';
+import { parseRuby } from '../lib/reading';
 import { summarize } from '../lib/plan';
-import type { Card } from '../lib/types';
+import type { Card, Reading } from '../lib/types';
 import { ErrorBox, Loading, Modal, ProgressBar, Romaji, StatusDot } from '../components/ui';
 import { CardDetail, cardSummary } from '../components/ItemViews';
 import { StatusFilter, useParamState } from '../components/filters';
@@ -24,13 +25,18 @@ export default function GroupsPage() {
   const { id } = useParams();
   const { pair } = usePair();
   const cards = useAsync(() => loadPairCards(pair), [pair]);
+  const readings = useAsync(loadReadings, []);
   if (cards.error) return <ErrorBox message={cards.error} />;
   if (!cards.data) return <Loading />;
   const collection = id ? findCollection(id) : undefined;
-  return collection ? <GroupDetail collection={collection} cards={cards.data} /> : <GroupList cards={cards.data} />;
+  const rs = readings.data ?? [];
+  return collection ? <GroupDetail collection={collection} cards={cards.data} readings={rs} /> : <GroupList cards={cards.data} readings={rs} />;
 }
 
-function GroupList({ cards }: { cards: Card[] }) {
+const readingsOf = (readings: Reading[], id: string) => readings.filter((r) => readingGroups(r).includes(id));
+const plainTitle = (t: string) => parseRuby(t).map((s) => s.base).join('');
+
+function GroupList({ cards, readings }: { cards: Card[]; readings: Reading[] }) {
   const { pair, info } = usePair();
   const { map } = useProgress();
   const cols = collectionsFor(pair);
@@ -64,6 +70,11 @@ function GroupList({ cards }: { cards: Card[] }) {
                       {c.source !== 'tài liệu' && <span className="tag muted">{c.source}</span>}
                     </div>
                     <div className="muted small">{c.desc}</div>
+                    {readingsOf(readings, c.id).length > 0 && (
+                      <Link to={`/reading?lang=${c.lang}&group=${c.id}`} className="small group-readings">
+                        📖 {readingsOf(readings, c.id).length} bài đọc thuộc nhóm
+                      </Link>
+                    )}
                     <ProgressBar learning={s.learned - s.mastered} mastered={s.mastered} total={s.total} />
                     <div className="group-foot small">
                       <span>
@@ -89,7 +100,7 @@ function GroupList({ cards }: { cards: Card[] }) {
   );
 }
 
-function GroupDetail({ collection, cards }: { collection: Collection; cards: Card[] }) {
+function GroupDetail({ collection, cards, readings }: { collection: Collection; cards: Card[]; readings: Reading[] }) {
   const { pair } = usePair();
   const { map } = useProgress();
   const [params, update] = useParamState();
@@ -138,6 +149,19 @@ function GroupDetail({ collection, cards }: { collection: Collection; cards: Car
           </span>
         </div>
       </div>
+      {readingsOf(readings, collection.id).length > 0 && (
+        <section className="panel">
+          <h2>📖 Bài đọc thuộc nhóm ({readingsOf(readings, collection.id).length})</h2>
+          <p className="muted small">Học từ trong nhóm rồi đọc các bài này để gặp lại chúng trong ngữ cảnh.</p>
+          <div className="chips">
+            {readingsOf(readings, collection.id).map((r) => (
+              <Link key={r.id} to={`/reading/${r.id}`} className={`chip ${r.lang === 'ja' ? 'jp' : ''}`}>
+                <b>{r.level}</b> · {plainTitle(r.title)}
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
       <div className="filters">
         <StatusFilter
           value={status}

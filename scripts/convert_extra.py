@@ -27,6 +27,8 @@ DOC = "tài liệu"
 EXTRA = "bổ sung"
 EN_PATTERNS = {"B.1": "+ V-ing", "B.2": "+ to V", "B.3": "+ O + to V", "B.4": "+ O + V1"}
 OPTIONS_PER_QUESTION = 4
+# Miền chuyên ngành (khớp DOMAINS trong src/lib/collections.ts)
+READING_DOMAINS = {"biz", "tech", "med", "env", "law", "edu", "travel", "culture", "research"}
 
 
 def phrase_id(group, phrase):
@@ -204,6 +206,11 @@ def validate_reading(r):
             errs.append(f"{rid} câu {i + 1}: thiếu giải thích")
     if r.get("lang") == "ja" and r.get("text", "").count("{") != r.get("text", "").count("}"):
         errs.append(f"{rid}: ngoặc furigana không khớp")
+    if r.get("domain") and r["domain"] not in READING_DOMAINS:
+        errs.append(f"{rid}: miền '{r['domain']}' không có trong danh sách")
+    for g in r.get("groups") or []:
+        if not g.startswith(f"{r.get('lang')}-"):
+            errs.append(f"{rid}: nhóm '{g}' khác ngôn ngữ của bài")
     tags = r.get("grammar") or []
     if not tags:
         errs.append(f"{rid}: thiếu nhãn ngữ pháp")

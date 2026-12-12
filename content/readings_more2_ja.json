@@ -1,0 +1,260 @@
+[
+  {
+    "id": "ja-23", "lang": "ja", "level": "N5", "topic": "Du lịch", "domain": "travel",
+    "title": "{京都|きょうと}{旅行|りょこう}", "titleVi": "Du lịch Kyoto",
+    "grammar": ["Chương 6 | Thể た: 行きました → 行った; ～たり～たりしました", "Chương 3 | ～ませんか (rủ rê)", "Chương 4 | Tính từ quá khứ: 楽しかった、きれいでした"],
+    "text": "{先月|せんげつ}、{友|とも}だちと{京都|きょうと}へ{行|い}きました。{東京|とうきょう}から{新幹線|しんかんせん}で{二時間|にじかん}ぐらいでした。\n\n{京都|きょうと}には{古|ふる}いお{寺|てら}や{神社|じんじゃ}がたくさんあります。{金閣寺|きんかくじ}はとてもきれいでした。{午後|ごご}は{着物|きもの}を{着|き}て、{町|まち}を{歩|ある}いたり、{写真|しゃしん}を{撮|と}ったりしました。{晩|ばん}ごはんは{湯豆腐|ゆどうふ}を{食|た}べました。{少|すこ}し{高|たか}かったですが、おいしかったです。\n\nとても{楽|たの}しい{旅行|りょこう}でした。{秋|あき}の{京都|きょうと}も{有名|ゆうめい}ですから、{今度|こんど}はいっしょに{紅葉|こうよう}を{見|み}に{行|い}きませんか。",
+    "trans": {
+      "vi": "Tháng trước tôi đi Kyoto với bạn. Từ Tokyo đi tàu Shinkansen mất khoảng hai tiếng.\n\nỞ Kyoto có rất nhiều chùa và đền cổ. Chùa Kinkakuji rất đẹp. Buổi chiều, chúng tôi mặc kimono, đi dạo phố và chụp ảnh. Bữa tối chúng tôi ăn đậu phụ luộc. Hơi đắt nhưng ngon.\n\nĐó là chuyến đi rất vui. Kyoto mùa thu cũng nổi tiếng, nên lần tới cùng đi ngắm lá đỏ nhé?",
+      "en": "Last month I went to Kyoto with a friend. It took about two hours from Tokyo by shinkansen.\n\nKyoto has many old temples and shrines. Kinkakuji was very beautiful. In the afternoon, we wore kimonos, walked around the town and took photos. For dinner we had boiled tofu. It was a little expensive, but delicious.\n\nIt was a really fun trip. Kyoto in autumn is famous too, so shall we go and see the autumn leaves together next time?"
+    },
+    "questions": [
+      { "q": "とうきょうから きょうとまで なんで いきましたか。", "options": ["バス", "しんかんせん", "ひこうき", "くるま"], "answer": 1, "explain": "「東京から新幹線で二時間ぐらいでした」." },
+      { "q": "ごごは なにを しましたか。", "options": ["およぎました", "きものを きて まちを あるきました", "かいものだけ しました", "ねました"], "answer": 1, "explain": "「着物を着て、町を歩いたり、写真を撮ったりしました」." },
+      { "q": "ゆどうふは どうでしたか。", "options": ["やすくて おいしかった", "すこし たかかったが おいしかった", "まずかった", "たべなかった"], "answer": 1, "explain": "「少し高かったですが、おいしかったです」." }
+    ],
+    "keywords": ["旅行", "新幹線", "古い", "お寺", "神社", "着物", "歩く", "写真", "撮る", "高い", "楽しい", "有名", "紅葉"]
+  },
+  {
+    "id": "ja-24", "lang": "ja", "level": "N5", "topic": "Trường học", "domain": "edu",
+    "title": "わたしの{学校|がっこう}", "titleVi": "Trường của tôi",
+    "grammar": ["Chương 2 | ～に～があります／います", "Chương 1 | Từ chỉ định こ・そ・あ・ど", "Chương 7 | Thời gian: ～の前に、～から"],
+    "text": "{私|わたし}の{学校|がっこう}は{駅|えき}の{近|ちか}くにあります。{大|おお}きい{学校|がっこう}です。{学生|がくせい}は{六百人|ろっぴゃくにん}ぐらいいます。\n\n{一階|いっかい}に{食堂|しょくどう}と{図書室|としょしつ}があります。{二階|にかい}と{三階|さんがい}は{教室|きょうしつ}です。{学校|がっこう}の{後|うし}ろに{広|ひろ}いグラウンドがあります。\n\n{授業|じゅぎょう}は{八時半|はちじはん}からです。{授業|じゅぎょう}の{前|まえ}に、{友|とも}だちと{図書室|としょしつ}で{本|ほん}を{読|よ}みます。{私|わたし}は{英語|えいご}の{授業|じゅぎょう}がいちばん{好|す}きです。{先生|せんせい}はアメリカ{人|じん}で、とてもおもしろいです。",
+    "trans": {
+      "vi": "Trường tôi ở gần ga. Đó là một trường lớn. Có khoảng sáu trăm học sinh.\n\nTầng một có nhà ăn và phòng đọc sách. Tầng hai và tầng ba là phòng học. Phía sau trường có một sân rộng.\n\nGiờ học bắt đầu từ tám giờ rưỡi. Trước giờ học, tôi đọc sách ở phòng đọc cùng bạn bè. Tôi thích giờ tiếng Anh nhất. Thầy giáo là người Mỹ và rất vui tính.",
+      "en": "My school is near the station. It is a big school with about six hundred students.\n\nOn the first floor there is a cafeteria and a library. The second and third floors are classrooms. Behind the school there is a large sports ground.\n\nLessons start at eight thirty. Before class, I read books in the library with my friends. I like English lessons best. The teacher is American and very funny."
+    },
+    "questions": [
+      { "q": "がっこうは どこに ありますか。", "options": ["えきの ちかく", "やまの うえ", "うみの そば", "こうえんの なか"], "answer": 0, "explain": "「私の学校は駅の近くにあります」." },
+      { "q": "いっかいに なにが ありますか。", "options": ["きょうしつ", "しょくどうと としょしつ", "グラウンド", "せんせいの へや"], "answer": 1, "explain": "「一階に食堂と図書室があります」." },
+      { "q": "じゅぎょうの まえに なにを しますか。", "options": ["あさごはんを たべる", "ともだちと ほんを よむ", "スポーツを する", "ねる"], "answer": 1, "explain": "「授業の前に、友だちと図書室で本を読みます」." }
+    ],
+    "keywords": ["学校", "駅", "近く", "学生", "食堂", "図書室", "教室", "後ろ", "広い", "授業", "前", "英語", "先生"]
+  },
+  {
+    "id": "ja-25", "lang": "ja", "level": "N5", "topic": "Sở thích", "domain": "culture",
+    "title": "わたしのしゅみ", "titleVi": "Sở thích của tôi",
+    "grammar": ["Chương 15 | Danh từ hóa: ～ことです、～のが好きです", "Chương 8 | ～ことができる", "Chương 5 | ～ています (thói quen)"],
+    "text": "{私|わたし}のしゅみは{料理|りょうり}をすることです。{毎週|まいしゅう}{土曜日|どようび}に、{新|あたら}しい{料理|りょうり}を{作|つく}っています。\n\n{日本|にほん}の{料理|りょうり}もベトナムの{料理|りょうり}も{作|つく}ることができます。いちばん{得意|とくい}なのは{春巻|はるま}きです。{友|とも}だちが{家|いえ}に{来|く}ると、いつも{春巻|はるま}きを{作|つく}ります。みんな「おいしい！」と{言|い}ってくれます。\n\nそれから、{音楽|おんがく}を{聞|き}くのも{好|す}きです。{料理|りょうり}をしながら、{好|す}きな{歌|うた}を{聞|き}きます。{将来|しょうらい}は{小|ちい}さいレストランを{開|ひら}きたいです。",
+    "trans": {
+      "vi": "Sở thích của tôi là nấu ăn. Thứ Bảy hằng tuần tôi đều nấu một món mới.\n\nTôi nấu được cả món Nhật lẫn món Việt. Món tôi giỏi nhất là chả giò. Khi bạn bè đến nhà, tôi luôn làm chả giò. Mọi người đều khen \"Ngon quá!\".\n\nNgoài ra, tôi cũng thích nghe nhạc. Vừa nấu ăn tôi vừa nghe những bài hát yêu thích. Sau này tôi muốn mở một nhà hàng nhỏ.",
+      "en": "My hobby is cooking. Every Saturday I make a new dish.\n\nI can cook both Japanese and Vietnamese food. What I'm best at is spring rolls. When friends come to my house, I always make spring rolls. Everyone says, 'Delicious!'\n\nI also like listening to music. I listen to my favourite songs while I cook. In the future, I want to open a small restaurant."
+    },
+    "questions": [
+      { "q": "わたしの しゅみは なんですか。", "options": ["おんがく", "りょうり", "スポーツ", "りょこう"], "answer": 1, "explain": "「私のしゅみは料理をすることです」." },
+      { "q": "いちばん とくいな りょうりは なんですか。", "options": ["すし", "ラーメン", "はるまき", "カレー"], "answer": 2, "explain": "「いちばん得意なのは春巻きです」." },
+      { "q": "しょうらい なにを したいですか。", "options": ["かしゅに なる", "レストランを ひらく", "にほんへ いく", "せんせいに なる"], "answer": 1, "explain": "「将来は小さいレストランを開きたいです」." }
+    ],
+    "keywords": ["しゅみ", "料理", "毎週", "新しい", "作る", "得意", "友だち", "音楽", "聞く", "歌", "将来", "開く"]
+  },
+  {
+    "id": "ja-26", "lang": "ja", "level": "N4", "topic": "Công nghệ", "domain": "tech",
+    "title": "スマホのない{一日|いちにち}", "titleVi": "Một ngày không có điện thoại",
+    "grammar": ["Chương 13 | ～てしまう (lỡ)", "Chương 9 | ～ても (dù)", "Chương 10 | ～ようだ／～みたい (có vẻ)", "Chương 8 | Thể khả năng phủ định (調べられない)"],
+    "text": "{先週|せんしゅう}の{日曜日|にちようび}、スマホを{家|いえ}に{忘|わす}れてしまいました。{駅|えき}で{気|き}がついても、もう{遅|おそ}かったので、そのまま{出|で}かけました。\n\n{最初|さいしょ}はとても{不便|ふべん}でした。{地図|ちず}が{見|み}られないし、{電車|でんしゃ}の{時間|じかん}も{調|しら}べられません。{友|とも}だちとの{待|ま}ち{合|あ}わせの{場所|ばしょ}もよくわからなくて、{人|ひと}に{道|みち}を{聞|き}きました。\n\nでも、{電車|でんしゃ}の{中|なか}では{窓|まど}の{外|そと}の{景色|けしき}をゆっくり{見|み}ることができました。{周|まわ}りの{人|ひと}はみんなスマホを{見|み}ていて、{少|すこ}し{不思議|ふしぎ}な{感|かん}じでした。{夜|よる}{家|いえ}に{帰|かえ}ると、メッセージが{三十件|さんじゅっけん}も{来|き}ていましたが、{特|とく}に{大切|たいせつ}な{連絡|れんらく}はなかったようです。ときどきスマホを{休|やす}むのもいいと{思|おも}いました。",
+    "trans": {
+      "vi": "Chủ nhật tuần trước, tôi lỡ để quên điện thoại ở nhà. Dù nhận ra ở ga nhưng đã muộn nên tôi cứ thế đi luôn.\n\nLúc đầu rất bất tiện. Không xem được bản đồ, cũng không tra được giờ tàu. Tôi không rõ chỗ hẹn với bạn nên phải hỏi đường người khác.\n\nNhưng trên tàu, tôi đã có thể thong thả ngắm cảnh ngoài cửa sổ. Mọi người xung quanh đều nhìn điện thoại, cảm giác hơi lạ. Tối về nhà, có tận ba mươi tin nhắn, nhưng có vẻ không có liên lạc nào đặc biệt quan trọng. Tôi nghĩ thỉnh thoảng nghỉ dùng điện thoại cũng tốt.",
+      "en": "Last Sunday I left my smartphone at home. Even though I noticed at the station, it was too late, so I went out anyway.\n\nAt first it was very inconvenient. I couldn't look at maps or check train times. I wasn't sure where to meet my friend, so I asked people for directions.\n\nBut on the train I could take my time looking at the scenery outside the window. Everyone around me was looking at their phones, which felt a bit strange. When I got home that night, there were as many as thirty messages, but it seems none of them were particularly important. I thought it's good to take a break from your phone sometimes."
+    },
+    "questions": [
+      { "q": "わたしは どうして スマホを もたずに でかけましたか。", "options": ["こわれていたから", "えきで きがついても もう おそかったから", "ともだちに かしたから", "つかいたくなかったから"], "answer": 1, "explain": "「駅で気がついても、もう遅かったので、そのまま出かけました」— ～ても: dù." },
+      { "q": "スマホが なくて こまった ことは なにか。", "options": ["おんがくが きけない", "ちずが みられない、でんしゃの じかんが しらべられない", "しゃしんが とれない", "おかねが はらえない"], "answer": 1, "explain": "「地図が見られないし、電車の時間も調べられません」." },
+      { "q": "さいごに わたしは どう おもいましたか。", "options": ["スマホは ぜったいに ひつよう", "ときどき スマホを やすむのも いい", "あたらしい スマホが ほしい", "メッセージが おおすぎる"], "answer": 1, "explain": "「ときどきスマホを休むのもいいと思いました」." }
+    ],
+    "keywords": ["忘れる", "気がつく", "遅い", "最初", "不便", "地図", "調べる", "待ち合わせ", "場所", "景色", "周り", "不思議", "連絡", "休む"]
+  },
+  {
+    "id": "ja-27", "lang": "ja", "level": "N4", "topic": "Công việc", "domain": "biz",
+    "title": "{初|はじ}めてのアルバイト", "titleVi": "Lần đầu đi làm thêm",
+    "grammar": ["Chương 11 | Bị động: 店長に注意された、ほめられた", "Chương 14 | ～ようにする", "Chương 7 | ～とき", "Chương 6 | ～なければならない"],
+    "text": "{去年|きょねん}の{春|はる}から、コンビニでアルバイトをしています。{初|はじ}めての{日|ひ}はとても{緊張|きんちょう}しました。レジの{使|つか}い{方|かた}がわからなくて、お{客|きゃく}さんを{長|なが}く{待|ま}たせてしまいました。\n\n{店長|てんちょう}には「お{客|きゃく}さんが{来|き}たときは、{大|おお}きい{声|こえ}で『いらっしゃいませ』と{言|い}わなければなりません」と{注意|ちゅうい}されました。それからは、{毎日|まいにち}{笑顔|えがお}で{大|おお}きい{声|こえ}を{出|だ}すようにしています。\n\n{三か月|さんかげつ}たったころ、{店長|てんちょう}に「{仕事|しごと}が{早|はや}くなったね」とほめられました。とてもうれしかったです。アルバイトのおかげで、{日本語|にほんご}の{敬語|けいご}も{少|すこ}しずつ{上手|じょうず}になりました。",
+    "trans": {
+      "vi": "Từ mùa xuân năm ngoái, tôi làm thêm ở cửa hàng tiện lợi. Ngày đầu tiên tôi rất căng thẳng. Không biết dùng máy tính tiền nên tôi lỡ để khách chờ lâu.\n\nQuản lý nhắc nhở tôi: \"Khi khách đến, phải nói to 'Irasshaimase'.\" Từ đó, ngày nào tôi cũng cố gắng tươi cười và nói to.\n\nKhoảng ba tháng sau, quản lý khen tôi: \"Làm việc nhanh hơn rồi đấy.\" Tôi rất vui. Nhờ làm thêm mà kính ngữ tiếng Nhật của tôi cũng giỏi dần lên.",
+      "en": "Since last spring I have been working part-time at a convenience store. On my first day I was very nervous. I didn't know how to use the till, and I ended up making customers wait a long time.\n\nThe manager warned me: 'When a customer comes in, you must say \"Irasshaimase\" in a loud voice.' Since then, I've been trying to smile and speak loudly every day.\n\nAfter about three months, the manager praised me: 'You've got faster at your work.' I was very happy. Thanks to the job, my Japanese keigo has gradually improved too."
+    },
+    "questions": [
+      { "q": "はじめての ひ、どうして おきゃくさんを ながく またせて しまったのですか。", "options": ["レジの つかいかたが わからなかったから", "みせが こんでいたから", "ちこくしたから", "てんちょうが いなかったから"], "answer": 0, "explain": "「レジの使い方がわからなくて、お客さんを長く待たせてしまいました」." },
+      { "q": "てんちょうに なんと ちゅういされましたか。", "options": ["もっと はやく くるように", "おおきい こえで いらっしゃいませと いうように", "けいごを つかわないように", "スマホを みないように"], "answer": 1, "explain": "「大きい声で『いらっしゃいませ』と言わなければなりません」と注意された — bị động 注意された." },
+      { "q": "さんかげつ たった ころ、どう なりましたか。", "options": ["しかられた", "ほめられた", "アルバイトを やめた", "みせが かわった"], "answer": 1, "explain": "「店長に『仕事が早くなったね』とほめられました」." }
+    ],
+    "keywords": ["初めて", "緊張", "客", "待たせる", "店長", "声", "注意", "笑顔", "仕事", "ほめる", "敬語", "上手"]
+  },
+  {
+    "id": "ja-28", "lang": "ja", "level": "N4", "topic": "Môi trường", "domain": "env",
+    "title": "ごみの{分別|ぶんべつ}", "titleVi": "Phân loại rác",
+    "grammar": ["Chương 9 | Điều kiện ～ば／～と", "Chương 13 | Tự động từ – tha động từ (集める・集まる)", "Chương 11 | Bị động: 決められている、集められる", "Chương 6 | ～ないで"],
+    "text": "{日本|にほん}に{来|き}て{驚|おどろ}いたことの{一|ひと}つは、ごみの{分別|ぶんべつ}が{細|こま}かいことです。{私|わたし}の{町|まち}では、ごみは「{燃|も}えるごみ」「{燃|も}えないごみ」「プラスチック」「びん・かん」「ペットボトル」などに{分|わ}けなければなりません。\n\nごみを{出|だ}す{曜日|ようび}も{決|き}められています。たとえば、{燃|も}えるごみは{月曜日|げつようび}と{木曜日|もくようび}の{朝|あさ}{八時|はちじ}までに{出|だ}せば、{集|あつ}めてもらえます。{間違|まちが}った{日|ひ}に{出|だ}すと、ごみが{集|あつ}められないで{残|のこ}ってしまいます。\n\n{最初|さいしょ}は{大変|たいへん}でしたが、{今|いま}はもう{慣|な}れました。きちんと{分|わ}ければ、{資源|しげん}がリサイクルされて{環境|かんきょう}にもいいです。ベトナムでも、もっと{分別|ぶんべつ}が{広|ひろ}まればいいと{思|おも}います。",
+    "trans": {
+      "vi": "Một trong những điều khiến tôi ngạc nhiên khi đến Nhật là việc phân loại rác rất chi tiết. Ở thị trấn của tôi, rác phải chia thành \"rác cháy được\", \"rác không cháy được\", \"nhựa\", \"chai lọ – lon\", \"chai PET\"…\n\nNgày đổ rác cũng được quy định. Ví dụ, rác cháy được nếu bỏ ra trước tám giờ sáng thứ Hai và thứ Năm thì sẽ được thu gom. Nếu bỏ ra sai ngày, rác sẽ không được thu mà nằm lại đó.\n\nLúc đầu rất vất vả, nhưng giờ tôi đã quen. Nếu phân loại đúng, tài nguyên được tái chế và cũng tốt cho môi trường. Tôi nghĩ giá mà ở Việt Nam việc phân loại cũng phổ biến hơn.",
+      "en": "One of the things that surprised me when I came to Japan was how detailed rubbish sorting is. In my town, rubbish must be divided into 'burnable', 'non-burnable', 'plastic', 'bottles and cans', 'PET bottles' and so on.\n\nThe collection days are also fixed. For example, if you put out burnable rubbish by 8 a.m. on Monday or Thursday, it will be collected. If you put it out on the wrong day, it won't be collected and will be left behind.\n\nIt was hard at first, but now I'm used to it. If you sort properly, resources are recycled, which is good for the environment too. I wish sorting would become more widespread in Vietnam as well."
+    },
+    "questions": [
+      { "q": "わたしが にほんに きて おどろいた ことは なにか。", "options": ["ごみが すくない", "ごみの ぶんべつが こまかい", "ごみばこが ない", "ごみを もやさない"], "answer": 1, "explain": "「驚いたことの一つは、ごみの分別が細かいことです」." },
+      { "q": "まちがった ひに ごみを だすと どう なるか。", "options": ["ばっきんを はらう", "あつめられないで のこる", "すぐ あつめてもらえる", "けいさつが くる"], "answer": 1, "explain": "「間違った日に出すと、ごみが集められないで残ってしまいます」." },
+      { "q": "わたしは ベトナムに ついて どう おもっているか。", "options": ["ぶんべつは いらない", "もっと ぶんべつが ひろまれば いい", "にほんより すすんでいる", "ごみが すくない"], "answer": 1, "explain": "「もっと分別が広まればいいと思います」— ～ばいい: giá mà." }
+    ],
+    "keywords": ["驚く", "分別", "細かい", "燃える", "分ける", "曜日", "決める", "集める", "間違う", "残る", "慣れる", "資源", "環境", "広まる"]
+  },
+  {
+    "id": "ja-29", "lang": "ja", "level": "N4", "topic": "Thành ngữ", "groups": ["ja-idiom"],
+    "title": "「{気|き}」のつく{言葉|ことば}", "titleVi": "Những từ có chữ 気",
+    "grammar": ["Chương 22 | Trích dẫn: ～という意味です、～と言います", "Chương 10 | ～気がする (cảm giác)", "Chương 12 | ～てくれる"],
+    "text": "{日本語|にほんご}には「{気|き}」を{使|つか}った{表現|ひょうげん}がたくさんあります。{今日|きょう}はよく{使|つか}うものを{紹介|しょうかい}します。\n\nまず「{気|き}をつける」です。{出|で}かける{人|ひと}に「{気|き}をつけて」と{言|い}うと、「{事故|じこ}などがないように{注意|ちゅうい}して」という{意味|いみ}になります。{次|つぎ}に「{気|き}に{入|い}る」は「{好|す}きになる」という{意味|いみ}です。{例|たと}えば「この{服|ふく}が{気|き}に{入|い}りました」と{言|い}います。\n\n「{気|き}になる」は、{何|なに}かが{心配|しんぱい}だったり、{知|し}りたかったりするときに{使|つか}います。「{明日|あした}の{天気|てんき}が{気|き}になる」のように{言|い}います。また、{友|とも}だちと{話|はなし}がよく{合|あ}うときは「{気|き}が{合|あ}う」と{言|い}います。\n\n{日本人|にほんじん}の{友|とも}だちが「{私|わたし}たち、{気|き}が{合|あ}うね」と{言|い}ってくれたとき、{日本語|にほんご}が{少|すこ}し{上手|じょうず}になった{気|き}がしました。",
+    "trans": {
+      "vi": "Tiếng Nhật có rất nhiều cách nói dùng chữ 気. Hôm nay tôi giới thiệu những cách hay dùng.\n\nTrước hết là \"気をつける\". Nói \"気をつけて\" với người sắp ra ngoài nghĩa là \"cẩn thận kẻo gặp tai nạn\". Tiếp theo, \"気に入る\" nghĩa là \"thích\". Ví dụ: \"Tôi thích bộ quần áo này\".\n\n\"気になる\" dùng khi lo lắng hoặc muốn biết điều gì đó, như \"Tôi bận tâm về thời tiết ngày mai\". Còn khi nói chuyện hợp với bạn thì nói \"気が合う\".\n\nKhi người bạn Nhật nói với tôi \"Chúng mình hợp nhau nhỉ\", tôi cảm thấy tiếng Nhật của mình đã khá lên một chút.",
+      "en": "Japanese has many expressions that use the word 気 (ki). Today I'll introduce some common ones.\n\nFirst, 気をつける. If you say 気をつけて to someone who is going out, it means 'be careful so that nothing like an accident happens'. Next, 気に入る means 'to come to like'. For example, you can say, 'I like these clothes.'\n\n気になる is used when you are worried about something or want to know about it, as in 'I'm curious about tomorrow's weather.' And when you get on well with a friend, you say 気が合う.\n\nWhen a Japanese friend told me, 'We really get along, don't we?', I felt that my Japanese had improved a little."
+    },
+    "questions": [
+      { "q": "「きに いる」は どういう いみですか。", "options": ["しんぱいする", "すきになる", "ちゅういする", "わすれる"], "answer": 1, "explain": "「『気に入る』は『好きになる』という意味です」." },
+      { "q": "でかける ひとに なんと いいますか。", "options": ["きに なる", "きを つけて", "きが あう", "きに いる"], "answer": 1, "explain": "「出かける人に『気をつけて』と言うと…」." },
+      { "q": "「あしたの てんきが きに なる」の いみに ちかいのは どれか。", "options": ["あしたの てんきが すき", "あしたの てんきが しんぱい・しりたい", "あしたの てんきを わすれた", "あしたは はれる"], "answer": 1, "explain": "「気になる」は心配だったり、知りたかったりするときに使う." }
+    ],
+    "keywords": ["表現", "紹介", "気をつける", "事故", "注意", "意味", "気に入る", "気になる", "心配", "気が合う", "上手"]
+  },
+  {
+    "id": "ja-30", "lang": "ja", "level": "N3", "topic": "Sức khỏe tinh thần", "domain": "med",
+    "title": "ストレスとうまく{付|つ}き{合|あ}う", "titleVi": "Sống chung khéo léo với căng thẳng",
+    "grammar": ["Chương 19 | ～べきだ／～ないほうがいい", "Chương 17 | ～せいで／～おかげで", "Chương 18 | ～のに (trái kỳ vọng)", "Chương 16 | ～うちに"],
+    "text": "{仕事|しごと}や{勉強|べんきょう}、{人間|にんげん}{関係|かんけい}など、{現代|げんだい}の{生活|せいかつ}にはストレスの{原因|げんいん}が{多|おお}い。{少|すこ}しのストレスはやる{気|き}につながるが、{長|なが}く{続|つづ}くと{体|からだ}や{心|こころ}の{調子|ちょうし}を{崩|くず}しかねない。\n\n{例|たと}えば、よく{寝|ね}たのに{疲|つか}れが{取|と}れない、{食欲|しょくよく}がない、{小|ちい}さなことでイライラするといった{状態|じょうたい}が{続|つづ}くなら、ストレスがたまっているのかもしれない。{我慢|がまん}しているうちに{症状|しょうじょう}が{重|おも}くなることもあるので、{早|はや}めに{休|やす}むべきだ。\n\n{専門家|せんもんか}によると、{軽|かる}い{運動|うんどう}や{趣味|しゅみ}の{時間|じかん}を{持|も}つこと、{信頼|しんらい}できる{人|ひと}に{話|はな}すことが{効果的|こうかてき}だという。{一人|ひとり}で{抱|かか}え{込|こ}まないほうがいい。{実際|じっさい}、{友人|ゆうじん}に{相談|そうだん}したおかげで{気持|きも}ちが{楽|らく}になったという{人|ひと}は{多|おお}い。",
+    "trans": {
+      "vi": "Công việc, học hành, quan hệ con người… cuộc sống hiện đại có rất nhiều nguyên nhân gây căng thẳng. Căng thẳng một chút thì tạo động lực, nhưng kéo dài có thể làm hỏng sức khỏe thể chất lẫn tinh thần.\n\nVí dụ, nếu tình trạng ngủ nhiều rồi mà vẫn không hết mệt, chán ăn, dễ bực bội vì chuyện nhỏ cứ kéo dài, có thể căng thẳng đang tích tụ. Vì trong lúc chịu đựng, triệu chứng có khi nặng thêm, nên cần nghỉ ngơi sớm.\n\nTheo các chuyên gia, vận động nhẹ, dành thời gian cho sở thích và nói chuyện với người mình tin tưởng là hiệu quả. Không nên ôm đồm một mình. Thực tế, nhiều người nói nhờ tâm sự với bạn bè mà thấy nhẹ lòng hơn.",
+      "en": "Work, study, relationships: modern life is full of causes of stress. A little stress can motivate us, but if it continues for a long time it may damage our physical and mental health.\n\nFor example, if you still feel tired even though you slept well, have no appetite, or get irritated by small things, and this continues, stress may be building up. Symptoms can become worse while you try to put up with them, so you should rest early.\n\nAccording to experts, light exercise, making time for hobbies and talking to someone you trust are effective. You shouldn't keep everything to yourself. In fact, many people say they felt better thanks to talking to a friend."
+    },
+    "questions": [
+      { "q": "ストレスが ながく つづくと どう なる おそれが あるか。", "options": ["やる きが でる", "からだや こころの ちょうしを くずす", "ねむく ならない", "しょくよくが ふえる"], "answer": 1, "explain": "「長く続くと体や心の調子を崩しかねない」— ～かねない: có thể (điều xấu)." },
+      { "q": "ストレスが たまっている サインと して あげられて いない ものは どれか。", "options": ["よく ねたのに つかれが とれない", "しょくよくが ない", "ちいさな ことで イライラする", "まいにち うんどうしたく なる"], "answer": 3, "explain": "Bài không nhắc \"muốn vận động mỗi ngày\"; ba dấu hiệu còn lại đều có." },
+      { "q": "せんもんかが すすめて いる ことは なにか。", "options": ["ひとりで がまんする", "かるい うんどうや しゅみ、しんらいできる ひとに はなす", "しごとを ふやす", "ねる じかんを へらす"], "answer": 1, "explain": "「軽い運動や趣味の時間を持つこと、信頼できる人に話すこと」." }
+    ],
+    "keywords": ["人間関係", "現代", "原因", "やる気", "調子", "崩す", "疲れ", "食欲", "状態", "我慢", "症状", "専門家", "趣味", "信頼", "相談", "気持ち"]
+  },
+  {
+    "id": "ja-31", "lang": "ja", "level": "N3", "topic": "Công nghệ", "domain": "tech",
+    "title": "AIと{翻訳|ほんやく}", "titleVi": "AI và dịch thuật",
+    "grammar": ["Chương 16 | ～につれて／～ようになった", "Chương 18 | ～一方で／～ても", "Chương 19 | ～はずだ／～わけではない", "Chương 20 | ～ほど (mức độ)"],
+    "text": "{最近|さいきん}、AIを{使|つか}った{翻訳|ほんやく}アプリの{性能|せいのう}が{驚|おどろ}くほど{上|あ}がった。{技術|ぎじゅつ}が{進|すす}むにつれて、{長|なが}い{文章|ぶんしょう}も{自然|しぜん}な{言葉|ことば}に{訳|やく}せるようになり、{旅行|りょこう}や{仕事|しごと}で{使|つか}う{人|ひと}が{増|ふ}えている。\n\n{便利|べんり}な{一方|いっぽう}で、{問題|もんだい}もある。{例|たと}えば、{冗談|じょうだん}や{敬語|けいご}、{文化|ぶんか}によって{意味|いみ}が{変|か}わる{表現|ひょうげん}は、{正|ただ}しく{訳|やく}されないことが{少|すく}なくない。{契約書|けいやくしょ}のような{大切|たいせつ}な{文書|ぶんしょ}を{確認|かくにん}せずに{使|つか}うと、{大|おお}きなトラブルになりかねない。\n\nでは、{外国語|がいこくご}を{勉強|べんきょう}する{必要|ひつよう}はなくなるのだろうか。{専門家|せんもんか}は「そういうわけではない」と{言|い}う。AIの{訳|やく}が{正|ただ}しいかどうかを{判断|はんだん}するには、{自分|じぶん}にも{言葉|ことば}の{力|ちから}が{必要|ひつよう}だからだ。それに、{相手|あいて}の{言葉|ことば}で{直接|ちょくせつ}{話|はな}せば、{気持|きも}ちはもっと{伝|つた}わるはずだ。",
+    "trans": {
+      "vi": "Gần đây, hiệu năng của các ứng dụng dịch dùng AI đã tăng đến mức đáng kinh ngạc. Công nghệ càng tiến bộ, ngay cả đoạn văn dài cũng dịch được thành câu chữ tự nhiên, nên số người dùng khi du lịch hay làm việc ngày càng tăng.\n\nTiện lợi là vậy, nhưng cũng có vấn đề. Ví dụ, câu đùa, kính ngữ hay cách nói thay đổi nghĩa tùy văn hóa thường không được dịch đúng. Nếu dùng cho văn bản quan trọng như hợp đồng mà không kiểm tra, có thể gây rắc rối lớn.\n\nVậy có phải không còn cần học ngoại ngữ nữa? Các chuyên gia nói \"không hẳn vậy\". Bởi để đánh giá bản dịch của AI có đúng không, bản thân mình cũng cần năng lực ngôn ngữ. Hơn nữa, nếu nói trực tiếp bằng ngôn ngữ của đối phương, cảm xúc chắc chắn sẽ truyền đạt tốt hơn.",
+      "en": "Recently, the performance of AI translation apps has improved surprisingly. As the technology advances, even long texts can be translated into natural language, and more people are using them for travel and work.\n\nWhile convenient, they also have problems. For example, jokes, honorific language and expressions whose meaning depends on culture are quite often translated incorrectly. Using them for important documents such as contracts without checking could lead to serious trouble.\n\nSo, will we no longer need to study foreign languages? Experts say, 'Not necessarily.' To judge whether an AI translation is correct, you need language skills yourself. Besides, if you speak directly in the other person's language, your feelings should come across much better."
+    },
+    "questions": [
+      { "q": "ぎじゅつが すすむに つれて、どう なったか。", "options": ["アプリが たかく なった", "ながい ぶんしょうも しぜんに やくせるように なった", "がいこくごが ひつようなくなった", "りょこうする ひとが へった"], "answer": 1, "explain": "「技術が進むにつれて、長い文章も自然な言葉に訳せるようになり」— ～につれて: càng… càng." },
+      { "q": "ただしく やくされない ことが おおい ものと して あげられて いるのは どれか。", "options": ["すうじ", "じょうだんや けいご", "ひとの なまえ", "てんきよほう"], "answer": 1, "explain": "「冗談や敬語、文化によって意味が変わる表現は、正しく訳されないことが少なくない」." },
+      { "q": "せんもんかは なぜ がいこくごの べんきょうが ひつようだと いうか。", "options": ["AIは たかいから", "AIの やくが ただしいか はんだんする ために ことばの ちからが いるから", "しけんに でるから", "AIは つかえないから"], "answer": 1, "explain": "「AIの訳が正しいかどうかを判断するには、自分にも言葉の力が必要だからだ」." }
+    ],
+    "keywords": ["翻訳", "性能", "技術", "進む", "文章", "訳す", "一方", "冗談", "表現", "契約書", "確認", "判断", "相手", "直接", "伝わる"]
+  },
+  {
+    "id": "ja-32", "lang": "ja", "level": "N3", "topic": "Luật giao thông", "domain": "law",
+    "title": "{自転車|じてんしゃ}のルール", "titleVi": "Luật dành cho xe đạp",
+    "grammar": ["Chương 11 | Bị động: 禁止されている、罰金が科される", "Chương 19 | ～ことになっている (quy định)", "Chương 9 | ～と (điều kiện tất yếu)", "Chương 21 | ～に対して"],
+    "text": "{日本|にほん}では、{自転車|じてんしゃ}は「{車両|しゃりょう}」の{一種|いっしゅ}とされ、{原則|げんそく}として{車道|しゃどう}の{左側|ひだりがわ}を{走|はし}ることになっている。{歩道|ほどう}を{走|はし}れるのは、{標識|ひょうしき}がある{場合|ばあい}や、{子|こ}どもと{高齢者|こうれいしゃ}などに{限|かぎ}られる。\n\nまた、{傘|かさ}を{差|さ}しながらの{運転|うんてん}や、イヤホンで{音楽|おんがく}を{聞|き}きながらの{運転|うんてん}は{多|おお}くの{地域|ちいき}で{禁止|きんし}されている。{夜|よる}は{必|かなら}ずライトをつけなければならない。{最近|さいきん}は{法律|ほうりつ}が{改正|かいせい}され、スマホを{見|み}ながら{運転|うんてん}すると、{罰金|ばっきん}が{科|か}されることになった。\n\nこうしたルールに{対|たい}して「{厳|きび}しすぎる」という{声|こえ}もある。しかし、{自転車|じてんしゃ}と{歩行者|ほこうしゃ}の{事故|じこ}は{毎年|まいとし}{起|お}きており、ルールを{守|まも}ることは{自分|じぶん}と{周|まわ}りの{人|ひと}を{守|まも}ることにつながる。ヘルメットの{着用|ちゃくよう}も{努力|どりょく}{義務|ぎむ}となったので、{日本|にほん}で{自転車|じてんしゃ}に{乗|の}る{人|ひと}は{注意|ちゅうい}しよう。",
+    "trans": {
+      "vi": "Ở Nhật, xe đạp được coi là một loại \"phương tiện\", về nguyên tắc phải chạy bên trái lòng đường. Chỉ được chạy trên vỉa hè khi có biển báo, hoặc với trẻ em, người cao tuổi…\n\nNgoài ra, vừa che ô vừa đạp xe hay vừa đeo tai nghe nghe nhạc vừa đạp xe bị cấm ở nhiều địa phương. Ban đêm bắt buộc phải bật đèn. Gần đây luật được sửa đổi, vừa nhìn điện thoại vừa đạp xe sẽ bị phạt tiền.\n\nCó ý kiến cho rằng các quy định này \"quá khắt khe\". Nhưng tai nạn giữa xe đạp và người đi bộ xảy ra hằng năm, và tuân thủ luật cũng là bảo vệ bản thân và người xung quanh. Việc đội mũ bảo hiểm cũng đã trở thành nghĩa vụ khuyến khích, nên ai đi xe đạp ở Nhật hãy lưu ý.",
+      "en": "In Japan, bicycles are treated as a type of 'vehicle', and as a rule they must be ridden on the left side of the road. Riding on the pavement is limited to cases where there is a sign, or to riders such as children and the elderly.\n\nIn addition, cycling while holding an umbrella or listening to music through earphones is banned in many areas. Lights must always be on at night. Recently the law was revised so that cycling while looking at a smartphone is subject to a fine.\n\nSome people say these rules are 'too strict'. However, accidents between cyclists and pedestrians happen every year, and following the rules helps protect yourself and those around you. Wearing a helmet has also become an 'obligation to make efforts', so anyone cycling in Japan should take care."
+    },
+    "questions": [
+      { "q": "にほんでは じてんしゃは げんそくと して どこを はしるか。", "options": ["ほどう", "しゃどうの ひだりがわ", "しゃどうの みぎがわ", "どこでも いい"], "answer": 1, "explain": "「原則として車道の左側を走ることになっている」— ～ことになっている: theo quy định." },
+      { "q": "ほうりつの かいせいで どう なったか。", "options": ["ヘルメットが いらなく なった", "スマホを みながら うんてんすると ばっきんが かされる", "よるの ライトが いらなく なった", "ほどうを はしれるように なった"], "answer": 1, "explain": "「スマホを見ながら運転すると、罰金が科されることになった」." },
+      { "q": "ひっしゃの いけんに ちかいのは どれか。", "options": ["ルールは きびしすぎる", "ルールを まもる ことは じぶんと まわりの ひとを まもる ことに つながる", "じてんしゃに のらない ほうが いい", "ヘルメットは ひつようない"], "answer": 1, "explain": "「ルールを守ることは自分と周りの人を守ることにつながる」." }
+    ],
+    "keywords": ["車両", "原則", "車道", "歩道", "標識", "限る", "運転", "禁止", "法律", "改正", "罰金", "厳しい", "歩行者", "事故", "守る", "義務"]
+  },
+  {
+    "id": "ja-33", "lang": "ja", "level": "N3", "topic": "Du lịch", "domain": "travel",
+    "title": "{日本|にほん}の{鉄道|てつどう}", "titleVi": "Đường sắt Nhật Bản",
+    "grammar": ["Chương 21 | ～によって (bởi / tùy theo)", "Chương 16 | ～ところだ (vừa mới / sắp)", "Chương 20 | ～ばかり (toàn là)", "Chương 15 | Mệnh đề bổ nghĩa danh từ"],
+    "text": "{日本|にほん}の{鉄道|てつどう}は{時間|じかん}に{正確|せいかく}なことで{世界的|せかいてき}に{有名|ゆうめい}だ。{新幹線|しんかんせん}の{平均|へいきん}の{遅|おく}れは{一分|いっぷん}に{満|み}たないと{言|い}われ、{数分|すうふん}{遅|おく}れただけでも{車内|しゃない}でお{詫|わ}びのアナウンスが{流|なが}れる。\n\n{都市部|としぶ}では{数分|すうふん}おきに{電車|でんしゃ}が{来|く}るので、{時刻表|じこくひょう}を{見|み}ずに{駅|えき}へ{向|む}かう{人|ひと}も{多|おお}い。ただし、{朝|あさ}のラッシュ{時|じ}は{車内|しゃない}が{人|ひと}ばかりで、{身動|みうご}きが{取|と}れないほど{混|こ}むことがある。{会社|かいしゃ}によっては{時差|じさ}{出勤|しゅっきん}をすすめ、{混雑|こんざつ}を{減|へ}らそうとしている。\n\n{旅行者|りょこうしゃ}にとって{便利|べんり}なのが、{一定|いってい}{期間|きかん}{乗|の}り{放題|ほうだい}になるパスだ。{私|わたし}も{今|いま}、パスを{使|つか}って{九州|きゅうしゅう}を{一周|いっしゅう}しようとしているところだ。{窓|まど}から{見|み}える{海|うみ}や{山|やま}の{景色|けしき}は、{飛行機|ひこうき}の{旅|たび}では{味|あじ}わえない{楽|たの}しみである。",
+    "trans": {
+      "vi": "Đường sắt Nhật nổi tiếng thế giới về sự đúng giờ. Người ta nói độ trễ trung bình của Shinkansen chưa tới một phút, và chỉ trễ vài phút là trên tàu đã có thông báo xin lỗi.\n\nỞ thành phố, cứ vài phút lại có một chuyến tàu nên nhiều người ra ga mà không cần xem lịch. Tuy nhiên, giờ cao điểm buổi sáng trên tàu toàn người là người, có khi đông đến mức không nhúc nhích được. Tùy công ty, có nơi khuyến khích đi làm lệch giờ để giảm đông đúc.\n\nTiện lợi cho du khách là loại vé đi không giới hạn trong một khoảng thời gian. Tôi cũng đang chuẩn bị dùng vé này để đi vòng quanh Kyushu. Cảnh biển và núi nhìn từ cửa sổ là niềm vui mà chuyến đi bằng máy bay không thể có.",
+      "en": "Japan's railways are world-famous for their punctuality. The average delay of the shinkansen is said to be less than a minute, and even a delay of a few minutes prompts an apology announcement on board.\n\nIn cities, trains come every few minutes, so many people head to the station without checking the timetable. However, during the morning rush hour, trains are packed with people, sometimes so crowded that you cannot move. Depending on the company, some encourage staggered working hours to reduce congestion.\n\nFor travellers, a convenient option is a pass that allows unlimited rides for a set period. I am just about to travel around Kyushu with one myself. The views of the sea and mountains from the window are a pleasure you cannot enjoy when travelling by plane."
+    },
+    "questions": [
+      { "q": "しんかんせんの へいきんの おくれは どのぐらいか。", "options": ["いっぷんに みたない", "ごふん", "じゅっぷん", "いちじかん"], "answer": 0, "explain": "「平均の遅れは一分に満たないと言われ」." },
+      { "q": "あさの ラッシュじは どうか。", "options": ["すいている", "ひとばかりで みうごきが とれない ほど こむ", "でんしゃが こない", "しずか"], "answer": 1, "explain": "「車内が人ばかりで、身動きが取れないほど混む」— ～ばかり: toàn là." },
+      { "q": "わたしは いま なにを しようと している ところか。", "options": ["ひこうきで りょこうする", "パスで きゅうしゅうを いっしゅうする", "かいしゃに しゅっきんする", "パスを かう"], "answer": 1, "explain": "「パスを使って九州を一周しようとしているところだ」— ～ようとしているところ: đang sắp làm." }
+    ],
+    "keywords": ["鉄道", "正確", "世界的", "平均", "遅れ", "お詫び", "時刻表", "向かう", "混む", "混雑", "旅行者", "期間", "乗り放題", "景色", "味わう"]
+  },
+  {
+    "id": "ja-34", "lang": "ja", "level": "N2", "topic": "Giáo dục", "domain": "edu",
+    "title": "{生涯|しょうがい}{学習|がくしゅう}の{時代|じだい}", "titleVi": "Thời đại học tập suốt đời",
+    "grammar": ["N2 | ～を通じて／を通して", "N2 | ～に限らず", "N2 | ～ば～ほど", "N2 | ～に応じて", "Chương 21 | ～にとって"],
+    "text": "かつては、{学校|がっこう}を{卒業|そつぎょう}すれば{学|まな}びは{一段落|いちだんらく}すると{考|かんが}えられていた。しかし、{技術|ぎじゅつ}の{変化|へんか}が{激|はげ}しい{現代|げんだい}では、{一生|いっしょう}を{通|つう}じて{学|まな}び{続|つづ}けることが{求|もと}められている。\n\n{実際|じっさい}、{若者|わかもの}に{限|かぎ}らず、{定年|ていねん}を{迎|むか}えた{人|ひと}が{大学|だいがく}に{入|はい}り{直|なお}したり、{会社員|かいしゃいん}が{仕事|しごと}の{後|あと}にオンライン{講座|こうざ}を{受講|じゅこう}したりする{例|れい}が{増|ふ}えている。{自分|じぶん}のペースや{目的|もくてき}に{応|おう}じて{講座|こうざ}を{選|えら}べるのが{魅力|みりょく}だ。\n\n{学|まな}べば{学|まな}ぶほど{新|あたら}しい{疑問|ぎもん}が{生|う}まれ、それが{次|つぎ}の{学|まな}びにつながる。{高齢者|こうれいしゃ}にとっては、{学|まな}ぶことが{脳|のう}の{健康|けんこう}や{社会|しゃかい}とのつながりを{保|たも}つことにも{役立|やくだ}つという。{年齢|ねんれい}にかかわらず、{学|まな}びたいときに{学|まな}べる{環境|かんきょう}を{整|ととの}えることが、これからの{社会|しゃかい}の{課題|かだい}である。",
+    "trans": {
+      "vi": "Trước đây, người ta cho rằng tốt nghiệp ra trường là việc học tạm khép lại. Nhưng trong thời hiện đại khi công nghệ thay đổi chóng mặt, việc học liên tục suốt cả đời được đòi hỏi.\n\nThực tế, không chỉ người trẻ, những ví dụ như người đã nghỉ hưu vào học lại đại học hay nhân viên văn phòng học khóa trực tuyến sau giờ làm ngày càng tăng. Sức hút là có thể chọn khóa học tùy theo nhịp độ và mục đích của bản thân.\n\nCàng học càng nảy sinh thắc mắc mới, và điều đó dẫn đến việc học tiếp theo. Đối với người cao tuổi, nghe nói việc học còn giúp giữ sức khỏe não bộ và sự gắn kết với xã hội. Dù ở độ tuổi nào, việc tạo môi trường để có thể học khi muốn học là thách thức của xã hội từ nay về sau.",
+      "en": "In the past, people thought that learning more or less ended once you graduated from school. In today's world, where technology changes rapidly, however, people are expected to keep learning throughout their lives.\n\nIn fact, not only young people but also retirees going back to university and office workers taking online courses after work are becoming more common. The attraction is being able to choose courses according to your own pace and goals.\n\nThe more you learn, the more new questions arise, and these lead to further learning. For older people, learning is also said to help maintain brain health and their connection with society. Creating an environment in which anyone, regardless of age, can learn whenever they want is a challenge for society in the years ahead."
+    },
+    "questions": [
+      { "q": "げんだいでは なにが もとめられているか。", "options": ["はやく そつぎょうする こと", "いっしょうを つうじて まなび つづける こと", "だいがくに いかない こと", "オンラインで はたらく こと"], "answer": 1, "explain": "「一生を通じて学び続けることが求められている」— ～を通じて: suốt (khoảng thời gian)." },
+      { "q": "こうざの みりょくと して あげられて いるのは なにか。", "options": ["むりょうで ある こと", "じぶんの ペースや もくてきに おうじて えらべる こと", "しけんが ない こと", "ともだちが できる こと"], "answer": 1, "explain": "「自分のペースや目的に応じて講座を選べるのが魅力だ」— ～に応じて: tùy theo." },
+      { "q": "「まなべば まなぶ ほど」の あとに つづく ないようは どれか。", "options": ["つかれる", "あたらしい ぎもんが うまれる", "おかねが かかる", "わすれる"], "answer": 1, "explain": "「学べば学ぶほど新しい疑問が生まれ」— ～ば～ほど: càng… càng." }
+    ],
+    "keywords": ["卒業", "一段落", "変化", "激しい", "一生", "求める", "定年", "講座", "受講", "目的", "応じる", "魅力", "疑問", "脳", "年齢", "環境", "整える"]
+  },
+  {
+    "id": "ja-35", "lang": "ja", "level": "N2", "topic": "Y tế – chăm sóc", "domain": "med",
+    "title": "{在宅|ざいたく}{介護|かいご}を{支|ささ}える", "titleVi": "Hỗ trợ chăm sóc người già tại nhà",
+    "grammar": ["N2 | ～に基づいて", "N2 | ～かねない", "N2 | ～ものの", "N2 | ～とはいえ", "Chương 12 | ～てもらう"],
+    "text": "{高齢化|こうれいか}が{進|すす}む{日本|にほん}では、「{住|す}み{慣|な}れた{家|いえ}で{最期|さいご}まで{暮|く}らしたい」と{望|のぞ}む{高齢者|こうれいしゃ}が{多|おお}い。こうした{希望|きぼう}に{基|もと}づいて、{国|くに}は{医療|いりょう}と{介護|かいご}を{地域|ちいき}で{一体的|いったいてき}に{提供|ていきょう}する{仕組|しく}みづくりを{進|すす}めている。\n\n{訪問|ほうもん}{看護|かんご}や{訪問|ほうもん}{介護|かいご}のサービスを{利用|りよう}すれば、{専門|せんもん}の{職員|しょくいん}に{自宅|じたく}まで{来|き}てもらい、{入浴|にゅうよく}や{服薬|ふくやく}の{手助|てだす}けを{受|う}けることができる。{家族|かぞく}にとっても{大|おお}きな{支|ささ}えとなっている。\n\nとはいえ、{課題|かだい}も{多|おお}い。{介護|かいご}{職員|しょくいん}の{数|かず}は{増|ふ}えているものの、{需要|じゅよう}の{伸|の}びに{追|お}いついていない。また、{家族|かぞく}が{仕事|しごと}と{介護|かいご}を{両立|りょうりつ}できずに{離職|りしょく}するケースもあり、このままでは{介護|かいご}する{側|がわ}が{倒|たお}れてしまいかねない。{介護|かいご}を{家族|かぞく}だけの{問題|もんだい}とせず、{社会|しゃかい}{全体|ぜんたい}で{支|ささ}える{意識|いしき}が{求|もと}められている。",
+    "trans": {
+      "vi": "Ở Nhật nơi già hóa đang diễn ra, nhiều người cao tuổi mong muốn \"được sống trong ngôi nhà quen thuộc đến cuối đời\". Dựa trên nguyện vọng đó, nhà nước đang xây dựng cơ chế cung cấp y tế và chăm sóc một cách thống nhất tại cộng đồng.\n\nNếu dùng dịch vụ điều dưỡng hay chăm sóc tại nhà, có thể nhờ nhân viên chuyên môn đến tận nhà để được hỗ trợ tắm rửa, uống thuốc. Đây cũng là chỗ dựa lớn cho gia đình.\n\nTuy nói vậy, vẫn còn nhiều thách thức. Số nhân viên chăm sóc tuy tăng nhưng không theo kịp nhu cầu. Ngoài ra, có trường hợp người nhà không cân bằng được công việc và chăm sóc nên phải nghỉ việc; cứ thế này, chính người chăm sóc cũng có thể gục ngã. Cần có ý thức coi việc chăm sóc không chỉ là chuyện của gia đình mà cả xã hội cùng hỗ trợ.",
+      "en": "In ageing Japan, many elderly people wish to 'live in the home they know until the very end'. Based on this wish, the government is building a system that provides medical care and nursing care together within local communities.\n\nBy using home-visit nursing and care services, people can have professional staff come to their homes and receive help with bathing and taking medicine. This is also a great support for families.\n\nThat said, there are many challenges. Although the number of care workers is increasing, it is not keeping up with growing demand. There are also cases where family members cannot balance work and caregiving and end up leaving their jobs; if things go on like this, the carers themselves could collapse. People are being called on to treat care not as a problem for families alone but as something society as a whole supports."
+    },
+    "questions": [
+      { "q": "おおくの こうれいしゃが のぞんで いる ことは なにか。", "options": ["しせつに はいる こと", "すみなれた いえで さいごまで くらす こと", "びょういんで くらす こと", "かぞくと はなれる こと"], "answer": 1, "explain": "「住み慣れた家で最期まで暮らしたい」と望む高齢者が多い." },
+      { "q": "ほうもん かいごの サービスで できる ことは なにか。", "options": ["しゅじゅつを うける", "せんもんの しょくいんに にゅうよくや ふくやくを てつだって もらう", "りょこうに いく", "しょくじを つくって もらえない"], "answer": 1, "explain": "「専門の職員に自宅まで来てもらい、入浴や服薬の手助けを受けることができる」." },
+      { "q": "かいご しょくいんに ついて ただしいのは どれか。", "options": ["かずが へっている", "ふえている ものの じゅようの のびに おいついて いない", "たりている", "じゅようが ない"], "answer": 1, "explain": "「介護職員の数は増えているものの、需要の伸びに追いついていない」— ～ものの: tuy… nhưng." },
+      { "q": "このままでは どう なる おそれが あるか。", "options": ["かいごする がわが たおれて しまう", "こうれいしゃが へる", "サービスが むりょうに なる", "かぞくが ふえる"], "answer": 0, "explain": "「介護する側が倒れてしまいかねない」— ～かねない: có thể (điều xấu)." }
+    ],
+    "keywords": ["高齢化", "望む", "最期", "希望", "基づく", "医療", "介護", "提供", "仕組み", "訪問", "看護", "自宅", "需要", "両立", "離職", "意識"]
+  },
+  {
+    "id": "ja-36", "lang": "ja", "level": "N2", "topic": "Văn hóa đại chúng", "domain": "culture",
+    "title": "アニメが{世界|せかい}に{与|あた}える{影響|えいきょう}", "titleVi": "Ảnh hưởng của anime đến thế giới",
+    "grammar": ["N2 | ～をはじめ", "N2 | ～にわたって", "N2 | ～からすると／から見ると", "N2 | ～に違いない", "Chương 11 | Sai khiến: ～させる"],
+    "text": "{日本|にほん}のアニメは、アジアをはじめ、ヨーロッパや{南|みなみ}アメリカなど{世界|せかい}{各地|かくち}で{楽|たの}しまれている。{動画|どうが}{配信|はいしん}サービスの{普及|ふきゅう}によって、{新作|しんさく}が{放送|ほうそう}と{同時|どうじ}に{何十|なんじゅう}もの{言語|げんご}で{見|み}られるようになったことも、{人気|にんき}を{後押|あとお}ししている。\n\nアニメの{影響|えいきょう}は{娯楽|ごらく}にとどまらない。アニメをきっかけに{日本語|にほんご}を{学|まな}び{始|はじ}める{人|ひと}は{多|おお}く、{作品|さくひん}の{舞台|ぶたい}となった{町|まち}を{訪|おとず}れる「{聖地|せいち}{巡礼|じゅんれい}」は、{地方|ちほう}の{観光|かんこう}を{活性化|かっせいか}させている。{数十年|すうじゅうねん}にわたって{愛|あい}され{続|つづ}ける{作品|さくひん}もあり、{親子|おやこ}{二代|にだい}でファンだという{家庭|かてい}も{珍|めずら}しくない。\n\n{一方|いっぽう}、{制作|せいさく}{現場|げんば}では{長時間|ちょうじかん}{労働|ろうどう}や{低賃金|ていちんぎん}が{問題|もんだい}になっている。{海外|かいがい}での{売|う}り{上|あ}げからすると、{働|はたら}く{人|ひと}への{還元|かんげん}は{十分|じゅうぶん}とは{言|い}えない。{作|つく}り{手|て}が{安心|あんしん}して{働|はたら}ける{環境|かんきょう}を{整|ととの}えることこそ、アニメ{文化|ぶんか}を{未来|みらい}へつなぐ{鍵|かぎ}になるに{違|ちが}いない。",
+    "trans": {
+      "vi": "Anime Nhật Bản được yêu thích ở khắp thế giới, mở đầu là châu Á rồi đến châu Âu, Nam Mỹ… Việc dịch vụ phát video phổ biến giúp phim mới xem được bằng hàng chục ngôn ngữ ngay khi phát sóng, cũng góp phần thúc đẩy sức hút.\n\nẢnh hưởng của anime không dừng ở giải trí. Nhiều người bắt đầu học tiếng Nhật nhờ anime, và \"hành hương thánh địa\" — đến thăm thị trấn làm bối cảnh tác phẩm — đang làm sôi động du lịch địa phương. Có những tác phẩm được yêu mến suốt hàng chục năm, gia đình hai thế hệ đều là fan cũng không hiếm.\n\nMặt khác, tại nơi sản xuất, giờ làm dài và lương thấp đang là vấn đề. Xét theo doanh thu ở nước ngoài, phần lợi ích trả lại cho người lao động khó có thể nói là đủ. Chắc chắn chính việc tạo môi trường để người làm phim yên tâm làm việc mới là chìa khóa đưa văn hóa anime đến tương lai.",
+      "en": "Japanese anime is enjoyed all over the world, starting with Asia and extending to Europe, South America and beyond. The spread of streaming services, which allow new series to be watched in dozens of languages as soon as they air, has also boosted its popularity.\n\nAnime's influence goes beyond entertainment. Many people start learning Japanese because of anime, and 'pilgrimages' to towns used as settings for series are revitalising regional tourism. Some works have been loved for decades, and it is not unusual for both parents and children in a family to be fans.\n\nOn the other hand, long working hours and low pay are problems in the production industry. Judging from overseas sales, it is hard to say that enough is returned to the people who make it. Surely, creating an environment where creators can work with peace of mind is the key to carrying anime culture into the future."
+    },
+    "questions": [
+      { "q": "アニメの にんきを あとおし している ものは なにか。", "options": ["えいがかんの ぞうか", "どうが はいしん サービスの ふきゅう", "テレビの ねだん", "まんがの はつばい"], "answer": 1, "explain": "「動画配信サービスの普及によって…人気を後押ししている」." },
+      { "q": "「せいち じゅんれい」とは なにか。", "options": ["おてらへ いく こと", "さくひんの ぶたいと なった まちを おとずれる こと", "アニメを つくる こと", "にほんごを べんきょうする こと"], "answer": 1, "explain": "「作品の舞台となった町を訪れる『聖地巡礼』」." },
+      { "q": "せいさく げんばの もんだいは なにか。", "options": ["ファンが すくない", "ちょうじかん ろうどうや ていちんぎん", "かいがいで うれない", "げんごが たりない"], "answer": 1, "explain": "「制作現場では長時間労働や低賃金が問題になっている」." },
+      { "q": "ひっしゃが かぎに なると かんがえて いるのは なにか。", "options": ["かいがいの うりあげを ふやす こと", "つくりてが あんしんして はたらける かんきょうを ととのえる こと", "さくひんを へらす こと", "ねだんを あげる こと"], "answer": 1, "explain": "「作り手が安心して働ける環境を整えることこそ…鍵になるに違いない」." }
+    ],
+    "keywords": ["影響", "各地", "配信", "普及", "放送", "同時", "人気", "娯楽", "舞台", "訪れる", "観光", "活性化", "制作", "現場", "労働", "還元", "作り手"]
+  },
+  {
+    "id": "ja-37", "lang": "ja", "level": "N3", "topic": "Email công việc", "domain": "biz", "groups": ["ja-keigo"],
+    "title": "ビジネスメールの{書|か}き{方|かた}", "titleVi": "Cách viết email công việc",
+    "grammar": ["Chương 23 | Kính ngữ: ご確認ください、お送りいたします", "Chương 23 | Khiêm nhường ngữ: 申し訳ございません、いただけますでしょうか", "Chương 12 | ～ていただく", "Chương 22 | ～とのことです (truyền đạt)"],
+    "text": "{日本|にほん}の{会社|かいしゃ}でメールを{書|か}くときは、{決|き}まった{形|かたち}と{敬語|けいご}が{大切|たいせつ}だ。{次|つぎ}は、{取引先|とりひきさき}に{送|おく}るメールの{例|れい}である。\n\n「{株式会社|かぶしきがいしゃ}ABC {営業部|えいぎょうぶ} {田中様|たなかさま}\nいつもお{世話|せわ}になっております。XYZ{社|しゃ}のグエンでございます。\n{先日|せんじつ}ご{依頼|いらい}いただいた{見積書|みつもりしょ}をお{送|おく}りいたします。ご{確認|かくにん}のほど、よろしくお{願|ねが}い{申|もう}し{上|あ}げます。\nなお、{弊社|へいしゃ}の{担当|たんとう}の{山本|やまもと}より、{納期|のうき}は{来月|らいげつ}{十日|とおか}になるとのことです。ご{都合|つごう}が{悪|わる}い{場合|ばあい}は、お{知|し}らせいただけますでしょうか。\nご{連絡|れんらく}が{遅|おそ}くなり、{申|もう}し{訳|わけ}ございません。{今後|こんご}ともよろしくお{願|ねが}いいたします。」\n\nこのように、{最初|さいしょ}にあいさつと{名乗|なの}りを{書|か}き、{用件|ようけん}を{短|みじか}く{伝|つた}え、{最後|さいご}に{結|むす}びの{言葉|ことば}を{入|い}れるのが{基本|きほん}だ。{自分|じぶん}の{会社|かいしゃ}の{人|ひと}のことは、{外|そと}の{人|ひと}に{話|はな}すとき「さん」をつけないことにも{注意|ちゅうい}しよう。",
+    "trans": {
+      "vi": "Khi viết email ở công ty Nhật, khuôn mẫu cố định và kính ngữ rất quan trọng. Dưới đây là ví dụ email gửi đối tác.\n\n\"Kính gửi ông Tanaka, Phòng Kinh doanh, Công ty ABC.\nCảm ơn ông đã luôn giúp đỡ. Tôi là Nguyên của công ty XYZ.\nTôi xin gửi bảng báo giá ông đã yêu cầu hôm trước. Kính mong ông xem giúp.\nNgoài ra, theo anh Yamamoto phụ trách bên chúng tôi, hạn giao hàng sẽ là ngày 10 tháng sau. Nếu không tiện, ông có thể báo cho chúng tôi được không ạ?\nXin lỗi vì liên lạc muộn. Rất mong tiếp tục được hợp tác.\"\n\nNhư vậy, nguyên tắc cơ bản là đầu thư chào hỏi và xưng danh, truyền đạt nội dung ngắn gọn, cuối thư có câu kết. Cũng nên chú ý khi nói về người trong công ty mình với người ngoài thì không thêm \"san\".",
+      "en": "When writing emails at a Japanese company, fixed formats and keigo are important. The following is an example of an email to a business partner.\n\n'Mr Tanaka, Sales Department, ABC Co., Ltd.\nThank you as always for your support. This is Nguyen from XYZ.\nPlease find attached the quotation you requested the other day. I would be grateful if you could review it.\nIn addition, according to Yamamoto, who is in charge on our side, the delivery date will be the 10th of next month. If this is inconvenient, could you kindly let us know?\nI apologise for the delay in contacting you. I look forward to continuing to work with you.'\n\nAs shown, the basic structure is to start with a greeting and your name, state your business briefly, and end with a closing phrase. Also note that when speaking to outsiders about people from your own company, you do not add 'san'."
+    },
+    "questions": [
+      { "q": "メールの さいしょに かく ものは なにか。", "options": ["ようけんだけ", "あいさつと なのり", "むすびの ことば", "ねだん"], "answer": 1, "explain": "「最初にあいさつと名乗りを書き」." },
+      { "q": "「おおくりいたします」は どんな けいごか。", "options": ["そんけいご (あいての こうどう)", "けんじょうご (じぶんの こうどう)", "ていねいご だけ", "けいごでは ない"], "answer": 1, "explain": "お～いたします là khiêm nhường ngữ: dùng cho hành động của mình (gửi đi)." },
+      { "q": "メールで「やまもと」に「さん」を つけて いない りゆうは なにか。", "options": ["わすれたから", "じぶんの かいしゃの ひとを そとの ひとに はなす ときは つけないから", "やまもとさんが わかいから", "メールでは つけないから"], "answer": 1, "explain": "「自分の会社の人のことは、外の人に話すとき『さん』をつけない」." }
+    ],
+    "keywords": ["取引先", "営業部", "世話", "依頼", "見積書", "確認", "弊社", "担当", "納期", "都合", "場合", "連絡", "申し訳", "用件", "基本"]
+  },
+  {
+    "id": "ja-38", "lang": "ja", "level": "N3", "topic": "Thuyết trình môi trường", "domain": "env", "groups": ["ja-particle"],
+    "title": "{環境|かんきょう}{問題|もんだい}についての{発表|はっぴょう}", "titleVi": "Bài thuyết trình về vấn đề môi trường",
+    "grammar": ["Chương 21 | Cụm trợ từ: ～について、～に関して、～にとって、～に対して、～によって", "Chương 22 | ～と考えられる (văn trang trọng)", "Chương 17 | ～ため (nguyên nhân)"],
+    "text": "{皆|みな}さん、こんにちは。{今日|きょう}は{海|うみ}のプラスチックごみについて{発表|はっぴょう}します。\n\nまず、{現状|げんじょう}に{関|かん}してです。{毎年|まいとし}、{大量|たいりょう}のプラスチックが{海|うみ}に{流|なが}れ{込|こ}んでいます。プラスチックは{自然|しぜん}に{分解|ぶんかい}されにくいため、{何十年|なんじゅうねん}も{海|うみ}に{残|のこ}ると{考|かんが}えられています。\n\n{次|つぎ}に、{影響|えいきょう}についてです。{海|うみ}の{生|い}き{物|もの}にとって、プラスチックは{大|おお}きな{脅威|きょうい}です。ウミガメや{海鳥|うみどり}がえさと{間違|まちが}えて{食|た}べてしまうことがあります。また、{細|こま}かくなったマイクロプラスチックが{魚|さかな}を{通|つう}じて{人間|にんげん}の{体|からだ}に{入|はい}る{可能性|かのうせい}も{指摘|してき}されています。\n\n{最後|さいご}に、{対策|たいさく}です。{国|くに}によってレジ{袋|ぶくろ}の{有料化|ゆうりょうか}や{使|つか}い{捨|す}て{製品|せいひん}の{禁止|きんし}などが{進|すす}められています。{私|わたし}たち{一人|ひとり}ひとりも、マイボトルを{使|つか}うなど、{身近|みぢか}なことから{始|はじ}められます。この{問題|もんだい}に{対|たい}して、{自分|じぶん}に{何|なに}ができるかを{考|かんが}えてみてください。ご{清聴|せいちょう}ありがとうございました。",
+    "trans": {
+      "vi": "Xin chào mọi người. Hôm nay tôi xin trình bày về rác nhựa trên biển.\n\nTrước hết, về hiện trạng. Hằng năm, một lượng lớn nhựa đổ ra biển. Vì nhựa khó phân hủy tự nhiên nên người ta cho rằng nó tồn tại trên biển hàng chục năm.\n\nTiếp theo, về ảnh hưởng. Đối với sinh vật biển, nhựa là mối đe dọa lớn. Rùa biển và chim biển có khi nhầm là thức ăn mà ăn phải. Ngoài ra, khả năng vi nhựa đi vào cơ thể con người thông qua cá cũng đã được chỉ ra.\n\nCuối cùng, về biện pháp. Tùy quốc gia, việc thu phí túi nilon hay cấm sản phẩm dùng một lần đang được thúc đẩy. Mỗi chúng ta cũng có thể bắt đầu từ việc gần gũi, như dùng bình nước riêng. Xin hãy thử nghĩ xem đối với vấn đề này, bản thân mình có thể làm gì. Cảm ơn mọi người đã lắng nghe.",
+      "en": "Hello, everyone. Today I will give a presentation about plastic waste in the ocean.\n\nFirst, regarding the current situation. Every year, a huge amount of plastic flows into the sea. Because plastic does not break down easily in nature, it is thought to remain in the ocean for decades.\n\nNext, about the effects. For sea creatures, plastic is a major threat. Turtles and seabirds sometimes mistake it for food and eat it. It has also been pointed out that microplastics may enter the human body through fish.\n\nFinally, measures. Depending on the country, charges for plastic bags and bans on single-use products are being introduced. Each of us can also start with everyday things, such as using our own water bottle. Please think about what you yourself can do about this problem. Thank you for listening."
+    },
+    "questions": [
+      { "q": "プラスチックが ながく うみに のこる りゆうは なにか。", "options": ["おもいから", "しぜんに ぶんかいされにくいから", "さかなが たべないから", "くにが あつめないから"], "answer": 1, "explain": "「自然に分解されにくいため、何十年も海に残ると考えられています」— ～ため: vì." },
+      { "q": "「うみの いきものに とって」の「にとって」の いみは どれか。", "options": ["～に ついて", "～の たちばから みると", "～に よって", "～と いっしょに"], "answer": 1, "explain": "にとって = đối với (góc nhìn / giá trị của ai đó)." },
+      { "q": "「くにに よって」の いみに ちかいのは どれか。", "options": ["くにが つくった", "くにごとに ちがって", "くにの ために", "くにの そとで"], "answer": 1, "explain": "によって ở đây = tùy theo (mỗi nước khác nhau)." }
+    ],
+    "keywords": ["発表", "現状", "関する", "大量", "分解", "影響", "脅威", "間違える", "可能性", "指摘", "対策", "有料化", "禁止", "身近", "対する"]
+  }
+]

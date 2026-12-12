@@ -59,5 +59,9 @@ check(any("ngữ pháp" in e for e in validate_reading(bad_tag)), "nhãn ngữ p
 no_tag = {k: v for k, v in good.items() if k != "grammar"}
 check(any("ngữ pháp" in e for e in validate_reading(no_tag)), "bài thiếu nhãn ngữ pháp → báo lỗi")
 
+check(validate_reading(dict(good, domain="biz", groups=["en-phrasal"])) == [], "miền & nhóm hợp lệ")
+check(any("miền" in e for e in validate_reading(dict(good, domain="space"))), "miền lạ → báo lỗi")
+check(any("nhóm" in e for e in validate_reading(dict(good, groups=["ja-keigo"]))), "nhóm khác ngôn ngữ bài → báo lỗi")
+
 print(f"{total - failed}/{total} đạt")
 sys.exit(1 if failed else 0)

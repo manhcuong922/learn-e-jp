@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'vitest';
-import { collectionsFor, domainOf, findCollection } from './collections';
+import { collectionsFor, domainOf, findCollection, groupTitle, readingGroups } from './collections';
 import type { Card, EnglishWord, Phrase, Vocab } from './types';
 
 describe('domainOf', () => {
@@ -46,5 +46,28 @@ describe('collections', () => {
     const a: Card = { id: 'v-1', type: 'vocab', item: { id: 'v-1', pos: 'Cụm', topic: 'x' } as Vocab };
     const b: Card = { id: 'v-2', type: 'vocab', item: { id: 'v-2', pos: 'N', topic: 'x' } as Vocab };
     expect([a, b].filter(set.match).map((c) => c.id)).toEqual(['v-1']);
+  });
+});
+
+describe('readingGroups', () => {
+  const r = (lang: 'en' | 'ja', domain?: string, groups?: string[]) => ({ lang, domain, groups }) as Parameters<typeof readingGroups>[0];
+
+  test('miền chuyên ngành → bộ cùng tên theo ngôn ngữ', () => {
+    expect(readingGroups(r('en', 'biz'))).toEqual(['en-biz']);
+    expect(readingGroups(r('ja', 'med'))).toEqual(['ja-med']);
+  });
+
+  test('không có miền → Đời sống hằng ngày', () => {
+    expect(readingGroups(r('ja'))).toEqual(['ja-daily']);
+  });
+
+  test('cộng nhóm khối cụm từ, không trùng', () => {
+    expect(readingGroups(r('en', 'biz', ['en-phrasal', 'en-biz']))).toEqual(['en-biz', 'en-phrasal']);
+  });
+
+  test('tên nhóm: bộ chuyên ngành và Đời sống', () => {
+    expect(groupTitle('en-biz')).toBe('Kinh tế – Kinh doanh');
+    expect(groupTitle('ja-daily')).toBe('Đời sống hằng ngày');
+    expect(groupTitle('ja-keigo')).toBe('Kính ngữ & khiêm nhường ngữ');
   });
 });

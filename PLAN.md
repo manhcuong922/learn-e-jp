@@ -166,6 +166,10 @@ Nội dung **bổ sung** do AI soạn, đánh dấu `source: "bổ sung"` và hi
   nguồn `content/readings*.json`. Mỗi bài có **nhãn ngữ pháp** `"Chương N | …"` (link tới chương sách) hoặc `"N2 | ～…"` (link trang Ngữ pháp N2);
   bộ bài phủ Chương 1–26 sách EN và Chương 1–23 sách JP. Danh sách có lọc theo cấp và thống kê số từ trong kho mà bài đọc dùng tới / đã học.
   Kiểm tra: bài thiếu nhãn ngữ pháp hoặc nhãn sai dạng → `convert_extra.py` báo lỗi.
+- 12/12/2026 — **bài đọc theo nhóm**: mỗi bài thuộc nhóm = bộ chuyên ngành ở trang Nhóm từ (`<lang>-<domain>`; không có `domain` → `<lang>-daily` “Đời sống hằng ngày”)
+  + nhóm khối cụm từ ghi rõ trong `groups` (vd `en-phrasal`, `ja-keigo`, `ja-idiom`, `ja-particle`). Trang Đọc hiểu lọc theo cấp **và** nhóm (`?group=`);
+  trang Nhóm từ hiện “📖 N bài đọc” mỗi bộ, trang chi tiết bộ liệt kê bài đọc. Mở rộng thêm ~30 bài để mỗi nhóm chuyên ngành có bài ở nhiều cấp, cả hai thứ tiếng.
+  Kiểm tra: `domain` phải thuộc danh sách miền; `groups` phải cùng tiền tố ngôn ngữ của bài; test `readingGroups` (miền → nhóm, không miền → daily, cộng nhóm cụm từ, không trùng).
 
 ### 7.5 Kịch bản test
 - `romaji.py`: おはようございます→ohayougozaimasu, こんにちは→konnichiwa, がっこう→gakkou, まっちゃ→matcha, しゃしん→shashin, じゅぎょう→jugyou, きんえん→kin'en, こんや→kon'ya, コーヒー→koohii, ファイル→fairu, ディズニー→dizunii, よん/し→yon/shi.
